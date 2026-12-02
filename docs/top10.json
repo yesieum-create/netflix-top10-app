@@ -1,118 +1,118 @@
 {
-  "generated_at": "2026-12-01T11:30:28+00:00",
+  "generated_at": "2026-12-02T18:03:10+00:00",
   "source_note": "순위: Netflix Tudum 공식 TOP10 / 작품 정보: TMDB / 해설: AI 생성",
   "country": {
     "code": "KR",
-    "week": "2026-11-22",
+    "week": "2026-11-29",
     "items": [
       {
         "rank": 1,
-        "category": "Films",
-        "type": "movie",
-        "weeks_in_top10": 3,
-        "is_new": false,
-        "re_entry": false,
-        "rank_change": 0,
-        "id": "Possible Love||"
-      },
-      {
-        "rank": 2,
         "category": "Films",
         "type": "movie",
         "weeks_in_top10": 1,
         "is_new": true,
         "re_entry": false,
         "rank_change": null,
+        "id": "Spider-Man: Brand New Day||"
+      },
+      {
+        "rank": 2,
+        "category": "Films",
+        "type": "movie",
+        "weeks_in_top10": 2,
+        "is_new": false,
+        "re_entry": false,
+        "rank_change": 0,
         "id": "In the Grey||"
       },
       {
         "rank": 3,
         "category": "Films",
         "type": "movie",
-        "weeks_in_top10": 2,
-        "is_new": false,
+        "weeks_in_top10": 1,
+        "is_new": true,
         "re_entry": false,
-        "rank_change": 1,
-        "id": "Never Surrender||"
+        "rank_change": null,
+        "id": "The Mosquito Bowl||"
       },
       {
         "rank": 4,
         "category": "Films",
         "type": "movie",
-        "weeks_in_top10": 2,
+        "weeks_in_top10": 4,
         "is_new": false,
         "re_entry": false,
-        "rank_change": 4,
-        "id": "Heartland||"
+        "rank_change": -3,
+        "id": "Possible Love||"
       },
       {
         "rank": 5,
         "category": "Films",
         "type": "movie",
         "weeks_in_top10": 2,
+        "is_new": false,
+        "re_entry": false,
+        "rank_change": 4,
+        "id": "Steps||"
+      },
+      {
+        "rank": 6,
+        "category": "Films",
+        "type": "movie",
+        "weeks_in_top10": 2,
+        "is_new": false,
+        "re_entry": false,
+        "rank_change": 0,
+        "id": "Guarding Stars||"
+      },
+      {
+        "rank": 7,
+        "category": "Films",
+        "type": "movie",
+        "weeks_in_top10": 1,
+        "is_new": true,
+        "re_entry": false,
+        "rank_change": null,
+        "id": "Lake Placid 3||"
+      },
+      {
+        "rank": 8,
+        "category": "Films",
+        "type": "movie",
+        "weeks_in_top10": 3,
         "is_new": false,
         "re_entry": false,
         "rank_change": -3,
         "id": "Backrooms||"
       },
       {
-        "rank": 6,
-        "category": "Films",
-        "type": "movie",
-        "weeks_in_top10": 1,
-        "is_new": true,
-        "re_entry": false,
-        "rank_change": null,
-        "id": "Guarding Stars||"
-      },
-      {
-        "rank": 7,
-        "category": "Films",
-        "type": "movie",
-        "weeks_in_top10": 7,
-        "is_new": false,
-        "re_entry": true,
-        "rank_change": null,
-        "id": "Dirty Money||"
-      },
-      {
-        "rank": 8,
-        "category": "Films",
-        "type": "movie",
-        "weeks_in_top10": 3,
-        "is_new": false,
-        "re_entry": false,
-        "rank_change": -5,
-        "id": "One Year to Live, Buy a Man||"
-      },
-      {
         "rank": 9,
         "category": "Films",
         "type": "movie",
-        "weeks_in_top10": 1,
-        "is_new": true,
+        "weeks_in_top10": 8,
+        "is_new": false,
         "re_entry": false,
-        "rank_change": null,
-        "id": "Steps||"
+        "rank_change": -2,
+        "id": "Dirty Money||"
       },
       {
         "rank": 10,
         "category": "Films",
         "type": "movie",
-        "weeks_in_top10": 1,
-        "is_new": true,
-        "re_entry": false,
+        "weeks_in_top10": 9,
+        "is_new": false,
+        "re_entry": true,
         "rank_change": null,
-        "id": "David||"
+        "id": "Mantis||"
       },
       {
         "rank": 1,
         "category": "TV",
         "type": "tv",
-        "weeks_in_top10": 1,
-        "is_new": true,
+        "weeks_in_top10": 2,
+        "is_new": false,
         "re_entry": false,
-        "rank_change": null,
+        "rank_change": 0,
         "id": "The Blue Road||The Blue Road: Limited Series"
       },
       {
@@ -120,566 +120,529 @@
         "category": "TV",
         "type": "tv",
         "weeks_in_top10": 2,
+        "is_new": false,
+        "re_entry": false,
+        "rank_change": 1,
+        "id": "Good Partner||Good Partner: Season 2"
+      },
+      {
+        "rank": 3,
+        "category": "TV",
+        "type": "tv",
+        "weeks_in_top10": 3,
         "is_new": false,
         "re_entry": false,
         "rank_change": -1,
         "id": "The Devil's Plan||The Devil's Plan: Season 3"
       },
       {
-        "rank": 3,
-        "category": "TV",
-        "type": "tv",
-        "weeks_in_top10": 1,
-        "is_new": true,
-        "re_entry": false,
-        "rank_change": null,
-        "id": "Good Partner||Good Partner: Season 2"
-      },
-      {
         "rank": 4,
         "category": "TV",
         "type": "tv",
-        "weeks_in_top10": 2,
+        "weeks_in_top10": 8,
         "is_new": false,
         "re_entry": false,
-        "rank_change": 3,
-        "id": "Sword & Silence||Sword & Silence: Season 1"
+        "rank_change": 1,
+        "id": "100 Days of Deception||100 Days of Deception: Limited Series"
       },
       {
         "rank": 5,
         "category": "TV",
         "type": "tv",
-        "weeks_in_top10": 7,
-        "is_new": false,
+        "weeks_in_top10": 1,
+        "is_new": true,
         "re_entry": false,
-        "rank_change": -1,
-        "id": "100 Days of Deception||100 Days of Deception: Limited Series"
+        "rank_change": null,
+        "id": "Nine to Six||Nine to Six: Season1"
       },
       {
         "rank": 6,
         "category": "TV",
         "type": "tv",
-        "weeks_in_top10": 7,
+        "weeks_in_top10": 3,
         "is_new": false,
         "re_entry": false,
-        "rank_change": -4,
-        "id": "Doctor X: Mafia in White||Doctor X: Mafia in White: Limited Series"
+        "rank_change": -2,
+        "id": "Sword & Silence||Sword & Silence: Season 1"
       },
       {
         "rank": 7,
         "category": "TV",
         "type": "tv",
-        "weeks_in_top10": 1,
-        "is_new": true,
+        "weeks_in_top10": 2,
+        "is_new": false,
         "re_entry": false,
-        "rank_change": null,
+        "rank_change": 0,
         "id": "The Devil's Plan B||The Devil's Plan B: Season 1"
       },
       {
         "rank": 8,
         "category": "TV",
         "type": "tv",
-        "weeks_in_top10": 4,
+        "weeks_in_top10": 8,
         "is_new": false,
         "re_entry": false,
-        "rank_change": -5,
-        "id": "Dead-End Job||Dead-End Job: Limited Series"
+        "rank_change": 1,
+        "id": "I am Solo||I am Solo: Part 34"
       },
       {
         "rank": 9,
         "category": "TV",
         "type": "tv",
-        "weeks_in_top10": 7,
+        "weeks_in_top10": 8,
         "is_new": false,
         "re_entry": false,
-        "rank_change": -4,
-        "id": "I am Solo||I am Solo: Part 34"
+        "rank_change": -3,
+        "id": "Doctor X: Mafia in White||Doctor X: Mafia in White: Limited Series"
       },
       {
         "rank": 10,
         "category": "TV",
         "type": "tv",
-        "weeks_in_top10": 3,
+        "weeks_in_top10": 4,
         "is_new": false,
         "re_entry": false,
-        "rank_change": -4,
+        "rank_change": 0,
         "id": "Romance School : First & Again||Romance School : First & Again: Season 2"
       }
     ]
   },
   "trending": {
-    "week": "2026-11-22",
+    "week": "2026-11-29",
     "items": [
       {
         "rank": 1,
-        "category": "TV",
-        "type": "tv",
-        "weeks_in_top10": 1,
-        "is_new": true,
-        "re_entry": false,
-        "rank_change": null,
-        "id": "The Blue Road||The Blue Road: Limited Series"
-      },
-      {
-        "rank": 2,
         "category": "Films",
         "type": "movie",
         "weeks_in_top10": 1,
         "is_new": true,
         "re_entry": false,
         "rank_change": null,
-        "id": "In the Grey||"
+        "id": "Spider-Man: Brand New Day||"
       },
       {
         "rank": 3,
-        "category": "TV",
-        "type": "tv",
-        "weeks_in_top10": 1,
-        "is_new": true,
-        "re_entry": false,
-        "rank_change": null,
-        "id": "Good Partner||Good Partner: Season 2"
-      },
-      {
-        "rank": 6,
         "category": "Films",
         "type": "movie",
         "weeks_in_top10": 1,
         "is_new": true,
         "re_entry": false,
         "rank_change": null,
-        "id": "Guarding Stars||"
+        "id": "The Mosquito Bowl||"
+      },
+      {
+        "rank": 5,
+        "category": "TV",
+        "type": "tv",
+        "weeks_in_top10": 1,
+        "is_new": true,
+        "re_entry": false,
+        "rank_change": null,
+        "id": "Nine to Six||Nine to Six: Season1"
       },
       {
         "rank": 7,
-        "category": "TV",
-        "type": "tv",
-        "weeks_in_top10": 1,
-        "is_new": true,
-        "re_entry": false,
-        "rank_change": null,
-        "id": "The Devil's Plan B||The Devil's Plan B: Season 1"
-      },
-      {
-        "rank": 9,
         "category": "Films",
         "type": "movie",
         "weeks_in_top10": 1,
         "is_new": true,
         "re_entry": false,
         "rank_change": null,
-        "id": "Steps||"
+        "id": "Lake Placid 3||"
       },
       {
         "rank": 10,
         "category": "Films",
         "type": "movie",
-        "weeks_in_top10": 1,
-        "is_new": true,
-        "re_entry": false,
-        "rank_change": null,
-        "id": "David||"
-      },
-      {
-        "rank": 7,
-        "category": "Films",
-        "type": "movie",
-        "weeks_in_top10": 7,
+        "weeks_in_top10": 9,
         "is_new": false,
         "re_entry": true,
         "rank_change": null,
-        "id": "Dirty Money||"
+        "id": "Mantis||"
       },
       {
-        "rank": 4,
+        "rank": 5,
         "category": "Films",
         "type": "movie",
         "weeks_in_top10": 2,
         "is_new": false,
         "re_entry": false,
         "rank_change": 4,
-        "id": "Heartland||"
-      },
-      {
-        "rank": 4,
-        "category": "TV",
-        "type": "tv",
-        "weeks_in_top10": 2,
-        "is_new": false,
-        "re_entry": false,
-        "rank_change": 3,
-        "id": "Sword & Silence||Sword & Silence: Season 1"
+        "id": "Steps||"
       }
     ]
   },
   "global": {
-    "week": "2026-11-22",
+    "week": "2026-11-29",
     "items": [
       {
         "rank": 1,
         "category": "Films (English)",
         "type": "movie",
-        "weekly_views": 27600000,
-        "weeks_in_top10": 1,
-        "id": "Guarding Stars||"
+        "weekly_views": 20500000,
+        "weeks_in_top10": 2,
+        "id": "Steps||"
       },
       {
         "rank": 2,
         "category": "Films (English)",
         "type": "movie",
-        "weekly_views": 14800000,
+        "weekly_views": 17700000,
         "weeks_in_top10": 2,
-        "id": "Heartland||"
+        "id": "Guarding Stars||"
       },
       {
         "rank": 3,
         "category": "Films (English)",
         "type": "movie",
-        "weekly_views": 11400000,
+        "weekly_views": 13700000,
         "weeks_in_top10": 1,
-        "id": "Steps||"
+        "id": "The Mosquito Bowl||"
       },
       {
         "rank": 4,
         "category": "Films (English)",
         "type": "movie",
-        "weekly_views": 8400000,
-        "weeks_in_top10": 16,
-        "id": "Dr. Seuss' The Grinch||"
+        "weekly_views": 9500000,
+        "weeks_in_top10": 1,
+        "id": "Spider-Man: Brand New Day||"
       },
       {
         "rank": 5,
         "category": "Films (English)",
         "type": "movie",
-        "weekly_views": 6100000,
-        "weeks_in_top10": 1,
-        "id": "Russell Brand: Open Secret||"
+        "weekly_views": 7000000,
+        "weeks_in_top10": 17,
+        "id": "Dr. Seuss' The Grinch||"
       },
       {
         "rank": 6,
         "category": "Films (English)",
         "type": "movie",
-        "weekly_views": 5100000,
-        "weeks_in_top10": 12,
-        "id": "Despicable Me 4||"
+        "weekly_views": 4600000,
+        "weeks_in_top10": 1,
+        "id": "All for Christmas||"
       },
       {
         "rank": 7,
         "category": "Films (English)",
         "type": "movie",
-        "weekly_views": 4800000,
+        "weekly_views": 4200000,
         "weeks_in_top10": 1,
-        "id": "Obsession||"
+        "id": "Rob Lowe: The Outsider||"
       },
       {
         "rank": 8,
         "category": "Films (English)",
         "type": "movie",
-        "weekly_views": 4500000,
-        "weeks_in_top10": 2,
-        "id": "The Gospel of Christmas||"
+        "weekly_views": 4100000,
+        "weeks_in_top10": 3,
+        "id": "Heartland||"
       },
       {
         "rank": 9,
         "category": "Films (English)",
         "type": "movie",
-        "weekly_views": 3600000,
-        "weeks_in_top10": 2,
-        "id": "Allen||"
+        "weekly_views": 2700000,
+        "weeks_in_top10": 13,
+        "id": "Despicable Me 4||"
       },
       {
         "rank": 10,
         "category": "Films (English)",
         "type": "movie",
-        "weekly_views": 3100000,
-        "weeks_in_top10": 10,
-        "id": "How the Grinch Stole Christmas||"
+        "weekly_views": 2700000,
+        "weeks_in_top10": 1,
+        "id": "Insidious: Out of the Further||"
       },
       {
         "rank": 1,
         "category": "Films (Non-English)",
         "type": "movie",
-        "weekly_views": 11300000,
-        "weeks_in_top10": 2,
-        "id": "Never Surrender||"
+        "weekly_views": 9600000,
+        "weeks_in_top10": 1,
+        "id": "The Hunchback, Soul of Paris||"
       },
       {
         "rank": 2,
         "category": "Films (Non-English)",
         "type": "movie",
-        "weekly_views": 7200000,
-        "weeks_in_top10": 2,
-        "id": "The Christmas Switch||"
+        "weekly_views": 4900000,
+        "weeks_in_top10": 1,
+        "id": "Drishyam: The Conclusion||"
       },
       {
         "rank": 3,
         "category": "Films (Non-English)",
         "type": "movie",
-        "weekly_views": 4500000,
-        "weeks_in_top10": 2,
-        "id": "The Unthinkable Daughter||"
+        "weekly_views": 3500000,
+        "weeks_in_top10": 3,
+        "id": "Never Surrender||"
       },
       {
         "rank": 4,
         "category": "Films (Non-English)",
         "type": "movie",
-        "weekly_views": 3700000,
-        "weeks_in_top10": 2,
-        "id": "Daayra||"
+        "weekly_views": 3400000,
+        "weeks_in_top10": 1,
+        "id": "Pacífico||"
       },
       {
         "rank": 5,
         "category": "Films (Non-English)",
         "type": "movie",
-        "weekly_views": 2600000,
-        "weeks_in_top10": 2,
-        "id": "Ranabaali||"
+        "weekly_views": 3300000,
+        "weeks_in_top10": 3,
+        "id": "The Christmas Switch||"
       },
       {
         "rank": 6,
         "category": "Films (Non-English)",
         "type": "movie",
-        "weekly_views": 2100000,
-        "weeks_in_top10": 2,
-        "id": "The Good Lawyer||"
+        "weekly_views": 3200000,
+        "weeks_in_top10": 1,
+        "id": "Chiara Ferragni: Front Facing||"
       },
       {
         "rank": 7,
         "category": "Films (Non-English)",
         "type": "movie",
-        "weekly_views": 1600000,
-        "weeks_in_top10": 3,
-        "id": "My Best Friend||"
+        "weekly_views": 2500000,
+        "weeks_in_top10": 1,
+        "id": "Ādarsha Kutumbam House No: 47 - AK47||"
       },
       {
         "rank": 8,
         "category": "Films (Non-English)",
         "type": "movie",
-        "weekly_views": 1500000,
-        "weeks_in_top10": 3,
-        "id": "The One||"
+        "weekly_views": 2400000,
+        "weeks_in_top10": 1,
+        "id": "The Child||"
       },
       {
         "rank": 9,
         "category": "Films (Non-English)",
         "type": "movie",
-        "weekly_views": 1500000,
-        "weeks_in_top10": 3,
-        "id": "One Year to Live, Buy a Man||"
+        "weekly_views": 2200000,
+        "weeks_in_top10": 1,
+        "id": "418||"
       },
       {
         "rank": 10,
         "category": "Films (Non-English)",
         "type": "movie",
-        "weekly_views": 1400000,
-        "weeks_in_top10": 4,
+        "weekly_views": 1300000,
+        "weeks_in_top10": 5,
         "id": "Collision Course||"
       },
       {
         "rank": 1,
         "category": "TV (English)",
         "type": "tv",
-        "weekly_views": 9500000,
-        "weeks_in_top10": 2,
-        "id": "The Body||The Body: Season 1"
+        "weekly_views": 13000000,
+        "weeks_in_top10": 1,
+        "id": "The Trials of Karen Read||The Trials of Karen Read: Season 1"
       },
       {
         "rank": 2,
         "category": "TV (English)",
         "type": "tv",
-        "weekly_views": 3700000,
+        "weekly_views": 5700000,
         "weeks_in_top10": 3,
-        "id": "Black Doves||Black Doves: Season 2"
+        "id": "The Body||The Body: Season 1"
       },
       {
         "rank": 3,
         "category": "TV (English)",
         "type": "tv",
-        "weekly_views": 2300000,
-        "weeks_in_top10": 1,
-        "id": "Raw||Raw: November 16, 2026"
+        "weekly_views": 4400000,
+        "weeks_in_top10": 3,
+        "id": "From||From: Season 1"
       },
       {
         "rank": 4,
         "category": "TV (English)",
         "type": "tv",
-        "weekly_views": 2200000,
-        "weeks_in_top10": 3,
-        "id": "Taken: Natalee Holloway||Taken: Natalee Holloway: Season 1"
+        "weekly_views": 4200000,
+        "weeks_in_top10": 1,
+        "id": "The Hunting Wives||The Hunting Wives: Season 2"
       },
       {
         "rank": 5,
         "category": "TV (English)",
         "type": "tv",
-        "weekly_views": 2200000,
-        "weeks_in_top10": 2,
-        "id": "Doozie's Doghouse||Doozie's Doghouse: Season 1"
+        "weekly_views": 3900000,
+        "weeks_in_top10": 1,
+        "id": "Nate Bargatze: Good For Nathan||"
       },
       {
         "rank": 6,
         "category": "TV (English)",
         "type": "tv",
-        "weekly_views": 2100000,
-        "weeks_in_top10": 8,
-        "id": "Black Doves||Black Doves: Season 1"
+        "weekly_views": 3600000,
+        "weeks_in_top10": 1,
+        "id": "Salish's 12 Games of Christmas||Salish's 12 Games of Christmas: Season 1"
       },
       {
         "rank": 7,
         "category": "TV (English)",
         "type": "tv",
-        "weekly_views": 1800000,
-        "weeks_in_top10": 6,
-        "id": "Danny Go!||Danny Go!: Season 2"
+        "weekly_views": 2800000,
+        "weeks_in_top10": 1,
+        "id": "Danny Go!||Danny Go!: Season 3"
       },
       {
         "rank": 8,
         "category": "TV (English)",
         "type": "tv",
-        "weekly_views": 1500000,
-        "weeks_in_top10": 2,
-        "id": "Power||Power: Season 1"
+        "weekly_views": 2400000,
+        "weeks_in_top10": 1,
+        "id": "Mark Rober's CrunchLabs||Mark Rober's CrunchLabs: Season 6"
       },
       {
         "rank": 9,
         "category": "TV (English)",
         "type": "tv",
-        "weekly_views": 1500000,
-        "weeks_in_top10": 5,
-        "id": "Nobody Wants This||Nobody Wants This: Season 3"
+        "weekly_views": 2400000,
+        "weeks_in_top10": 4,
+        "id": "Black Doves||Black Doves: Season 2"
       },
       {
         "rank": 10,
         "category": "TV (English)",
         "type": "tv",
-        "weekly_views": 1400000,
-        "weeks_in_top10": 10,
-        "id": "Danny Go!||Danny Go!: Season 1"
+        "weekly_views": 2200000,
+        "weeks_in_top10": 1,
+        "id": "Raw||Raw: November 23, 2026"
       },
       {
         "rank": 1,
         "category": "TV (Non-English)",
         "type": "tv",
-        "weekly_views": 5800000,
-        "weeks_in_top10": 1,
-        "id": "The Law of Beasts||The Law of Beasts: Season 1"
+        "weekly_views": 3600000,
+        "weeks_in_top10": 2,
+        "id": "The Blue Road||The Blue Road: Limited Series"
       },
       {
         "rank": 2,
         "category": "TV (Non-English)",
         "type": "tv",
-        "weekly_views": 4400000,
+        "weekly_views": 2500000,
         "weeks_in_top10": 2,
-        "id": "Murder in Galicia||Murder in Galicia: Limited Series"
+        "id": "The Law of Beasts||The Law of Beasts: Season 1"
       },
       {
         "rank": 3,
         "category": "TV (Non-English)",
         "type": "tv",
-        "weekly_views": 4300000,
-        "weeks_in_top10": 2,
+        "weekly_views": 2200000,
+        "weeks_in_top10": 3,
         "id": "The Empress||The Empress: Season 3"
       },
       {
         "rank": 4,
         "category": "TV (Non-English)",
         "type": "tv",
-        "weekly_views": 3600000,
-        "weeks_in_top10": 2,
-        "id": "Alicia's Law||Alicia's Law: Season 1"
+        "weekly_views": 1900000,
+        "weeks_in_top10": 1,
+        "id": "Always on Call||Always on Call: Season 1"
       },
       {
         "rank": 5,
         "category": "TV (Non-English)",
         "type": "tv",
-        "weekly_views": 2500000,
-        "weeks_in_top10": 5,
-        "id": "Lupin||Lupin: Part 4"
+        "weekly_views": 1800000,
+        "weeks_in_top10": 1,
+        "id": "Toos: The Van der Valk Kidnapping||Toos: The Van der Valk Kidnapping: Limited Series"
       },
       {
         "rank": 6,
         "category": "TV (Non-English)",
         "type": "tv",
-        "weekly_views": 2400000,
-        "weeks_in_top10": 1,
-        "id": "ChiaroScuro||ChiaroScuro: Season 1"
+        "weekly_views": 1700000,
+        "weeks_in_top10": 3,
+        "id": "Alicia's Law||Alicia's Law: Season 1"
       },
       {
         "rank": 7,
         "category": "TV (Non-English)",
         "type": "tv",
-        "weekly_views": 2300000,
-        "weeks_in_top10": 1,
-        "id": "The Blue Road||The Blue Road: Limited Series"
+        "weekly_views": 1600000,
+        "weeks_in_top10": 6,
+        "id": "Lupin||Lupin: Part 4"
       },
       {
         "rank": 8,
         "category": "TV (Non-English)",
         "type": "tv",
-        "weekly_views": 2200000,
-        "weeks_in_top10": 4,
-        "id": "Dead-End Job||Dead-End Job: Limited Series"
+        "weekly_views": 1500000,
+        "weeks_in_top10": 3,
+        "id": "100 Days of Deception||100 Days of Deception: Limited Series"
       },
       {
         "rank": 9,
         "category": "TV (Non-English)",
         "type": "tv",
-        "weekly_views": 2100000,
-        "weeks_in_top10": 7,
-        "id": "Doctor X: Mafia in White||Doctor X: Mafia in White: Limited Series"
+        "weekly_views": 1500000,
+        "weeks_in_top10": 1,
+        "id": "Stranded with my Mother-in-Law||Stranded with my Mother-in-Law: Season 4"
       },
       {
         "rank": 10,
         "category": "TV (Non-English)",
         "type": "tv",
-        "weekly_views": 1900000,
+        "weekly_views": 1500000,
         "weeks_in_top10": 3,
-        "id": "Anaesthesia||Anaesthesia: Season 1"
+        "id": "Murder in Galicia||Murder in Galicia: Limited Series"
       }
     ]
   },
   "daily": null,
   "titles": {
-    "Possible Love||": {
-      "id": "Possible Love||",
-      "show_title": "Possible Love",
+    "Spider-Man: Brand New Day||": {
+      "id": "Spider-Man: Brand New Day||",
+      "show_title": "Spider-Man: Brand New Day",
       "season_title": null,
       "type": "movie",
-      "title_ko": "가능한 사랑",
+      "title_ko": "스파이더맨: 브랜드 뉴 데이",
       "year": "2026",
       "genres": [
-        "드라마"
+        "SF",
+        "액션",
+        "모험"
       ],
       "cast": [
-        "전도연",
-        "설경구",
-        "조인성",
-        "조여정",
-        "조유리"
+        "톰 홀랜드",
+        "세이디 싱크",
+        "트라멜 틸만",
+        "젠데이아",
+        "제이콥 배털런"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/7UAzxqezg5yvZyK3k62wOAzg0Zs.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
-      "vote": 7.6,
+      "poster": "https://image.tmdb.org/t/p/w500/mt6uZzy7DAsncHlGGzMsyNgLR6v.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+      "vote": 8.446,
       "ai": {
-        "synopsis_ko": "해고 노동자와 그의 아내, 그리고 다큐멘터리 감독과 그녀의 남편이 등장합니다. 서로 다른 자리에서 살아온 두 부부는 한 편의 다큐멘터리 제작을 계기로 만나게 됩니다. 카메라를 사이에 두고 마주한 네 사람은 서로의 다른 삶과 그동안 드러내지 않았던 욕망을 조금씩 들여다보게 됩니다.",
+        "synopsis_ko": "4년 전 소중한 사람들을 지키기 위해 모두의 기억에서 사라진 피터 파커는 친절한 이웃 스파이더맨으로 뉴욕을 지키며 고독한 삶을 이어가고 있습니다. 그러던 어느 날, 예상치 못한 DNA 변이로 통제할 수 없는 힘에 휩싸이고, 그의 진짜 정체를 알고 있는 적과도 마주하게 됩니다. 타인의 의식을 조종하는 정체불명의 존재 때문에 누구든 피터를 노리는 적이 될 수 있는 혼란 속에서, 그는 다시 위험에 처한 MJ와 모두를 지키기 위해 스파이더맨으로 나섭니다.",
         "watch_points": [
-          "전도연, 설경구, 조인성, 조여정, 조유리가 한 작품에서 만들어내는 연기 앙상블을 보는 재미가 있습니다.",
-          "해고 노동자의 가정과 다큐멘터리 감독의 가정이라는 서로 다른 두 삶이 맞닿으며 생기는 긴장감에 주목해 보시면 좋습니다.",
-          "다큐멘터리 제작이라는 설정을 통해 누군가를 기록하고, 기록되는 관계를 생각해 보게 합니다."
+          "모두의 기억에서 사라진 뒤 홀로 살아가는 피터 파커의 고독한 일상이 이야기의 출발점이 됩니다.",
+          "DNA 변이로 통제 불가능해진 힘이 스파이더맨에게 어떤 새로운 시련이 되는지 지켜보는 재미가 있습니다.",
+          "톰 홀랜드와 젠데이아, 제이콥 배털런에 세이디 싱크, 트라멜 틸만이 합류한 출연진의 호흡도 눈여겨볼 만합니다."
         ],
-        "recommend_reason": "인물들의 관계와 감정을 차분히 따라가는 한국 드라마 영화를 좋아하시는 분께 추천드립니다. 연기파 배우들이 두 부부의 삶과 숨은 욕망을 그려내는 작품으로, 공개 후 넷플릭스 TOP10에도 이름을 올리며 관심을 받았습니다.",
+        "recommend_reason": "톰 홀랜드의 스파이더맨 이야기를 이어서 보고 싶었던 분께 추천합니다. 공개 첫 주 글로벌 시청수 950만 회로 TOP10에 진입하며 많은 관심을 받고 있어 지금 함께 보기 좋은 작품입니다.",
         "recommend_for": [
-          "배우 연기에 집중하는 분",
-          "관계 드라마를 좋아하는 분"
+          "마블 히어로 팬",
+          "액션 블록버스터 애호가",
+          "시리즈 정주행 관객"
         ],
         "mood_tags": [
-          "잔잔한 긴장감",
-          "사색적인",
-          "현실적인"
+          "스펙터클",
+          "긴장감",
+          "고독한 영웅"
         ],
         "confidence": "high",
-        "generated_at": "2026-11-12T03:36:34+00:00",
+        "generated_at": "2026-12-02T17:59:57+00:00",
         "model": "claude-opus-5-5",
-        "tmdb_id": 1483525
+        "tmdb_id": 969681
       }
     },
     "In the Grey||": {
@@ -727,277 +690,91 @@
         "tmdb_id": 1122573
       }
     },
-    "Never Surrender||": {
-      "id": "Never Surrender||",
-      "show_title": "Never Surrender",
+    "The Mosquito Bowl||": {
+      "id": "The Mosquito Bowl||",
+      "show_title": "The Mosquito Bowl",
       "season_title": null,
       "type": "movie",
-      "title_ko": "네버 서렌더",
+      "title_ko": "모스키토 볼: 전장의 마지막 터치다운",
       "year": "2026",
       "genres": [
-        "액션",
-        "범죄",
-        "스릴러"
-      ],
-      "cast": [
-        "Lukman Sardi",
-        "Callista Arum",
-        "Sulthan Hamonangan",
-        "Derby Romero",
-        "Donny Alamsyah"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/9wypfSz5OyWnew6mt5hviGw6WhM.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/umxN2kMcUm6VoxSOdcEcQoXuC4q.jpg",
-      "vote": 7.1,
-      "ai": {
-        "synopsis_ko": "인도네시아 액션 스릴러 「네버 서렌더」(원제: Serangan Balik)는 외딴집에서 벌어지는 생존극입니다. 어느 날 이 외딴집에 무자비한 갱단이 들이닥칩니다. 죄책감에 시달리며 살아가던 전직 군인은 남이나 다름없던 손주들과 함께 위기에 맞서야 하는 상황에 놓입니다.",
-        "watch_points": [
-          "외딴집이라는 고립된 공간에서 갱단과 맞서는 긴장감 있는 생존 액션을 즐길 수 있습니다.",
-          "과거의 죄책감을 안고 사는 전직 군인이라는 인물 설정이 액션에 감정적인 무게를 더합니다.",
-          "서먹한 할아버지와 손주들이 위기 속에서 힘을 합쳐야 하는 관계 구도가 흥미를 끕니다."
-        ],
-        "recommend_reason": "한정된 공간에서 펼쳐지는 생존형 액션 스릴러를 좋아하시는 분께 추천합니다. 공개 첫 주 글로벌 TOP10에 진입해 주간 시청수 1,100만 회를 기록하며 관심을 모은 작품입니다.",
-        "recommend_for": [
-          "액션 영화 팬",
-          "스릴러 마니아",
-          "인도네시아 영화가 궁금한 분"
-        ],
-        "mood_tags": [
-          "긴장감",
-          "생존극",
-          "가족 드라마"
-        ],
-        "confidence": "high",
-        "generated_at": "2026-11-22T02:49:23+00:00",
-        "model": "claude-opus-5-5",
-        "tmdb_id": 1616687
-      }
-    },
-    "Heartland||": {
-      "id": "Heartland||",
-      "show_title": "Heartland",
-      "season_title": null,
-      "type": "movie",
-      "title_ko": "하트랜드",
-      "year": "2026",
-      "genres": [
-        "스릴러",
-        "미스터리"
-      ],
-      "cast": [
-        "제시카 차스테인",
-        "Carter Faith",
-        "Ross Lynch",
-        "존 호크스",
-        "개렛 헤들런드"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/pg8me0oPc8CGEEmpgwqZ1EMmKnx.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/psTMZj8gvsfYVfvd7FZCHH4xL6P.jpg",
-      "vote": 6.293,
-      "ai": {
-        "synopsis_ko": "한때 컨트리 음악계의 슈퍼스타였던 미스티 존스는 무대를 떠나 은둔 생활을 이어가고 있습니다. 그러던 중 떠오르는 신예 컨트리 가수인 조카가 실종되자, 그녀는 직접 사건을 조사하기 시작합니다. 조사를 이어갈수록 미스티는 자신이 외면해 온 과거와 내슈빌 음악계의 어두운 이면을 마주하게 됩니다.",
-        "watch_points": [
-          "은퇴한 컨트리 스타를 연기하는 제시카 차스테인이 극을 어떻게 이끌어 가는지 지켜보는 재미가 있습니다.",
-          "화려한 음악의 도시 내슈빌의 뒤편을 비추는 스릴러·미스터리 분위기가 인상적입니다.",
-          "겉으로 보이는 모습과 다른 인물들 사이에서 쌓여 가는 의심과 긴장감에 주목해 보세요."
-        ],
-        "recommend_reason": "음악 산업을 배경으로 한 미스터리나 인물 중심의 스릴러를 좋아하시는 분께 추천합니다. 공개 첫 주에 넷플릭스 글로벌 TOP10에 진입해 주간 시청수 730만 회를 기록하며 관심을 모으고 있습니다.",
-        "recommend_for": [
-          "스릴러 마니아",
-          "미스터리 추리 팬",
-          "컨트리 음악 애호가"
-        ],
-        "mood_tags": [
-          "긴장감 있는",
-          "어두운",
-          "미스터리한"
-        ],
-        "confidence": "high",
-        "generated_at": "2026-11-18T04:02:16+00:00",
-        "model": "claude-opus-5-5",
-        "tmdb_id": 1543469
-      }
-    },
-    "Backrooms||": {
-      "id": "Backrooms||",
-      "show_title": "Backrooms",
-      "season_title": null,
-      "type": "movie",
-      "title_ko": "백룸",
-      "year": "2026",
-      "genres": [
-        "공포",
-        "미스터리",
-        "SF"
-      ],
-      "cast": [
-        "치웨텔 에지오포",
-        "레나테 레인스베",
-        "핀 베넷",
-        "루키타 맥스웰",
-        "마크 듀플래스"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/tcqLtpb8EUDqbct2YFl8ZGNfP2p.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
-      "vote": 6.984,
-      "ai": {
-        "synopsis_ko": "가구점을 운영하는 클라크는 어느 날 가게 지하실에서 이상한 통로를 발견합니다. 그 너머에는 누렇게 바랜 벽지와 윙윙거리는 형광등, 축축한 카펫이 깔린 텅 빈 방들이 끝없이 이어져 있습니다. 낯설면서도 어딘가 익숙한 이 공간에 매료된 클라크는 탐색을 시작하고, 그를 상담해 온 치료사 메리도 이 수수께끼의 차원에 발을 들이게 됩니다. 그러나 안으로 들어갈수록 공간은 상식을 벗어나 뒤틀리고, 미로 어딘가에서 정체 모를 무언가의 기척이 느껴지기 시작합니다.",
-        "watch_points": [
-          "누런 벽지와 형광등 소음, 축축한 카펫으로 채워진 텅 빈 방들이 만들어내는 기묘한 분위기를 눈여겨볼 만합니다.",
-          "익숙한 듯 낯선 공간이 점점 뒤틀리며 방향 감각을 흐리는 연출이 서서히 긴장감을 쌓아 올립니다.",
-          "치웨텔 에지오포와 레나테 레인스베가 각각 가구점 주인과 치료사로 만나 미지의 공간에 들어서는 과정을 지켜보는 재미가 있습니다."
-        ],
-        "recommend_reason": "갑작스러운 놀라움보다 공간 자체가 주는 불안과 미스터리를 즐기시는 분께 권해 드립니다. 공포와 SF가 결합된 독특한 설정으로 공개 직후 넷플릭스 TOP10에 진입하며 관심을 모으고 있습니다.",
-        "recommend_for": [
-          "미스터리 공포 마니아",
-          "기묘한 공간물을 좋아하는 분",
-          "혼자 몰입해서 보고 싶은 분"
-        ],
-        "mood_tags": [
-          "으스스한",
-          "몽환적인",
-          "긴장감 있는"
-        ],
-        "confidence": "high",
-        "generated_at": "2026-11-18T04:01:53+00:00",
-        "model": "claude-opus-5-5",
-        "tmdb_id": 1083381
-      }
-    },
-    "Guarding Stars||": {
-      "id": "Guarding Stars||",
-      "show_title": "Guarding Stars",
-      "season_title": null,
-      "type": "movie",
-      "title_ko": "스타의 보디가드",
-      "year": "2026",
-      "genres": [
-        "로맨스",
-        "코미디"
-      ],
-      "cast": [
-        "레이튼 미스터",
-        "재러드 파달레키",
-        "앤디 맥도웰",
-        "Noah LaLonde",
-        "Shaun Johnston"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
-      "vote": 6.9,
-      "ai": {
-        "synopsis_ko": "연말을 맞아 원칙을 철저히 지키는 철벽 경호원이 매력적인 액션 스타의 경호를 맡게 됩니다. 성향이 전혀 다른 두 사람이 함께 시간을 보내면서 둘 사이에는 묘한 기류가 흐르기 시작합니다. 그러는 사이 숨겨져 있던 비밀이 하나둘 드러나고, 평범하게 지나갈 줄 알았던 크리스마스는 점점 복잡하게 꼬여 갑니다.",
-        "watch_points": [
-          "원칙주의 경호원과 자유분방한 액션 스타라는 대비되는 조합이 만들어 내는 티격태격 로맨틱 코미디의 재미를 느낄 수 있습니다.",
-          "크리스마스 연휴를 배경으로 한 만큼 따뜻하고 들뜬 연말 분위기를 함께 즐길 수 있습니다.",
-          "레이튼 미스터, 재러드 파달레키, 앤디 맥도웰 등 반가운 배우들이 한 작품에 모였다는 점도 눈여겨볼 만합니다."
-        ],
-        "recommend_reason": "연말에 부담 없이 웃으며 볼 수 있는 로맨틱 코미디를 찾는 분께 추천합니다. 넷플릭스 글로벌 TOP10에 오르며 한 주 동안 약 2,760만 시청수를 기록한 만큼, 많은 시청자가 함께 즐긴 시즌 작품입니다.",
-        "recommend_for": [
-          "로맨틱 코미디 팬",
-          "연말 분위기를 즐기고 싶은 분",
-          "연인과 함께"
-        ],
-        "mood_tags": [
-          "설렘",
-          "유쾌함",
-          "크리스마스"
-        ],
-        "confidence": "high",
-        "generated_at": "2026-11-25T05:14:32+00:00",
-        "model": "claude-opus-5-5",
-        "tmdb_id": 1551025
-      }
-    },
-    "Dirty Money||": {
-      "id": "Dirty Money||",
-      "show_title": "Dirty Money",
-      "season_title": null,
-      "type": "movie",
-      "title_ko": "더러운 돈에 손대지 마라",
-      "year": "2024",
-      "genres": [
-        "범죄",
-        "액션",
+        "전쟁",
         "드라마"
       ],
       "cast": [
-        "정우",
-        "김대명",
-        "박병은",
-        "조현철",
-        "정해균"
+        "니콜라스 갈리친",
+        "빌 스카스가드",
+        "Ray Nicholson",
+        "Tom Francis",
+        "Brent Comer"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/2XkmblX1FB1v4Pb9GQlmhSe861e.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/4rvzMXyQRC0hVFKFNDSGxjgxy76.jpg",
-      "vote": 5.6,
+      "poster": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+      "vote": 7.5,
       "ai": {
-        "synopsis_ko": "수사도, 뒷돈을 챙기는 부업도 늘 함께하는 생계형 형사 명득과 동혁의 이야기입니다. 우연히 범죄 조직의 검은돈에 대한 정보를 입수한 두 사람은 인생 역전을 꿈꾸며, 신고도 추적도 할 수 없는 그 돈을 훔치기로 계획합니다. 그러나 완벽하다고 믿었던 계획은 현장에서 예상치 못한 방향으로 꼬이기 시작하고, 두 사람은 점점 궁지에 몰리게 됩니다.",
+        "synopsis_ko": "진주만 공습 이후, 대학 미식축구 무대에서 이름을 날리던 스타 선수 네 명이 미국 해병대에 자원입대합니다. 경기장의 동료였던 이들은 이제 전장의 전우로서 함께 전쟁을 겪게 됩니다. 영화는 이들이 전우애의 힘과 전쟁이 요구하는 대가를 깨달아 가는 과정을 그립니다.",
         "watch_points": [
-          "경찰이면서 범죄를 계획하는 두 형사라는 설정이 만들어 내는 아이러니한 긴장감을 느껴 보세요.",
-          "정우와 김대명이 보여 주는 오랜 파트너 형사 콤비의 호흡이 극의 중심을 단단히 잡아 줍니다.",
-          "계획이 어긋나면서 조여 오는 압박감이 범죄 액션 드라마 특유의 몰입감을 더합니다."
+          "미식축구 스타에서 해병대원으로 변신한 네 청년의 이야기라는 독특한 출발점이 눈길을 끕니다.",
+          "니콜라스 갈리친, 빌 스카스가드 등 출연진이 그려내는 인물들의 관계를 지켜보는 재미가 있습니다.",
+          "전우애와 전쟁의 대가라는 묵직한 주제를 드라마로 풀어낸다는 점에 주목해 보셔도 좋습니다."
         ],
-        "recommend_reason": "평범한 형사들이 한순간의 욕심으로 위기에 빠지는 한국형 범죄 드라마를 좋아하시는 분께 추천드립니다. 넷플릭스 TOP10에 7주 동안 이름을 올릴 만큼 꾸준히 사랑받은 작품이라 부담 없이 선택하셔도 좋습니다.",
+        "recommend_reason": "스포츠와 전쟁 드라마가 만나는 이야기, 청춘들의 우정과 성장을 다룬 작품을 좋아하시는 분께 추천합니다. 공개 첫 주에 글로벌 시청수 약 1,370만 회를 기록하며 넷플릭스 TOP10에 진입해 많은 관심을 받고 있습니다.",
         "recommend_for": [
-          "범죄 스릴러 마니아",
-          "한국 형사물 팬",
-          "배우 정우·김대명 팬"
+          "전쟁 드라마 팬",
+          "우정과 성장 이야기를 좋아하는 분"
         ],
         "mood_tags": [
-          "긴장감",
-          "어두운 분위기",
-          "생계형 범죄극"
+          "묵직한",
+          "진지한",
+          "뭉클한"
         ],
         "confidence": "high",
-        "generated_at": "2026-11-25T05:14:44+00:00",
+        "generated_at": "2026-12-02T18:00:03+00:00",
         "model": "claude-opus-5-5",
-        "tmdb_id": 572195
+        "tmdb_id": 1458300
       }
     },
-    "One Year to Live, Buy a Man||": {
-      "id": "One Year to Live, Buy a Man||",
-      "show_title": "One Year to Live, Buy a Man",
+    "Possible Love||": {
+      "id": "Possible Love||",
+      "show_title": "Possible Love",
       "season_title": null,
       "type": "movie",
-      "title_ko": "시한부 1년, 남자를 사다",
+      "title_ko": "가능한 사랑",
       "year": "2026",
       "genres": [
-        "로맨스",
-        "드라마",
-        "코미디"
+        "드라마"
       ],
       "cast": [
-        "시바사키 코우",
-        "아카소 에이지",
-        "츠츠이 미치타카",
-        "니시다 나오미",
-        "나루미 유이"
+        "전도연",
+        "설경구",
+        "조인성",
+        "조여정",
+        "조유리"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/lkEQXQ1YpMCzCrLOBxHLGdCHLVb.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/6vGH7JZFLzFawpwCcnNweF8j3KD.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/7UAzxqezg5yvZyK3k62wOAzg0Zs.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
       "vote": 7.6,
       "ai": {
-        "synopsis_ko": "절약밖에 모르고 살아온 마흔 살의 유이가 이야기의 중심입니다. 제목이 암시하듯 남은 시간이 1년이라는 상황에서, 그녀는 처음으로 거금을 쓰기로 결심하고 클럽 호스트 세나를 '삽니다'. 이렇게 계약으로 시작된 두 사람의 관계가 예상하지 못한 방향으로 흘러가기 시작합니다.",
+        "synopsis_ko": "해고 노동자와 그의 아내, 그리고 다큐멘터리 감독과 그녀의 남편이 등장합니다. 서로 다른 자리에서 살아온 두 부부는 한 편의 다큐멘터리 제작을 계기로 만나게 됩니다. 카메라를 사이에 두고 마주한 네 사람은 서로의 다른 삶과 그동안 드러내지 않았던 욕망을 조금씩 들여다보게 됩니다.",
         "watch_points": [
-          "평생 아끼기만 하던 사람이 처음으로 큰돈을 쓰기로 결심하는 설정이 흥미로운 출발점이 됩니다.",
-          "돈으로 시작된 계약 관계라는 독특한 구도가 로맨스와 코미디, 드라마를 함께 이끌어 갑니다.",
-          "시바사키 코우, 아카소 에이지 등 일본 배우들의 연기 호흡을 지켜보는 재미가 있습니다."
+          "전도연, 설경구, 조인성, 조여정, 조유리가 한 작품에서 만들어내는 연기 앙상블을 보는 재미가 있습니다.",
+          "해고 노동자의 가정과 다큐멘터리 감독의 가정이라는 서로 다른 두 삶이 맞닿으며 생기는 긴장감에 주목해 보시면 좋습니다.",
+          "다큐멘터리 제작이라는 설정을 통해 누군가를 기록하고, 기록되는 관계를 생각해 보게 합니다."
         ],
-        "recommend_reason": "가볍게 웃다가도 삶과 관계에 대해 한 번쯤 생각해 보고 싶은 분께 추천드립니다. 공개 후 넷플릭스 글로벌 TOP10에 진입해 한 주 동안 약 250만 회의 시청수를 기록한 작품입니다.",
+        "recommend_reason": "인물들의 관계와 감정을 차분히 따라가는 한국 드라마 영화를 좋아하시는 분께 추천드립니다. 연기파 배우들이 두 부부의 삶과 숨은 욕망을 그려내는 작품으로, 공개 후 넷플릭스 TOP10에도 이름을 올리며 관심을 받았습니다.",
         "recommend_for": [
-          "일본 로맨스 영화 팬",
-          "잔잔한 휴먼 드라마를 좋아하는 분"
+          "배우 연기에 집중하는 분",
+          "관계 드라마를 좋아하는 분"
         ],
         "mood_tags": [
-          "로맨틱 코미디",
-          "따뜻한",
-          "씁쓸달콤한"
+          "잔잔한 긴장감",
+          "사색적인",
+          "현실적인"
         ],
         "confidence": "high",
-        "generated_at": "2026-11-11T02:33:08+00:00",
+        "generated_at": "2026-11-12T03:36:34+00:00",
         "model": "claude-opus-5-5",
-        "tmdb_id": 1654940
+        "tmdb_id": 1483525
       }
     },
     "Steps||": {
@@ -1048,52 +825,233 @@
         "tmdb_id": 1595124
       }
     },
-    "David||": {
-      "id": "David||",
-      "show_title": "David",
+    "Guarding Stars||": {
+      "id": "Guarding Stars||",
+      "show_title": "Guarding Stars",
       "season_title": null,
       "type": "movie",
-      "title_ko": "다윗",
-      "year": "2025",
+      "title_ko": "스타의 보디가드",
+      "year": "2026",
       "genres": [
-        "애니메이션",
-        "가족",
-        "드라마",
-        "역사",
-        "모험"
+        "로맨스",
+        "코미디"
       ],
       "cast": [
-        "브랜든 잉그만",
-        "브라이언 스티발레",
-        "Shahar Taboch",
-        "Aaron Tavaler",
-        "Hector"
+        "레이튼 미스터",
+        "재러드 파달레키",
+        "앤디 맥도웰",
+        "Noah LaLonde",
+        "Shaun Johnston"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/tGmTssnoltCCZBY7ys4lYRTFYFj.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/mZ6J2g6HCV2gj3iuCdSxcyBXq9c.jpg",
-      "vote": 8.078,
+      "poster": "https://image.tmdb.org/t/p/w500/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
+      "vote": 6.9,
       "ai": {
-        "synopsis_ko": "평범한 소년 다윗은 어느 날 선지자 사무엘로부터 장차 왕이 될 운명이라는 말을 듣습니다. 하지만 그 말이 무엇을 뜻하는지 깨닫기도 전에, 그는 전쟁의 한가운데로 휘말려 들어갑니다. 모두가 숨을 죽인 전장에서 다윗은 세상이 두려워하는 거인 골리앗과 마주하게 됩니다. 성경 속 다윗의 이야기를 바탕으로 한 애니메이션 영화입니다.",
+        "synopsis_ko": "연말을 맞아 원칙을 철저히 지키는 철벽 경호원이 매력적인 액션 스타의 경호를 맡게 됩니다. 성향이 전혀 다른 두 사람이 함께 시간을 보내면서 둘 사이에는 묘한 기류가 흐르기 시작합니다. 그러는 사이 숨겨져 있던 비밀이 하나둘 드러나고, 평범하게 지나갈 줄 알았던 크리스마스는 점점 복잡하게 꼬여 갑니다.",
         "watch_points": [
-          "잘 알려진 다윗과 골리앗 이야기를 애니메이션으로 옮겨, 어린 소년의 시선에서 다시 따라가 볼 수 있습니다.",
-          "거대한 거인 앞에 선 작은 소년이라는 대비가 애니메이션 화면 위에서 어떻게 표현되는지 지켜보는 재미가 있습니다.",
-          "갑작스럽게 주어진 운명을 받아들여 가는 다윗의 내면에 초점을 맞춘 성장 드라마로도 감상할 수 있습니다."
+          "원칙주의 경호원과 자유분방한 액션 스타라는 대비되는 조합이 만들어 내는 티격태격 로맨틱 코미디의 재미를 느낄 수 있습니다.",
+          "크리스마스 연휴를 배경으로 한 만큼 따뜻하고 들뜬 연말 분위기를 함께 즐길 수 있습니다.",
+          "레이튼 미스터, 재러드 파달레키, 앤디 맥도웰 등 반가운 배우들이 한 작품에 모였다는 점도 눈여겨볼 만합니다."
         ],
-        "recommend_reason": "아이와 함께 성경 속 이야기나 역사 모험물을 즐기고 싶은 분께 추천해 드립니다. 넷플릭스 TOP10에 오르며 관심을 모은 작품으로, 가족이 함께 용기와 운명에 대해 이야기 나누기 좋은 영화입니다.",
+        "recommend_reason": "연말에 부담 없이 웃으며 볼 수 있는 로맨틱 코미디를 찾는 분께 추천합니다. 넷플릭스 글로벌 TOP10에 오르며 한 주 동안 약 2,760만 시청수를 기록한 만큼, 많은 시청자가 함께 즐긴 시즌 작품입니다.",
         "recommend_for": [
-          "가족과 함께",
-          "성경 이야기에 관심 있는 분",
-          "애니메이션 모험물 팬"
+          "로맨틱 코미디 팬",
+          "연말 분위기를 즐기고 싶은 분",
+          "연인과 함께"
         ],
         "mood_tags": [
-          "감동적인",
-          "웅장한",
-          "성장 드라마"
+          "설렘",
+          "유쾌함",
+          "크리스마스"
         ],
         "confidence": "high",
-        "generated_at": "2026-11-25T05:14:59+00:00",
+        "generated_at": "2026-11-25T05:14:32+00:00",
         "model": "claude-opus-5-5",
-        "tmdb_id": 1167307
+        "tmdb_id": 1551025
+      }
+    },
+    "Lake Placid 3||": {
+      "id": "Lake Placid 3||",
+      "show_title": "Lake Placid 3",
+      "season_title": null,
+      "type": "movie",
+      "title_ko": "플래시드 3",
+      "year": "2010",
+      "genres": [
+        "공포",
+        "액션",
+        "SF",
+        "스릴러"
+      ],
+      "cast": [
+        "Colin Ferguson",
+        "Yancy Butler",
+        "Kirsty Mitchell",
+        "Kacey Barnfield",
+        "마이클 아이언사이드"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/aHH3fy5ZVs4nrzNLZYIe1p2PJSc.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/zCJqzdXCKBnkIL5S618bDq4dMbT.jpg",
+      "vote": 4.993,
+      "ai": {
+        "synopsis_ko": "수렵감시관이 가족과 함께 한때 살인 악어들의 본거지였던 레이크 플래시드 인근으로 이주합니다. 마을 주민들은 이제 악어들이 모두 사라져 평화를 되찾았다고 믿고 있습니다. 그런데 장난기 많은 어린 아들이 새끼 악어를 발견하고, 어른들 몰래 먹이를 주며 키우기 시작합니다. 악어들은 놀라울 만큼 빠르게 자라나고, 평온해 보이던 호숫가에 점점 불길한 기운이 감돌기 시작합니다.",
+        "watch_points": [
+          "평화롭다고 믿었던 호숫가 마을에 다시 위협이 스며드는 과정이 긴장감을 만들어 냅니다.",
+          "아이가 몰래 악어를 키운다는 설정이 평범한 가족 이야기를 공포물로 바꿔 놓는 출발점이 됩니다.",
+          "Colin Ferguson, Yancy Butler, 마이클 아이언사이드 등이 출연해 크리처 액션 장르의 분위기를 이끕니다."
+        ],
+        "recommend_reason": "거대 생명체가 등장하는 크리처 호러와 액션을 가볍게 즐기고 싶은 분께 추천해 드립니다. 넷플릭스 TOP10에 1주간 이름을 올린 작품으로, 부담 없이 볼 수 있는 장르 영화를 찾을 때 선택지가 될 만합니다.",
+        "recommend_for": [
+          "크리처 영화 팬",
+          "가볍게 볼 공포 액션을 찾는 분"
+        ],
+        "mood_tags": [
+          "긴장감",
+          "크리처 호러",
+          "B급 감성"
+        ],
+        "confidence": "high",
+        "generated_at": "2026-12-02T18:00:10+00:00",
+        "model": "claude-opus-5-5",
+        "tmdb_id": 44037
+      }
+    },
+    "Backrooms||": {
+      "id": "Backrooms||",
+      "show_title": "Backrooms",
+      "season_title": null,
+      "type": "movie",
+      "title_ko": "백룸",
+      "year": "2026",
+      "genres": [
+        "공포",
+        "미스터리",
+        "SF"
+      ],
+      "cast": [
+        "치웨텔 에지오포",
+        "레나테 레인스베",
+        "핀 베넷",
+        "루키타 맥스웰",
+        "마크 듀플래스"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/tcqLtpb8EUDqbct2YFl8ZGNfP2p.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
+      "vote": 6.984,
+      "ai": {
+        "synopsis_ko": "가구점을 운영하는 클라크는 어느 날 가게 지하실에서 이상한 통로를 발견합니다. 그 너머에는 누렇게 바랜 벽지와 윙윙거리는 형광등, 축축한 카펫이 깔린 텅 빈 방들이 끝없이 이어져 있습니다. 낯설면서도 어딘가 익숙한 이 공간에 매료된 클라크는 탐색을 시작하고, 그를 상담해 온 치료사 메리도 이 수수께끼의 차원에 발을 들이게 됩니다. 그러나 안으로 들어갈수록 공간은 상식을 벗어나 뒤틀리고, 미로 어딘가에서 정체 모를 무언가의 기척이 느껴지기 시작합니다.",
+        "watch_points": [
+          "누런 벽지와 형광등 소음, 축축한 카펫으로 채워진 텅 빈 방들이 만들어내는 기묘한 분위기를 눈여겨볼 만합니다.",
+          "익숙한 듯 낯선 공간이 점점 뒤틀리며 방향 감각을 흐리는 연출이 서서히 긴장감을 쌓아 올립니다.",
+          "치웨텔 에지오포와 레나테 레인스베가 각각 가구점 주인과 치료사로 만나 미지의 공간에 들어서는 과정을 지켜보는 재미가 있습니다."
+        ],
+        "recommend_reason": "갑작스러운 놀라움보다 공간 자체가 주는 불안과 미스터리를 즐기시는 분께 권해 드립니다. 공포와 SF가 결합된 독특한 설정으로 공개 직후 넷플릭스 TOP10에 진입하며 관심을 모으고 있습니다.",
+        "recommend_for": [
+          "미스터리 공포 마니아",
+          "기묘한 공간물을 좋아하는 분",
+          "혼자 몰입해서 보고 싶은 분"
+        ],
+        "mood_tags": [
+          "으스스한",
+          "몽환적인",
+          "긴장감 있는"
+        ],
+        "confidence": "high",
+        "generated_at": "2026-11-18T04:01:53+00:00",
+        "model": "claude-opus-5-5",
+        "tmdb_id": 1083381
+      }
+    },
+    "Dirty Money||": {
+      "id": "Dirty Money||",
+      "show_title": "Dirty Money",
+      "season_title": null,
+      "type": "movie",
+      "title_ko": "더러운 돈에 손대지 마라",
+      "year": "2024",
+      "genres": [
+        "범죄",
+        "액션",
+        "드라마"
+      ],
+      "cast": [
+        "정우",
+        "김대명",
+        "박병은",
+        "조현철",
+        "정해균"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/2XkmblX1FB1v4Pb9GQlmhSe861e.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/4rvzMXyQRC0hVFKFNDSGxjgxy76.jpg",
+      "vote": 5.6,
+      "ai": {
+        "synopsis_ko": "수사도, 뒷돈을 챙기는 부업도 늘 함께하는 생계형 형사 명득과 동혁의 이야기입니다. 우연히 범죄 조직의 검은돈에 대한 정보를 입수한 두 사람은 인생 역전을 꿈꾸며, 신고도 추적도 할 수 없는 그 돈을 훔치기로 계획합니다. 그러나 완벽하다고 믿었던 계획은 현장에서 예상치 못한 방향으로 꼬이기 시작하고, 두 사람은 점점 궁지에 몰리게 됩니다.",
+        "watch_points": [
+          "경찰이면서 범죄를 계획하는 두 형사라는 설정이 만들어 내는 아이러니한 긴장감을 느껴 보세요.",
+          "정우와 김대명이 보여 주는 오랜 파트너 형사 콤비의 호흡이 극의 중심을 단단히 잡아 줍니다.",
+          "계획이 어긋나면서 조여 오는 압박감이 범죄 액션 드라마 특유의 몰입감을 더합니다."
+        ],
+        "recommend_reason": "평범한 형사들이 한순간의 욕심으로 위기에 빠지는 한국형 범죄 드라마를 좋아하시는 분께 추천드립니다. 넷플릭스 TOP10에 7주 동안 이름을 올릴 만큼 꾸준히 사랑받은 작품이라 부담 없이 선택하셔도 좋습니다.",
+        "recommend_for": [
+          "범죄 스릴러 마니아",
+          "한국 형사물 팬",
+          "배우 정우·김대명 팬"
+        ],
+        "mood_tags": [
+          "긴장감",
+          "어두운 분위기",
+          "생계형 범죄극"
+        ],
+        "confidence": "high",
+        "generated_at": "2026-11-25T05:14:44+00:00",
+        "model": "claude-opus-5-5",
+        "tmdb_id": 572195
+      }
+    },
+    "Mantis||": {
+      "id": "Mantis||",
+      "show_title": "Mantis",
+      "season_title": null,
+      "type": "movie",
+      "title_ko": "사마귀",
+      "year": "2025",
+      "genres": [
+        "액션",
+        "범죄",
+        "스릴러"
+      ],
+      "cast": [
+        "임시완",
+        "박규영",
+        "최현욱",
+        "배강희",
+        "황성빈"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/gRPSu4sG5iVnWyLv9um7t3L0yhH.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/yOFqBpJ0PEkBdQqalDEaeOiaKbz.jpg",
+      "vote": 6.4,
+      "ai": {
+        "synopsis_ko": "청부살인 업계를 지배하던 거대 조직 MK의 질서가 무너지고, 누구나 실력만으로 의뢰를 따낼 수 있는 무한경쟁의 시대가 열립니다. 그 혼란 속에 긴 휴가를 마친 A급 킬러 한울, 일명 사마귀가 업계로 돌아옵니다. 그러나 복귀하자마자 훈련생 시절 동기이자 라이벌인 재이가 그의 앞을 가로막고, 업계를 떠났던 전설의 킬러 독고까지 다시 모습을 드러냅니다. 서로를 너무 잘 아는 세 사람은 업계 최고의 자리를 두고 대결에 휘말리게 됩니다.",
+        "watch_points": [
+          "거대 조직의 질서가 무너진 뒤 실력만으로 살아남아야 하는 킬러 업계라는 설정이 긴장감을 만들어 냅니다.",
+          "훈련생 시절부터 서로를 잘 아는 동기이자 라이벌 관계가 대결에 감정적인 무게를 더합니다.",
+          "임시완, 박규영, 최현욱 등 출연진이 펼치는 액션과 범죄 스릴러의 분위기를 눈여겨볼 만합니다."
+        ],
+        "recommend_reason": "킬러들의 세계를 배경으로 한 액션 범죄 스릴러를 좋아하시는 분께 추천합니다. 넷플릭스 TOP10에 9주 동안 이름을 올렸을 만큼 꾸준히 관심을 받은 작품이라 부담 없이 골라 보시기 좋습니다.",
+        "recommend_for": [
+          "액션 영화 팬",
+          "킬러물을 좋아하는 분",
+          "한국 범죄 스릴러 애호가"
+        ],
+        "mood_tags": [
+          "긴장감 있는",
+          "스타일리시한",
+          "거친"
+        ],
+        "confidence": "high",
+        "generated_at": "2026-12-02T18:00:19+00:00",
+        "model": "claude-opus-5-5",
+        "tmdb_id": 1267319
       }
     },
     "The Blue Road||The Blue Road: Limited Series": {
@@ -1141,6 +1099,50 @@
         "tmdb_id": 300523
       }
     },
+    "Good Partner||Good Partner: Season 2": {
+      "id": "Good Partner||Good Partner: Season 2",
+      "show_title": "Good Partner",
+      "season_title": "Good Partner: Season 2",
+      "type": "tv",
+      "title_ko": "굿파트너",
+      "year": "2024",
+      "genres": [
+        "드라마",
+        "코미디"
+      ],
+      "cast": [
+        "장나라",
+        "김혜윤",
+        "박해진",
+        "피오",
+        "지승현"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/ouEi7BycKPPqlO6ThAmQq9zvNLt.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/tNHTruWAXAEaoqgCnD3Jv5xUmzx.jpg",
+      "vote": 8.0,
+      "ai": {
+        "synopsis_ko": "이혼 전문 베테랑 변호사와 이혼 사건은 처음 맡아 보는 신입 변호사가 같은 회사에서 함께 일하게 되며 이야기가 시작됩니다. 두 사람은 경험도 가치관도 너무 달라 사건을 대하는 방식마다 부딪힙니다. 여기에 각자의 개인사까지 얽히면서 사무실에는 하루도 조용한 날이 없습니다.",
+        "watch_points": [
+          "경험 많은 베테랑과 의욕 넘치는 신입이 같은 사건을 두고 보여 주는 시각 차이가 극의 중심 재미입니다.",
+          "이혼이라는 현실적인 소재를 드라마와 코미디가 섞인 톤으로 풀어내 무겁지만은 않게 볼 수 있습니다.",
+          "사건 이야기와 함께 두 변호사의 개인사가 겹쳐지며 인물들에 대한 궁금증이 커집니다."
+        ],
+        "recommend_reason": "현실적인 법정·직장 이야기를 좋아하지만 너무 무겁지 않은 분위기를 원하시는 분께 추천합니다. 넷플릭스 TOP10에도 이름을 올린 작품이라 요즘 많이 보는 한국 드라마를 찾으신다면 가볍게 시작해 보셔도 좋습니다.",
+        "recommend_for": [
+          "법정·오피스 드라마 팬",
+          "현실 공감 드라마를 찾는 분"
+        ],
+        "mood_tags": [
+          "유쾌한",
+          "현실적인",
+          "티격태격"
+        ],
+        "confidence": "high",
+        "generated_at": "2026-11-25T05:15:16+00:00",
+        "model": "claude-opus-5-5",
+        "tmdb_id": 243761
+      }
+    },
     "The Devil's Plan||The Devil's Plan: Season 3": {
       "id": "The Devil's Plan||The Devil's Plan: Season 3",
       "show_title": "The Devil's Plan",
@@ -1185,48 +1187,94 @@
         "tmdb_id": 214582
       }
     },
-    "Good Partner||Good Partner: Season 2": {
-      "id": "Good Partner||Good Partner: Season 2",
-      "show_title": "Good Partner",
-      "season_title": "Good Partner: Season 2",
+    "100 Days of Deception||100 Days of Deception: Limited Series": {
+      "id": "100 Days of Deception||100 Days of Deception: Limited Series",
+      "show_title": "100 Days of Deception",
+      "season_title": "100 Days of Deception: Limited Series",
       "type": "tv",
-      "title_ko": "굿파트너",
-      "year": "2024",
+      "title_ko": "100일의 거짓말",
+      "year": "2026",
+      "genres": [
+        "Action & Adventure",
+        "드라마"
+      ],
+      "cast": [
+        "김유정",
+        "진영",
+        "김현주",
+        "이무생",
+        "진선규"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/wf7l8ZfGGkOKcQGF3Htt5DDhBxD.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
+      "vote": 8.538,
+      "ai": {
+        "synopsis_ko": "자유를 찾아 미국으로 떠나는 날을 꿈꾸는 경성 최고의 소매치기가 있습니다. 그녀는 조선총독부에 잠입해 기밀을 훔쳐 오라는 위험한 임무를 맡게 됩니다. 그런데 정체를 숨긴 채 움직이던 중, 뜻밖에도 표적의 아들과 사랑에 빠지고 맙니다.",
+        "watch_points": [
+          "경성을 배경으로 소매치기가 조선총독부에 잠입한다는 설정이 시대극의 긴장감을 더합니다.",
+          "임무와 사랑 사이에서 흔들리는 주인공의 감정선이 이야기의 중심을 이룹니다.",
+          "김유정, 진영, 김현주, 이무생, 진선규 등 탄탄한 배우진의 연기 호흡을 지켜보는 재미가 있습니다."
+        ],
+        "recommend_reason": "시대극의 분위기 속에서 잠입 액션과 로맨스를 함께 즐기고 싶은 분께 추천해 드립니다. 넷플릭스 TOP10에 4주 동안 이름을 올리며 꾸준한 관심을 받은 리미티드 시리즈라 부담 없이 정주행하기 좋습니다.",
+        "recommend_for": [
+          "시대극 로맨스 팬",
+          "잠입·첩보물을 좋아하는 분",
+          "김유정 팬"
+        ],
+        "mood_tags": [
+          "긴장감",
+          "애틋함",
+          "경성 시대극"
+        ],
+        "confidence": "high",
+        "generated_at": "2026-11-05T08:56:04+00:00",
+        "model": "claude-opus-5-5",
+        "tmdb_id": 293607
+      }
+    },
+    "Nine to Six||Nine to Six: Season1": {
+      "id": "Nine to Six||Nine to Six: Season1",
+      "show_title": "Nine to Six",
+      "season_title": "Nine to Six: Season1",
+      "type": "tv",
+      "title_ko": "나인 투 식스",
+      "year": "2026",
       "genres": [
         "드라마",
         "코미디"
       ],
       "cast": [
-        "장나라",
-        "김혜윤",
-        "박해진",
-        "피오",
-        "지승현"
+        "박민영",
+        "육성재",
+        "고수",
+        "주현영",
+        "김미경"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/ouEi7BycKPPqlO6ThAmQq9zvNLt.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/tNHTruWAXAEaoqgCnD3Jv5xUmzx.jpg",
-      "vote": 8.0,
+      "poster": "https://image.tmdb.org/t/p/w500/kJIq121nQSOStpliFc3ApWdASSN.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg",
+      "vote": 6.5,
       "ai": {
-        "synopsis_ko": "이혼 전문 베테랑 변호사와 이혼 사건은 처음 맡아 보는 신입 변호사가 같은 회사에서 함께 일하게 되며 이야기가 시작됩니다. 두 사람은 경험도 가치관도 너무 달라 사건을 대하는 방식마다 부딪힙니다. 여기에 각자의 개인사까지 얽히면서 사무실에는 하루도 조용한 날이 없습니다.",
+        "synopsis_ko": "억울한 누명을 쓰고 직장을 잃을 위기에 놓인 한 차장이 있습니다. 그녀의 잠재력을 알아본 본부장, 그리고 다정한 인턴이 곁에 서게 되고, 세 사람은 함께 치열한 사내 경쟁 속으로 뛰어듭니다. 『나인 투 식스』는 직장이라는 익숙한 공간을 배경으로 한 드라마이자 코미디 시리즈입니다.",
         "watch_points": [
-          "경험 많은 베테랑과 의욕 넘치는 신입이 같은 사건을 두고 보여 주는 시각 차이가 극의 중심 재미입니다.",
-          "이혼이라는 현실적인 소재를 드라마와 코미디가 섞인 톤으로 풀어내 무겁지만은 않게 볼 수 있습니다.",
-          "사건 이야기와 함께 두 변호사의 개인사가 겹쳐지며 인물들에 대한 궁금증이 커집니다."
+          "누명을 쓴 차장이 위기를 어떻게 헤쳐 나가는지 따라가는 직장 생존기가 이야기의 중심입니다.",
+          "차장, 본부장, 인턴으로 이어지는 서로 다른 직급의 인물들이 만들어 내는 관계와 호흡을 눈여겨볼 만합니다.",
+          "박민영, 육성재, 고수, 주현영, 김미경 등 출연진이 드라마와 코미디를 오가며 보여 줄 연기도 기대해 볼 만합니다."
         ],
-        "recommend_reason": "현실적인 법정·직장 이야기를 좋아하지만 너무 무겁지 않은 분위기를 원하시는 분께 추천합니다. 넷플릭스 TOP10에도 이름을 올린 작품이라 요즘 많이 보는 한국 드라마를 찾으신다면 가볍게 시작해 보셔도 좋습니다.",
+        "recommend_reason": "회사 생활의 억울함과 경쟁을 겪어 본 분들께 공감과 웃음을 함께 줄 수 있는 작품으로 추천드립니다. 공개 후 넷플릭스 TOP10에 진입하며 관심을 받고 있어 가볍게 시작해 보시기에 좋습니다.",
         "recommend_for": [
-          "법정·오피스 드라마 팬",
-          "현실 공감 드라마를 찾는 분"
+          "직장인 공감 드라마를 찾는 분",
+          "오피스 코미디를 좋아하는 분",
+          "출연 배우의 팬"
         ],
         "mood_tags": [
-          "유쾌한",
-          "현실적인",
-          "티격태격"
+          "오피스",
+          "유쾌함",
+          "성장"
         ],
-        "confidence": "high",
-        "generated_at": "2026-11-25T05:15:16+00:00",
+        "confidence": "low",
+        "generated_at": "2026-12-02T18:00:25+00:00",
         "model": "claude-opus-5-5",
-        "tmdb_id": 243761
+        "tmdb_id": 310209
       }
     },
     "Sword & Silence||Sword & Silence: Season 1": {
@@ -1274,49 +1322,90 @@
         "tmdb_id": 301354
       }
     },
-    "100 Days of Deception||100 Days of Deception: Limited Series": {
-      "id": "100 Days of Deception||100 Days of Deception: Limited Series",
-      "show_title": "100 Days of Deception",
-      "season_title": "100 Days of Deception: Limited Series",
+    "The Devil's Plan B||The Devil's Plan B: Season 1": {
+      "id": "The Devil's Plan B||The Devil's Plan B: Season 1",
+      "show_title": "The Devil's Plan B",
+      "season_title": "The Devil's Plan B: Season 1",
       "type": "tv",
-      "title_ko": "100일의 거짓말",
+      "title_ko": "데블스플랜 B",
       "year": "2026",
       "genres": [
-        "Action & Adventure",
-        "드라마"
+        "Reality"
       ],
       "cast": [
-        "김유정",
-        "진영",
-        "김현주",
-        "이무생",
-        "진선규"
+        "장동민",
+        "김동재",
+        "서출구",
+        "스텔라 장",
+        "신동"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/wf7l8ZfGGkOKcQGF3Htt5DDhBxD.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
-      "vote": 8.538,
+      "poster": "https://image.tmdb.org/t/p/w500/uKmUjxTaiNSMsIZBsGymWGhYHza.jpg",
+      "backdrop": null,
+      "vote": 0.0,
       "ai": {
-        "synopsis_ko": "자유를 찾아 미국으로 떠나는 날을 꿈꾸는 경성 최고의 소매치기가 있습니다. 그녀는 조선총독부에 잠입해 기밀을 훔쳐 오라는 위험한 임무를 맡게 됩니다. 그런데 정체를 숨긴 채 움직이던 중, 뜻밖에도 표적의 아들과 사랑에 빠지고 맙니다.",
+        "synopsis_ko": "《데블스 플랜: 데드 어게인》에 출연했던 플레이어들이 다시 한자리에 모인 리뷰 형식의 리얼리티 시리즈입니다. 장동민, 김동재, 서출구, 스텔라 장, 신동 등이 함께 본편을 되돌아봅니다. 방송에 나오지 않았던 미공개 영상과 결정적 장면을 다시 보며 당시의 생각과 반응을 솔직하게 나눕니다. 팬들이 내놓은 기상천외한 추측까지 함께 살펴보며 이야기를 이어갑니다.",
         "watch_points": [
-          "경성을 배경으로 소매치기가 조선총독부에 잠입한다는 설정이 시대극의 긴장감을 더합니다.",
-          "임무와 사랑 사이에서 흔들리는 주인공의 감정선이 이야기의 중심을 이룹니다.",
-          "김유정, 진영, 김현주, 이무생, 진선규 등 탄탄한 배우진의 연기 호흡을 지켜보는 재미가 있습니다."
+          "본편에서는 볼 수 없었던 미공개 영상을 통해 게임의 뒷이야기를 엿볼 수 있습니다.",
+          "플레이어들이 결정적 장면을 직접 다시 보며 보여주는 생생한 리액션이 재미를 더합니다.",
+          "팬들의 엉뚱하고 기발한 추측에 출연진이 어떻게 반응하는지 지켜보는 즐거움이 있습니다."
         ],
-        "recommend_reason": "시대극의 분위기 속에서 잠입 액션과 로맨스를 함께 즐기고 싶은 분께 추천해 드립니다. 넷플릭스 TOP10에 4주 동안 이름을 올리며 꾸준한 관심을 받은 리미티드 시리즈라 부담 없이 정주행하기 좋습니다.",
+        "recommend_reason": "《데블스 플랜: 데드 어게인》을 재미있게 보셨고, 플레이어들의 속마음과 비하인드가 궁금하셨던 분께 추천합니다. 공개 후 넷플릭스 TOP10에 이름을 올린 작품으로, 본편의 여운을 가볍게 이어가기에 좋습니다.",
         "recommend_for": [
-          "시대극 로맨스 팬",
-          "잠입·첩보물을 좋아하는 분",
-          "김유정 팬"
+          "데블스 플랜 시청자",
+          "두뇌 서바이벌 예능 팬",
+          "비하인드 콘텐츠 애호가"
         ],
         "mood_tags": [
-          "긴장감",
-          "애틋함",
-          "경성 시대극"
+          "유쾌한",
+          "토크 중심",
+          "비하인드"
         ],
         "confidence": "high",
-        "generated_at": "2026-11-05T08:56:04+00:00",
+        "generated_at": "2026-11-25T05:15:25+00:00",
         "model": "claude-opus-5-5",
-        "tmdb_id": 293607
+        "tmdb_id": 342270
+      }
+    },
+    "I am Solo||I am Solo: Part 34": {
+      "id": "I am Solo||I am Solo: Part 34",
+      "show_title": "I am Solo",
+      "season_title": "I am Solo: Part 34",
+      "type": "tv",
+      "title_ko": "나는 SOLO",
+      "year": "2021",
+      "genres": [
+        "Reality"
+      ],
+      "cast": [
+        "데프콘",
+        "송해나",
+        "이이경",
+        "전효성"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/ee5oS2TMiImM4m1rYTn1GpnCLTZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/xadKesoSjNE2obNV0DO8nd2y9vJ.jpg",
+      "vote": 6.0,
+      "ai": {
+        "synopsis_ko": "결혼을 간절히 원하는 솔로 남녀들이 한자리에 모여 사랑을 찾기 위해 고군분투하는 연애 리얼리티입니다. 'SOLO'라면 누구나 출연 자격이 있으며, 각자의 능력과 매력을 지닌 일반인 출연자들이 등장합니다. 사랑 앞에서 더욱 솔직해진 이들의 복잡 미묘한 감정이 '극사실주의'라는 표현처럼 생생하게 담깁니다. 데프콘, 송해나, 이이경, 전효성이 함께 이야기를 지켜봅니다.",
+        "watch_points": [
+          "연예인이 아닌 일반인 출연자들이 보여주는 꾸밈없는 감정 표현이 현실 연애의 공감을 자아냅니다.",
+          "달콤함과 긴장감이 오가는 남녀 사이의 미묘한 신경전이 보는 재미를 더합니다.",
+          "데프콘, 송해나, 이이경, 전효성 등 출연진이 함께 반응하며 시청자와 같은 눈높이로 상황을 짚어 줍니다."
+        ],
+        "recommend_reason": "현실적인 연애 이야기와 사람 사이의 감정 변화를 지켜보는 것을 좋아하시는 분께 추천합니다. 넷플릭스 TOP10에 4주간 이름을 올릴 만큼 꾸준히 관심을 받은 작품이라 가볍게 시작해 보기 좋습니다.",
+        "recommend_for": [
+          "연애 리얼리티 애청자",
+          "친구와 함께 수다 떨며 보기"
+        ],
+        "mood_tags": [
+          "설렘",
+          "현실 공감",
+          "유쾌함"
+        ],
+        "confidence": "high",
+        "generated_at": "2026-11-05T08:56:12+00:00",
+        "model": "claude-opus-5-5",
+        "tmdb_id": 129236
       }
     },
     "Doctor X: Mafia in White||Doctor X: Mafia in White: Limited Series": {
@@ -1365,135 +1454,6 @@
         "tmdb_id": 293610
       }
     },
-    "The Devil's Plan B||The Devil's Plan B: Season 1": {
-      "id": "The Devil's Plan B||The Devil's Plan B: Season 1",
-      "show_title": "The Devil's Plan B",
-      "season_title": "The Devil's Plan B: Season 1",
-      "type": "tv",
-      "title_ko": "데블스플랜 B",
-      "year": "2026",
-      "genres": [
-        "Reality"
-      ],
-      "cast": [
-        "장동민",
-        "김동재",
-        "서출구",
-        "스텔라 장",
-        "신동"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/uKmUjxTaiNSMsIZBsGymWGhYHza.jpg",
-      "backdrop": null,
-      "vote": 0.0,
-      "ai": {
-        "synopsis_ko": "《데블스 플랜: 데드 어게인》에 출연했던 플레이어들이 다시 한자리에 모인 리뷰 형식의 리얼리티 시리즈입니다. 장동민, 김동재, 서출구, 스텔라 장, 신동 등이 함께 본편을 되돌아봅니다. 방송에 나오지 않았던 미공개 영상과 결정적 장면을 다시 보며 당시의 생각과 반응을 솔직하게 나눕니다. 팬들이 내놓은 기상천외한 추측까지 함께 살펴보며 이야기를 이어갑니다.",
-        "watch_points": [
-          "본편에서는 볼 수 없었던 미공개 영상을 통해 게임의 뒷이야기를 엿볼 수 있습니다.",
-          "플레이어들이 결정적 장면을 직접 다시 보며 보여주는 생생한 리액션이 재미를 더합니다.",
-          "팬들의 엉뚱하고 기발한 추측에 출연진이 어떻게 반응하는지 지켜보는 즐거움이 있습니다."
-        ],
-        "recommend_reason": "《데블스 플랜: 데드 어게인》을 재미있게 보셨고, 플레이어들의 속마음과 비하인드가 궁금하셨던 분께 추천합니다. 공개 후 넷플릭스 TOP10에 이름을 올린 작품으로, 본편의 여운을 가볍게 이어가기에 좋습니다.",
-        "recommend_for": [
-          "데블스 플랜 시청자",
-          "두뇌 서바이벌 예능 팬",
-          "비하인드 콘텐츠 애호가"
-        ],
-        "mood_tags": [
-          "유쾌한",
-          "토크 중심",
-          "비하인드"
-        ],
-        "confidence": "high",
-        "generated_at": "2026-11-25T05:15:25+00:00",
-        "model": "claude-opus-5-5",
-        "tmdb_id": 342270
-      }
-    },
-    "Dead-End Job||Dead-End Job: Limited Series": {
-      "id": "Dead-End Job||Dead-End Job: Limited Series",
-      "show_title": "Dead-End Job",
-      "season_title": "Dead-End Job: Limited Series",
-      "type": "tv",
-      "title_ko": "꿀알바",
-      "year": "2026",
-      "genres": [
-        "미스터리"
-      ],
-      "cast": [
-        "이재욱",
-        "고민시",
-        "김민하",
-        "이희준"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/yyA9CI8BLNg6LtVRvmVxki4xiGb.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/gWedDgBsZkuOho2qe3q2sTQmbpO.jpg",
-      "vote": 7.7,
-      "ai": {
-        "synopsis_ko": "빚에 쫓기던 청년 혁준 앞에 어느 날 수상한 인력사무소가 나타납니다. 이곳이 내건 조건은 최소 50배의 시급, 그리고 살아서 퇴근하면 다음엔 더 많이 준다는 의미심장한 약속입니다. 가난에서 벗어나고 싶은 혁준은 위험을 알면서도 오늘도 알바 자리를 수락합니다.",
-        "watch_points": [
-          "'살아서 퇴근하면'이라는 조건이 붙은 고액 알바라는 설정이 처음부터 궁금증을 자극합니다.",
-          "빚과 가난에 내몰린 청년의 절박한 선택이 미스터리 장르 안에서 현실적인 공감대를 만듭니다.",
-          "이재욱, 고민시, 김민하, 이희준 등 출연진이 함께 만들어갈 앙상블도 눈여겨볼 만합니다."
-        ],
-        "recommend_reason": "수상한 제안과 정체 모를 일터를 따라가며 퍼즐을 맞추는 미스터리를 좋아하시는 분께 추천합니다. 공개 첫 주부터 글로벌 주간 시청수 500만을 기록하며 TOP10에 진입해 관심을 모으고 있는 리미티드 시리즈입니다.",
-        "recommend_for": [
-          "미스터리 마니아",
-          "한국 장르물 팬",
-          "짧게 몰아보기"
-        ],
-        "mood_tags": [
-          "긴장감",
-          "수상한",
-          "현실 공감"
-        ],
-        "confidence": "high",
-        "generated_at": "2026-11-05T08:55:58+00:00",
-        "model": "claude-opus-5-5",
-        "tmdb_id": 289517
-      }
-    },
-    "I am Solo||I am Solo: Part 34": {
-      "id": "I am Solo||I am Solo: Part 34",
-      "show_title": "I am Solo",
-      "season_title": "I am Solo: Part 34",
-      "type": "tv",
-      "title_ko": "나는 SOLO",
-      "year": "2021",
-      "genres": [
-        "Reality"
-      ],
-      "cast": [
-        "데프콘",
-        "송해나",
-        "이이경",
-        "전효성"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/ee5oS2TMiImM4m1rYTn1GpnCLTZ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/xadKesoSjNE2obNV0DO8nd2y9vJ.jpg",
-      "vote": 6.0,
-      "ai": {
-        "synopsis_ko": "결혼을 간절히 원하는 솔로 남녀들이 한자리에 모여 사랑을 찾기 위해 고군분투하는 연애 리얼리티입니다. 'SOLO'라면 누구나 출연 자격이 있으며, 각자의 능력과 매력을 지닌 일반인 출연자들이 등장합니다. 사랑 앞에서 더욱 솔직해진 이들의 복잡 미묘한 감정이 '극사실주의'라는 표현처럼 생생하게 담깁니다. 데프콘, 송해나, 이이경, 전효성이 함께 이야기를 지켜봅니다.",
-        "watch_points": [
-          "연예인이 아닌 일반인 출연자들이 보여주는 꾸밈없는 감정 표현이 현실 연애의 공감을 자아냅니다.",
-          "달콤함과 긴장감이 오가는 남녀 사이의 미묘한 신경전이 보는 재미를 더합니다.",
-          "데프콘, 송해나, 이이경, 전효성 등 출연진이 함께 반응하며 시청자와 같은 눈높이로 상황을 짚어 줍니다."
-        ],
-        "recommend_reason": "현실적인 연애 이야기와 사람 사이의 감정 변화를 지켜보는 것을 좋아하시는 분께 추천합니다. 넷플릭스 TOP10에 4주간 이름을 올릴 만큼 꾸준히 관심을 받은 작품이라 가볍게 시작해 보기 좋습니다.",
-        "recommend_for": [
-          "연애 리얼리티 애청자",
-          "친구와 함께 수다 떨며 보기"
-        ],
-        "mood_tags": [
-          "설렘",
-          "현실 공감",
-          "유쾌함"
-        ],
-        "confidence": "high",
-        "generated_at": "2026-11-05T08:56:12+00:00",
-        "model": "claude-opus-5-5",
-        "tmdb_id": 129236
-      }
-    },
     "Romance School : First & Again||Romance School : First & Again: Season 2": {
       "id": "Romance School : First & Again||Romance School : First & Again: Season 2",
       "show_title": "Romance School : First & Again",
@@ -1509,24 +1469,24 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/lHnRnanfc2SqfmAjb1AoznvGifb.jpg",
       "vote": 0.0,
       "ai": {
-        "synopsis_ko": "《연애기숙학교 돌싱N모솔》은 연애의 끝을 씁쓸하게 경험해 본 돌싱 여성들과 연애의 시작조차 해보지 못한 모태솔로 남성들이 함께 연애기숙학교에 입학하는 리얼리티 예능입니다. 서로 정반대의 연애 경험을 가진 출연자들이 한 공간에서 생활하며 짝을 찾아 나섭니다. 이번에 공개된 시즌 2에서도 이 독특한 조합의 만남이 이어집니다.",
+        "synopsis_ko": "『연애기숙학교 돌싱N모솔』은 연애의 끝을 씁쓸하게 경험해 본 돌싱 여성들과 연애의 시작조차 해보지 못한 모태솔로 남성들이 함께 연애기숙학교에 입학하는 연애 리얼리티 예능입니다. 서로 정반대의 연애 경험을 가진 출연자들이 한 공간에서 생활하며 짝을 찾아 나섭니다. 이번 시리즈는 시즌 2로 돌아왔습니다.",
         "watch_points": [
-          "연애의 끝을 아는 사람과 시작을 모르는 사람이 만난다는 대비가 프로그램의 중심입니다.",
-          "기숙학교라는 공동생활 설정 속에서 출연자들이 서로를 알아가는 과정을 지켜볼 수 있습니다.",
-          "돌싱 여성과 모태솔로 남성이라는 조합이 기존 연애 예능과는 다른 시선을 보여 줍니다."
+          "연애를 끝내 본 사람과 아직 시작해 보지 못한 사람이 만난다는 독특한 조합 자체가 큰 재미 요소입니다.",
+          "기숙학교라는 설정 덕분에 출연자들이 함께 생활하며 가까워지는 과정을 지켜볼 수 있습니다.",
+          "서로 다른 연애 경험이 대화와 관계에 어떤 차이를 만들어 내는지 비교하며 보는 재미가 있습니다."
         ],
-        "recommend_reason": "색다른 설정의 연애 리얼리티를 찾는 분께 추천드립니다. 넷플릭스 TOP10에 3주간 이름을 올린 만큼 많은 시청자가 관심을 보인 작품입니다.",
+        "recommend_reason": "뻔한 연애 예능에 익숙해져 색다른 포맷을 찾는 분께 추천합니다. TOP10에 4주간 이름을 올릴 만큼 꾸준히 관심을 받은 작품이라 가볍게 시작해 보셔도 좋습니다.",
         "recommend_for": [
-          "연애 예능 애청자",
-          "리얼리티 프로그램 팬"
+          "연애 리얼리티 팬",
+          "색다른 예능을 찾는 분"
         ],
         "mood_tags": [
           "설렘",
-          "리얼리티",
-          "공감"
+          "유쾌함",
+          "현실 공감"
         ],
         "confidence": "low",
-        "generated_at": "2026-12-01T11:29:46+00:00",
+        "generated_at": "2026-12-02T18:00:32+00:00",
         "model": "claude-opus-5-5",
         "tmdb_id": 319744
       }
@@ -1577,49 +1537,138 @@
         "tmdb_id": 8871
       }
     },
-    "Russell Brand: Open Secret||": {
-      "id": "Russell Brand: Open Secret||",
-      "show_title": "Russell Brand: Open Secret",
+    "All for Christmas||": {
+      "id": "All for Christmas||",
+      "show_title": "All for Christmas",
       "season_title": null,
       "type": "movie",
-      "title_ko": "러셀 브랜드: 모른 척했던 비밀",
+      "title_ko": "All for Christmas",
       "year": "2026",
       "genres": [
-        "다큐멘터리",
-        "범죄"
+        "로맨스",
+        "코미디"
       ],
       "cast": [
-        "러셀 브랜드",
-        "George Monbiot",
-        "Nish Kumar",
-        "Amanda Alguero Alejos",
-        "Mark Pinheiro"
+        "Whitney Leavitt",
+        "Jesse Kove",
+        "Autumn Federici",
+        "JaNa Craig",
+        "Meredith Thomas"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/rYhOUFkNRwD4ETV7BFcsID53yyi.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/sdYU5S9SMWk9Wr3IMP0538k341l.jpg",
-      "vote": 5.3,
+      "poster": "https://image.tmdb.org/t/p/w500/h0IsIi6QxeFfsobZHABfyP3krHV.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/umIrgCdfDgZXXlzMCkLk38CURs.jpg",
+      "vote": 7.3,
       "ai": {
-        "synopsis_ko": "러셀 브랜드는 코미디 스타로 혜성처럼 떠오르며 큰 인기를 얻었습니다. 그러나 그는 이후 성범죄 의혹에 휩싸이고, 결국 형사재판에 서게 됩니다. 이 다큐멘터리는 그가 빠르게 정상에 오른 과정과 급격히 추락하기까지의 흐름을 따라갑니다.",
+        "synopsis_ko": "팟캐스터 위노나는 홀리데이 데이팅 앱과의 협업 때문에 온라인으로 사랑을 시험해 보게 됩니다. 앱에서 만난 정체 모를 남자는 그동안 그녀가 찾던 모든 것을 갖춘 사람처럼 느껴집니다. 하지만 위노나는 그 남자가 할머니의 크리스마스이브 행사장을 리모델링하는 투박한 시공업자 루크라는 사실을 모릅니다. 현실에서는 결코 사랑에 빠질 거라 생각하지 않았던 상대라서 상황은 더 묘해집니다.",
         "watch_points": [
-          "코미디 스타로 급부상한 한 인물의 성공 과정을 짚어 보며 그 화려했던 시기를 되돌아볼 수 있습니다.",
-          "성범죄 의혹이 제기되고 형사재판에 이르기까지의 과정을 다큐멘터리 형식으로 차분하게 따라갑니다.",
-          "러셀 브랜드 본인을 비롯해 여러 인물이 등장해 사안을 다양한 각도에서 바라볼 수 있습니다.",
-          "\u0000"
+          "온라인에서는 통하지만 현실에서는 어긋나는 두 사람의 관계가 만들어 내는 엇갈림을 지켜보는 재미가 있습니다.",
+          "할머니의 크리스마스이브 행사장이 새롭게 바뀌어 가는 과정이 연말 분위기를 더합니다.",
+          "데이팅 앱과 팟캐스트라는 요즘 소재를 크리스마스 로맨틱 코미디에 담아낸 설정이 눈에 띕니다."
         ],
-        "recommend_reason": "유명인의 성공과 추락, 그리고 그 이면에서 제기된 의혹을 다룬 시사 다큐멘터리에 관심 있는 분께 추천합니다. 공개 첫 주 글로벌 주간 시청수 610만 회를 기록하며 TOP10에 진입해 많은 시청자의 관심을 받은 작품입니다.",
+        "recommend_reason": "연말에 부담 없이 즐길 크리스마스 로맨틱 코미디를 찾는 분께 추천합니다. 공개 후 첫 주에 글로벌 TOP10에 들었고 주간 시청수 460만 회를 기록해, 시즌 분위기를 즐기려는 시청자들의 관심을 받고 있습니다.",
         "recommend_for": [
-          "시사 다큐멘터리 애호가",
-          "실화 범죄물에 관심 있는 분"
+          "로맨틱 코미디 팬",
+          "연말 분위기를 즐기고 싶은 분",
+          "가볍게 볼 영화를 찾는 분"
         ],
         "mood_tags": [
-          "무거운",
-          "탐사적인",
-          "진지한"
+          "따뜻한",
+          "설레는",
+          "유쾌한"
         ],
         "confidence": "high",
-        "generated_at": "2026-11-25T05:15:58+00:00",
+        "generated_at": "2026-12-02T18:00:42+00:00",
         "model": "claude-opus-5-5",
-        "tmdb_id": 1823907
+        "tmdb_id": 1599329
+      }
+    },
+    "Rob Lowe: The Outsider||": {
+      "id": "Rob Lowe: The Outsider||",
+      "show_title": "Rob Lowe: The Outsider",
+      "season_title": null,
+      "type": "movie",
+      "title_ko": "롭 로: 아웃사이더",
+      "year": "2026",
+      "genres": [
+        "다큐멘터리"
+      ],
+      "cast": [
+        "롭 로",
+        "데미 무어",
+        "마이크 마이어스",
+        "C. Thomas Howell",
+        "채드 로"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/dydflxYhZ0UCS5gaz8iCKFcEAvE.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/2sT2NlSqz7J0vyyOYkuB2ejZpRT.jpg",
+      "vote": 6.6,
+      "ai": {
+        "synopsis_ko": "배우 롭 로가 수십 년에 걸쳐 겪어 온 명성과 좌절, 그리고 재기의 과정을 직접 솔직하게 들려주는 다큐멘터리입니다. 그가 어떻게 할리우드에서 오랫동안 사랑받는 스타 중 한 명이 되었는지를 조명합니다. 데미 무어, 마이크 마이어스, C. 토머스 하웰, 그리고 동생 채드 로 등 그와 인연을 맺은 이들도 함께 등장합니다.",
+        "watch_points": [
+          "롭 로가 자신의 커리어를 돌아보며 직접 들려주는 솔직한 이야기를 들어 보실 수 있습니다.",
+          "데미 무어, 마이크 마이어스 등 함께 활동한 동료 배우들의 시선으로 그의 모습을 볼 수 있습니다.",
+          "명성과 좌절, 재기로 이어지는 한 배우의 긴 여정을 따라가는 흐름이 중심을 이룹니다."
+        ],
+        "recommend_reason": "할리우드 스타의 이면과 배우로서 오랜 시간 버텨 온 과정이 궁금하신 분께 추천드립니다. 공개 첫 주에 글로벌 주간 시청수 420만 회를 기록하며 TOP10에 오른 작품이라 가볍게 시작해 보셔도 좋겠습니다.",
+        "recommend_for": [
+          "할리우드 이야기에 관심 있는 분",
+          "인물 다큐멘터리를 좋아하는 분",
+          "롭 로의 팬"
+        ],
+        "mood_tags": [
+          "솔직한",
+          "회고적인",
+          "잔잔한"
+        ],
+        "confidence": "low",
+        "generated_at": "2026-12-02T18:00:49+00:00",
+        "model": "claude-opus-5-5",
+        "tmdb_id": 1802703
+      }
+    },
+    "Heartland||": {
+      "id": "Heartland||",
+      "show_title": "Heartland",
+      "season_title": null,
+      "type": "movie",
+      "title_ko": "하트랜드",
+      "year": "2026",
+      "genres": [
+        "스릴러",
+        "미스터리"
+      ],
+      "cast": [
+        "제시카 차스테인",
+        "Carter Faith",
+        "Ross Lynch",
+        "존 호크스",
+        "개렛 헤들런드"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/pg8me0oPc8CGEEmpgwqZ1EMmKnx.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/psTMZj8gvsfYVfvd7FZCHH4xL6P.jpg",
+      "vote": 6.293,
+      "ai": {
+        "synopsis_ko": "한때 컨트리 음악계의 슈퍼스타였던 미스티 존스는 무대를 떠나 은둔 생활을 이어가고 있습니다. 그러던 중 떠오르는 신예 컨트리 가수인 조카가 실종되자, 그녀는 직접 사건을 조사하기 시작합니다. 조사를 이어갈수록 미스티는 자신이 외면해 온 과거와 내슈빌 음악계의 어두운 이면을 마주하게 됩니다.",
+        "watch_points": [
+          "은퇴한 컨트리 스타를 연기하는 제시카 차스테인이 극을 어떻게 이끌어 가는지 지켜보는 재미가 있습니다.",
+          "화려한 음악의 도시 내슈빌의 뒤편을 비추는 스릴러·미스터리 분위기가 인상적입니다.",
+          "겉으로 보이는 모습과 다른 인물들 사이에서 쌓여 가는 의심과 긴장감에 주목해 보세요."
+        ],
+        "recommend_reason": "음악 산업을 배경으로 한 미스터리나 인물 중심의 스릴러를 좋아하시는 분께 추천합니다. 공개 첫 주에 넷플릭스 글로벌 TOP10에 진입해 주간 시청수 730만 회를 기록하며 관심을 모으고 있습니다.",
+        "recommend_for": [
+          "스릴러 마니아",
+          "미스터리 추리 팬",
+          "컨트리 음악 애호가"
+        ],
+        "mood_tags": [
+          "긴장감 있는",
+          "어두운",
+          "미스터리한"
+        ],
+        "confidence": "high",
+        "generated_at": "2026-11-18T04:02:16+00:00",
+        "model": "claude-opus-5-5",
+        "tmdb_id": 1543469
       }
     },
     "Despicable Me 4||": {
@@ -1670,186 +1719,228 @@
         "tmdb_id": 519182
       }
     },
-    "Obsession||": {
-      "id": "Obsession||",
-      "show_title": "Obsession",
+    "Insidious: Out of the Further||": {
+      "id": "Insidious: Out of the Further||",
+      "show_title": "Insidious: Out of the Further",
       "season_title": null,
       "type": "movie",
-      "title_ko": "옵세션",
+      "title_ko": "인시디어스: 그들이 넘어왔다",
       "year": "2026",
       "genres": [
         "공포",
         "스릴러"
       ],
       "cast": [
-        "마이클 존스턴",
-        "인디 네버레티",
-        "쿠퍼 톰린슨",
-        "메간 로리스",
-        "앤디 릭터"
+        "어밀리아 이브",
+        "아일랜드 오스틴",
+        "브랜든 페레아",
+        "린 샤예",
+        "메이지 리처드슨셀러스"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/df4rpubfWy0g7HCzBNtPLLKnoMH.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-      "vote": 8.157,
+      "poster": "https://image.tmdb.org/t/p/w500/aKkPEqUtbEtCB5WWJWanHJPFsnZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/p40lmrdI4blcAPZQMTPaiy5v5Ym.jpg",
+      "vote": 7.636,
       "ai": {
-        "synopsis_ko": "니키를 오랫동안 짝사랑해 온 베어는 골동품 상점에서 '원 위시 윌로우'라는 물건을 구입합니다. 그는 니키가 자신을 누구보다 사랑하게 해달라는 소원을 빌고, 바로 그날 밤 두 사람은 연인이 됩니다. 하지만 바라던 사랑을 얻은 기쁨도 잠시, 두 사람은 벗어날 수 없는 끔찍한 일과 마주하게 됩니다.",
+        "synopsis_ko": "젬마는 죽은 자들의 영역인 '더 먼 곳'을 넘나들 수 있는 능력을 지녔지만, 그 사실을 모른 채 딸 마야와 평범한 일상을 보내고 있습니다. 그러던 어느 날부터 두 사람의 주변에 섬뜩한 악령의 환영이 나타나기 시작합니다. 집과 일터를 가리지 않고 출몰하는 기괴한 존재들 때문에 위험에 처한 젬마는 영매사 엘리스를 만나 자신에게 일어나는 일의 정체에 다가가게 됩니다.",
         "watch_points": [
-          "짝사랑의 간절함이 소원 하나로 이뤄지는 순간부터 분위기가 서서히 달라지는 긴장감을 느껴 보세요.",
-          "골동품 상점에서 구한 '원 위시 윌로우'라는 소재가 만들어 내는 기묘하고 섬뜩한 공포가 볼거리입니다.",
-          "마이클 존스턴과 인디 네버레티가 연기하는 베어와 니키의 관계가 어떻게 흘러가는지 지켜보는 재미가 있습니다."
+          "평범한 일상 공간인 집과 일터에 악령이 스며드는 설정이 일상적인 공포감을 자아냅니다.",
+          "자신의 능력을 모르던 엄마 젬마와 딸 마야의 관계가 이야기의 정서적인 중심을 이룹니다.",
+          "'더 먼 곳'과 영매사 엘리스 등 인시디어스 시리즈 특유의 세계관 요소를 다시 만날 수 있습니다."
         ],
-        "recommend_reason": "사랑과 집착의 경계를 다룬 공포 스릴러를 좋아하시는 분께 추천합니다. 공개 직후 TOP10에 진입해 한 주 동안 글로벌 시청수 480만 회를 기록하며 많은 관심을 받은 작품입니다.",
+        "recommend_reason": "초자연적 공포와 가족 이야기가 어우러진 오컬트 호러를 좋아하시는 분께 권해 드립니다. 공개 직후 글로벌 주간 시청수 약 270만 회를 기록하며 TOP10에 진입해 많은 관심을 받고 있는 작품입니다.",
         "recommend_for": [
-          "공포 스릴러 마니아",
-          "소원·저주 소재를 좋아하는 분"
+          "공포 영화 팬",
+          "인시디어스 시리즈 팬",
+          "오컬트 장르 애호가"
         ],
         "mood_tags": [
           "섬뜩한",
           "긴장감 있는",
-          "기묘한"
+          "오컬트"
         ],
         "confidence": "high",
-        "generated_at": "2026-11-25T05:16:11+00:00",
+        "generated_at": "2026-12-02T18:00:58+00:00",
         "model": "claude-opus-5-5",
-        "tmdb_id": 1339713
+        "tmdb_id": 1291595
       }
     },
-    "The Gospel of Christmas||": {
-      "id": "The Gospel of Christmas||",
-      "show_title": "The Gospel of Christmas",
+    "The Hunchback, Soul of Paris||": {
+      "id": "The Hunchback, Soul of Paris||",
+      "show_title": "The Hunchback, Soul of Paris",
       "season_title": null,
       "type": "movie",
-      "title_ko": "크리스마스 가스펠",
+      "title_ko": "콰지모도, 파리의 영혼",
       "year": "2026",
       "genres": [
-        "음악",
-        "가족",
         "드라마"
       ],
       "cast": [
-        "Fantasia Barrino",
-        "Tank",
-        "Mason Douglas",
-        "Eric Wiltz",
-        "John Gray"
+        "뱅상 카셀",
+        "Karim Leklou",
+        "Daphné Patakia",
+        "Benjamin Voisin",
+        "Noémie Lvovsky"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/ihbN6lNDXKe6w9xE6IBFMVF2Rkr.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/p1Ag7etCR5yUvElhwZmWsMo5IFu.jpg",
-      "vote": 7.262,
+      "poster": "https://image.tmdb.org/t/p/w500/23OMujPNisTu0fL23MBwGYiEJLZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+      "vote": 6.5,
       "ai": {
-        "synopsis_ko": "크리스마스 시즌, 악마가 문 앞까지 바짝 다가온 듯한 위기 속에서 한 젊은 목사(탱크)와 그의 가족이 시련을 맞습니다. 황폐해진 교회는 갚아야 할 빚을 떠안고 있습니다. 목사와 가족은 교회를 지키기 위해 힘을 합쳐야 합니다.",
+        "synopsis_ko": "1830년 7월 혁명을 앞둔 파리를 배경으로 한 드라마 영화입니다. 빅토르 위고의 소설 속 콰지모도의 모티브가 되었다고 전해지는 실존 인물의 삶을 새롭게 그려냅니다. 콜레라가 도시 전체로 번져 가는 가운데, 그는 정치적 혼란과 이루어질 수 없는 사랑 사이에서 괴로워합니다.",
         "watch_points": [
-          "음악 장르로 분류된 작품인 만큼, 가수 출신 배우 판타지아 바리노와 탱크가 함께 출연한다는 점이 눈길을 끕니다.",
-          "무너져 가는 교회의 빚이라는 현실적인 문제를 가족이 함께 풀어 나가는 설정이 드라마의 중심을 이룹니다.",
-          "크리스마스 시즌을 배경으로 한 가족 영화로, 연말 분위기를 느끼며 보기 좋습니다."
+          "혁명 전야와 콜레라 확산이 겹친 1830년 파리의 불안한 분위기가 이야기의 배경이 됩니다.",
+          "익숙한 고전 캐릭터 콰지모도를 실존 인물의 관점에서 다시 바라보는 접근이 흥미롭습니다.",
+          "뱅상 카셀을 비롯해 카림 르클루, 다프네 파타키아 등 프랑스 배우들의 연기를 만나볼 수 있습니다."
         ],
-        "recommend_reason": "연말에 가족과 함께 음악이 어우러진 따뜻한 드라마를 찾는 분께 추천합니다. 넷플릭스 글로벌 TOP10에 2주간 이름을 올리고 주간 시청수 450만 회를 기록하며 꾸준히 관심을 받고 있습니다.",
+        "recommend_reason": "고전 문학의 뒷이야기나 역사적 배경을 담은 시대극을 좋아하시는 분께 권해 드립니다. 공개 직후 TOP10에 진입해 한 주 동안 글로벌 시청수 약 960만 회를 기록하며 관심을 모았습니다.",
         "recommend_for": [
-          "가족과 함께",
-          "크리스마스 영화를 찾는 분",
-          "가스펠·음악 영화 팬"
+          "시대극 애호가",
+          "고전 문학 팬",
+          "프랑스 영화 팬"
         ],
         "mood_tags": [
-          "따뜻한",
-          "연말 분위기",
-          "음악이 있는"
-        ],
-        "confidence": "low",
-        "generated_at": "2026-12-01T11:29:53+00:00",
-        "model": "claude-opus-5-5",
-        "tmdb_id": 1559980
-      }
-    },
-    "Allen||": {
-      "id": "Allen||",
-      "show_title": "Allen",
-      "season_title": null,
-      "type": "movie",
-      "title_ko": "앨런",
-      "year": "2026",
-      "genres": [
-        "SF",
-        "모험",
-        "코미디"
-      ],
-      "cast": [
-        "T.J. Power",
-        "샬롯 닉다오",
-        "조쉬 헬먼",
-        "Emily Barclay",
-        "Benedict Hardie"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/alhhrpj1PSAn5bfz4Os1k7Bweoj.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/51fGmBW7WjyJouP9TjIcxRpCUNk.jpg",
-      "vote": 6.7,
-      "ai": {
-        "synopsis_ko": "피티는 20년 전 외계인과 만났던 일을 지금까지도 잊지 못한 채 살아가고 있습니다. 그런 그의 앞에 마침내 옛 친구가 다시 나타납니다. 하지만 친구가 돌아온 이유는 예사롭지 않은 데다 전혀 예상하지 못한 것이었습니다.",
-        "watch_points": [
-          "20년 만에 다시 만난 외계인 친구와 피티의 재회가 어떤 모습으로 그려지는지 지켜보는 재미가 있습니다.",
-          "SF와 모험, 코미디가 섞인 장르 구성이 가볍게 즐기기 좋은 분위기를 만듭니다.",
-          "오랜 시간 간직해 온 특별한 기억과 우정이라는 소재가 이야기의 중심에 놓여 있습니다."
-        ],
-        "recommend_reason": "외계인과의 우정을 다룬 이야기나 부담 없이 웃으며 볼 수 있는 SF 모험물을 찾는 분께 추천합니다. 공개 후 2주째 글로벌 TOP10에 머물며 주간 시청수 360만 회를 기록하고 있어 많은 시청자의 관심을 받고 있는 작품입니다.",
-        "recommend_for": [
-          "SF 코미디를 좋아하는 분",
-          "가볍게 볼 영화를 찾는 분",
-          "우정 이야기를 좋아하는 분"
-        ],
-        "mood_tags": [
-          "유쾌한",
-          "모험적인",
-          "향수 어린"
-        ],
-        "confidence": "low",
-        "generated_at": "2026-12-01T11:29:59+00:00",
-        "model": "claude-opus-5-5",
-        "tmdb_id": 1518204
-      }
-    },
-    "How the Grinch Stole Christmas||": {
-      "id": "How the Grinch Stole Christmas||",
-      "show_title": "How the Grinch Stole Christmas",
-      "season_title": null,
-      "type": "movie",
-      "title_ko": "그린치",
-      "year": "2000",
-      "genres": [
-        "가족",
-        "코미디",
-        "판타지"
-      ],
-      "cast": [
-        "짐 캐리",
-        "테일러 맘슨",
-        "제프리 탬버",
-        "크리스틴 바란스키",
-        "빌 어윈"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/gqkJSh8pqMdiWwPfRNJGQkuivDi.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
-      "vote": 6.782,
-      "ai": {
-        "synopsis_ko": "크리스마스를 앞둔 후빌 마을은 선물과 장식 준비로 들떠 있지만, 산꼭대기 동굴에 사는 그린치에게 마을의 흥겨운 소음은 괴롭기만 합니다. 개 맥스와 함께 사람들을 피해 살아가는 그는 해마다 돌아오는 축제를 못마땅해하며 심술궂은 장난을 궁리합니다. 한편 어린 신디 루 후는 물건을 사고 경쟁하는 데 몰두하는 어른들을 보며 크리스마스의 진짜 의미가 무엇인지 궁금해합니다. 우연히 그린치와 마주친 신디는 모두가 싫어하는 그에게도 사연이 있으리라 생각하고, 그가 마을 사람들과 어울릴 기회를 만들어 주려 합니다.",
-        "watch_points": [
-          "짐 캐리가 연기하는 심술궂은 그린치의 과장된 표정과 몸짓이 코미디의 중심을 이룹니다.",
-          "선물과 장식으로 가득한 후빌 마을의 화려한 판타지 풍경이 연말 분위기를 한껏 살려 줍니다.",
-          "크리스마스의 의미를 궁금해하는 신디 루 후의 순수한 시선이 이야기에 따뜻함을 더합니다."
-        ],
-        "recommend_reason": "연말에 온 가족이 함께 웃으며 볼 수 있는 크리스마스 영화를 찾는 분께 추천합니다. 2000년 작품인데도 넷플릭스 TOP10에 9주 동안 이름을 올리고 주간 글로벌 시청수 310만을 기록할 만큼, 시즌마다 꾸준히 다시 찾게 되는 작품입니다.",
-        "recommend_for": [
-          "가족과 함께",
-          "연말 분위기를 즐기고 싶은 분",
-          "짐 캐리 팬"
-        ],
-        "mood_tags": [
-          "유쾌한",
-          "따뜻한",
-          "동화 같은"
+          "고풍스러운",
+          "애틋한",
+          "격동의"
         ],
         "confidence": "high",
-        "generated_at": "2026-11-18T04:03:26+00:00",
+        "generated_at": "2026-12-02T18:01:04+00:00",
         "model": "claude-opus-5-5",
-        "tmdb_id": 8871
+        "tmdb_id": 1480665
+      }
+    },
+    "Drishyam: The Conclusion||": {
+      "id": "Drishyam: The Conclusion||",
+      "show_title": "Drishyam: The Conclusion",
+      "season_title": null,
+      "type": "movie",
+      "title_ko": "दृश्यम: आखिरी हिस्सा",
+      "year": "2026",
+      "genres": [
+        "범죄",
+        "스릴러"
+      ],
+      "cast": [
+        "Ajay Devgan",
+        "Jaideep Ahlawat",
+        "타부",
+        "శ్రియా శరణ్",
+        "Rajat Kapoor"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
+      "vote": 7.935,
+      "ai": {
+        "synopsis_ko": "비제이 살가온카르는 수년 전 경찰의 수사를 따돌리고 비밀을 지켜 낸 인물입니다. 그러나 그 비밀을 드러낼 수 있는 새로운 증거가 나타나면서 묻어 두었던 과거가 다시 떠오릅니다. 수사가 재개되자 그는 가족을 지키기 위해 또 한 번 공권력과 두뇌 싸움을 벌여야 하는 처지에 놓입니다.",
+        "watch_points": [
+          "오래전 덮인 사건이 새로운 증거로 다시 열리면서 생기는 긴장감을 따라가는 재미가 있습니다.",
+          "가족을 지키려는 한 남자와 수사 당국 사이의 치밀한 수 싸움이 이야기의 중심을 이룹니다.",
+          "아제이 데브간, 자이딥 아흘라와트, 타부, 슈리야 사란, 라자트 카푸르 등 인도 배우들의 연기 호흡을 지켜보는 즐거움이 있습니다."
+        ],
+        "recommend_reason": "경찰과 주인공의 두뇌 싸움이 펼쳐지는 범죄 스릴러를 좋아하시는 분께 추천합니다. 공개 후 넷플릭스 글로벌 TOP10에 진입해 한 주 동안 약 490만 회의 시청수를 기록하며 관심을 모은 작품입니다.",
+        "recommend_for": [
+          "스릴러 마니아",
+          "인도 영화 팬",
+          "두뇌 싸움 좋아하는 분"
+        ],
+        "mood_tags": [
+          "긴장감",
+          "치밀한",
+          "가족 드라마"
+        ],
+        "confidence": "high",
+        "generated_at": "2026-12-02T18:01:15+00:00",
+        "model": "claude-opus-5-5",
+        "tmdb_id": 1269325
+      }
+    },
+    "Never Surrender||": {
+      "id": "Never Surrender||",
+      "show_title": "Never Surrender",
+      "season_title": null,
+      "type": "movie",
+      "title_ko": "네버 서렌더",
+      "year": "2026",
+      "genres": [
+        "액션",
+        "범죄",
+        "스릴러"
+      ],
+      "cast": [
+        "Lukman Sardi",
+        "Callista Arum",
+        "Sulthan Hamonangan",
+        "Derby Romero",
+        "Donny Alamsyah"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/9wypfSz5OyWnew6mt5hviGw6WhM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/umxN2kMcUm6VoxSOdcEcQoXuC4q.jpg",
+      "vote": 7.1,
+      "ai": {
+        "synopsis_ko": "인도네시아 액션 스릴러 「네버 서렌더」(원제: Serangan Balik)는 외딴집에서 벌어지는 생존극입니다. 어느 날 이 외딴집에 무자비한 갱단이 들이닥칩니다. 죄책감에 시달리며 살아가던 전직 군인은 남이나 다름없던 손주들과 함께 위기에 맞서야 하는 상황에 놓입니다.",
+        "watch_points": [
+          "외딴집이라는 고립된 공간에서 갱단과 맞서는 긴장감 있는 생존 액션을 즐길 수 있습니다.",
+          "과거의 죄책감을 안고 사는 전직 군인이라는 인물 설정이 액션에 감정적인 무게를 더합니다.",
+          "서먹한 할아버지와 손주들이 위기 속에서 힘을 합쳐야 하는 관계 구도가 흥미를 끕니다."
+        ],
+        "recommend_reason": "한정된 공간에서 펼쳐지는 생존형 액션 스릴러를 좋아하시는 분께 추천합니다. 공개 첫 주 글로벌 TOP10에 진입해 주간 시청수 1,100만 회를 기록하며 관심을 모은 작품입니다.",
+        "recommend_for": [
+          "액션 영화 팬",
+          "스릴러 마니아",
+          "인도네시아 영화가 궁금한 분"
+        ],
+        "mood_tags": [
+          "긴장감",
+          "생존극",
+          "가족 드라마"
+        ],
+        "confidence": "high",
+        "generated_at": "2026-11-22T02:49:23+00:00",
+        "model": "claude-opus-5-5",
+        "tmdb_id": 1616687
+      }
+    },
+    "Pacífico||": {
+      "id": "Pacífico||",
+      "show_title": "Pacífico",
+      "season_title": null,
+      "type": "movie",
+      "title_ko": "퍼시픽",
+      "year": "2026",
+      "genres": [
+        "공포",
+        "SF"
+      ],
+      "cast": [
+        "마리아 가브리엘라 드 파리아",
+        "마놀로 카르도나",
+        "Claudio Cataño",
+        "Ricardo Abarca",
+        "Diana Neira"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/nB1Hq2Gz8Q5lUQAGDHNdXbyfoIF.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/g8RivCxBNzYeouwqUe15gmKWt3T.jpg",
+      "vote": 5.75,
+      "ai": {
+        "synopsis_ko": "태평양의 한 외딴 섬에 젊은 여행객들이 고립됩니다. 그곳에서 그들은 수 세기 동안 숨겨져 있던 사악한 존재와 마주하게 됩니다. 섬을 벗어나기 위한 이들의 필사적인 사투가 시작됩니다.",
+        "watch_points": [
+          "바다 한가운데 외딴 섬이라는 고립된 공간이 만들어내는 긴장감을 느껴 보세요.",
+          "오랜 세월 감춰져 있던 정체불명의 존재가 공포와 SF를 어떻게 결합하는지 지켜보는 재미가 있습니다.",
+          "마리아 가브리엘라 드 파리아, 마놀로 카르도나 등 출연진이 그려내는 젊은 여행객들의 생존기를 주목해 보세요."
+        ],
+        "recommend_reason": "고립된 장소에서 벌어지는 생존 공포물이나 미지의 존재를 다룬 SF 호러를 좋아하시는 분께 추천합니다. 공개 후 글로벌 TOP10에 진입해 한 주 동안 약 340만 회의 시청수를 기록했습니다.",
+        "recommend_for": [
+          "공포 영화 팬",
+          "SF 스릴러 마니아"
+        ],
+        "mood_tags": [
+          "긴장감",
+          "고립",
+          "미스터리"
+        ],
+        "confidence": "low",
+        "generated_at": "2026-12-02T18:01:20+00:00",
+        "model": "claude-opus-5-5",
+        "tmdb_id": 890216
       }
     },
     "The Christmas Switch||": {
@@ -1897,273 +1988,177 @@
         "tmdb_id": 1757174
       }
     },
-    "The Unthinkable Daughter||": {
-      "id": "The Unthinkable Daughter||",
-      "show_title": "The Unthinkable Daughter",
+    "Chiara Ferragni: Front Facing||": {
+      "id": "Chiara Ferragni: Front Facing||",
+      "show_title": "Chiara Ferragni: Front Facing",
       "season_title": null,
       "type": "movie",
-      "title_ko": "시간이 지울 수 없는 죄",
+      "title_ko": "Chiara",
       "year": "2026",
       "genres": [
-        "범죄",
         "다큐멘터리"
       ],
       "cast": [
-        "Suzane Von Richthofen",
-        "Roberto Tardelli",
-        "Cíntia Tucunduva",
-        "Solange Azevedo",
-        "Daniel Cravinhos"
+        "Chiara Ferragni"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/pO3BpFyC9B2fnfByJulxjs3hM4P.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/bjdgmMhTKcxqFO7RdXYhTlGzffB.jpg",
-      "vote": 5.056,
+      "poster": "https://image.tmdb.org/t/p/w500/5IXa5EEvPgwwbkw3E84ZdkuGUWs.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/ynyXGFFQsUjDSIPHzba1g0zGgcM.jpg",
+      "vote": 5.929,
       "ai": {
-        "synopsis_ko": "브라질 사회를 뒤흔든 범죄가 일어난 지 수십 년이 지났습니다. 부모를 살해한 사건의 당사자인 수자니 폰 리히토펜이 단독 인터뷰에 나섭니다. 그녀는 그날의 사건과 이후 이어진 여파에 대해 직접 이야기합니다. 범죄 다큐멘터리 영화로, 오랜 시간이 흐른 뒤 사건을 다시 돌아봅니다.",
+        "synopsis_ko": "이탈리아의 인플루언서 키아라 페라니가 처음으로 직접 입을 연 다큐멘터리입니다. 작품은 그녀의 경력을 뒤흔든 자선 관련 스캔들을 중심으로 이야기를 시작합니다. 이 사건은 세간의 주목을 받던 결혼 생활이 끝나는 계기가 되기도 했습니다. 키아라 페라니가 그동안 하지 않았던 이야기를 자신의 목소리로 풀어놓습니다.",
         "watch_points": [
-          "사건의 당사자가 단독 인터뷰에서 직접 이야기한다는 점이 이 작품의 가장 큰 특징입니다.",
-          "수십 년이라는 시간이 흐른 뒤 사건과 그 여파를 다시 바라보는 시선을 따라가 볼 수 있습니다.",
-          "수자니 폰 리히토펜 외에도 여러 인물이 출연해 사건을 둘러싼 이야기를 함께 들려줍니다."
+          "논란의 당사자인 키아라 페라니가 처음으로 직접 털어놓는 이야기를 들을 수 있습니다.",
+          "인플루언서라는 직업과 대중의 시선이 한 사람의 경력과 삶에 어떤 영향을 미치는지 생각해 볼 수 있습니다.",
+          "화제가 된 사건을 당사자의 시점에서 다시 바라보는 경험을 할 수 있습니다."
         ],
-        "recommend_reason": "실제 사건을 다룬 범죄 다큐멘터리를 즐겨 보시는 분께 추천합니다. 공개 후 글로벌 TOP10에 진입해 한 주 동안 약 640만 회의 시청수를 기록할 만큼 많은 관심을 받은 작품입니다.",
+        "recommend_reason": "셀럽과 인플루언서 문화, 그리고 그 이면에 관심 있는 분께 추천드립니다. 공개 후 글로벌 TOP10에 진입해 한 주 동안 약 320만 회 시청될 만큼 관심을 모은 작품입니다.",
         "recommend_for": [
-          "실화 범죄 다큐 애호가",
-          "인터뷰 중심 다큐를 좋아하는 분"
+          "인물 다큐멘터리 애호가",
+          "인플루언서 문화에 관심 있는 분"
         ],
         "mood_tags": [
-          "무거운",
-          "진지한",
-          "실화 기반"
+          "고백적인",
+          "진지한"
         ],
         "confidence": "high",
-        "generated_at": "2026-11-18T04:04:13+00:00",
+        "generated_at": "2026-12-02T18:01:30+00:00",
         "model": "claude-opus-5-5",
-        "tmdb_id": 1664682
+        "tmdb_id": 1829270
       }
     },
-    "Daayra||": {
-      "id": "Daayra||",
-      "show_title": "Daayra",
+    "Ādarsha Kutumbam House No: 47 - AK47||": {
+      "id": "Ādarsha Kutumbam House No: 47 - AK47||",
+      "show_title": "Ādarsha Kutumbam House No: 47 - AK47",
       "season_title": null,
       "type": "movie",
-      "title_ko": "दायरा",
+      "title_ko": "Aadarsha Kutumbam House No 47 - AK47",
       "year": "2026",
       "genres": [
-        "범죄",
-        "드라마"
+        "가족",
+        "코미디",
+        "액션"
       ],
       "cast": [
-        "카리나 카푸르",
-        "പൃഥ്വിരാജ് സുകുമാരൻ",
-        "Pragati Mishra",
-        "Prammod Sanghi",
-        "Sumali Khaniwale"
+        "Venkatesh",
+        "Srinidhi Shetty",
+        "నారా రోహిత్",
+        "Nivetha Pethuraj",
+        "Yuvina Parthavi"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/eAsR8oCZGCOqaxDVt0c0WrRFjrn.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/rbwmf04kpX1o3zbbOS6Y7woF2Ku.jpg",
-      "vote": 6.0,
+      "poster": "https://image.tmdb.org/t/p/w500/uOo2T5pZmW4APO6o95yLycvTonU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/86tpN3ByXC3P5lK4GYhKym0rrwo.jpg",
+      "vote": 5.3,
       "ai": {
-        "synopsis_ko": "인도 영화 「다이라(Daayra)」는 연출된 '인카운터(조작된 총격 사건)'와 경찰 폭력으로 얼룩진 과거를 지닌 라만이라는 인물을 중심으로 펼쳐지는 범죄 드라마입니다. 그동안 의혹 속에서도 자리를 지켜 온 라만 앞에 아주니라는 인물이 나타납니다. 아주니는 그의 행보 하나하나에 정면으로 맞서고, 라만은 점점 궁지에 몰리게 됩니다.",
+        "synopsis_ko": "끈끈한 유대로 똘똘 뭉쳐 살아가던 한 가족에게 예상치 못한 위기가 찾아옵니다. 이 사건은 가족의 결속을 위협하고, 가족 구성원들은 자신들이 지켜 온 가치를 다시 돌아보게 됩니다. 함께하기 위해 맞서 싸워야 하는 가족의 이야기가 가족·코미디·액션이 어우러진 장르 안에서 펼쳐집니다.",
         "watch_points": [
-          "조작된 인카운터와 공권력 남용이라는 무거운 소재를 범죄 드라마로 풀어낸다는 점이 눈길을 끕니다.",
-          "한 걸음도 물러서지 않는 아주니와 궁지에 몰리는 라만 사이의 팽팽한 대립 구도가 이야기를 이끌어 갑니다.",
-          "카리나 카푸르와 프리트비라지 수쿠마란, 인도 영화계의 두 배우가 한 작품에서 만난다는 점도 관심을 모읍니다."
+          "가족 드라마에 코미디와 액션을 함께 섞은 장르 조합이 어떤 분위기를 만들어 내는지 지켜보는 재미가 있습니다.",
+          "벤카테시, 스리니디 셰티, 나라 로히트, 니베타 페투라지 등 출연진이 그려 내는 가족의 모습에 주목해 보세요.",
+          "위기 앞에서 가족이 서로의 가치를 되짚어 보는 과정이 이야기의 중심을 이룹니다."
         ],
-        "recommend_reason": "권력과 책임을 둘러싼 묵직한 대립극을 좋아하시는 분께 추천합니다. 공개 첫 주 글로벌 시청수 320만 회를 기록하며 TOP10에 진입한 작품이라, 요즘 화제작을 확인해 보고 싶으신 분께도 잘 맞습니다.",
+        "recommend_reason": "가족 간의 유대를 다룬 이야기를 가볍게 웃으며 보고 싶은 분께 추천드립니다. 공개 후 글로벌 주간 시청수 250만 회를 기록하며 넷플릭스 TOP10에 이름을 올린 작품이라 화제작을 챙겨 보시는 분께도 좋은 선택이 될 수 있습니다.",
         "recommend_for": [
-          "범죄 드라마 애호가",
+          "가족과 함께",
           "인도 영화 팬",
-          "사회파 이야기를 좋아하는 분"
-        ],
-        "mood_tags": [
-          "긴장감",
-          "묵직함",
-          "대립"
-        ],
-        "confidence": "high",
-        "generated_at": "2026-11-19T03:58:59+00:00",
-        "model": "claude-opus-5-5",
-        "tmdb_id": 1215889
-      }
-    },
-    "Ranabaali||": {
-      "id": "Ranabaali||",
-      "show_title": "Ranabaali",
-      "season_title": null,
-      "type": "movie",
-      "title_ko": "రణబాలి",
-      "year": "2026",
-      "genres": [
-        "역사",
-        "액션",
-        "드라마"
-      ],
-      "cast": [
-        "Vijay Deverakonda",
-        "రష్మిక మందన్న",
-        "아널드 보슬루",
-        "ఈశ్వరీ రావు",
-        "Vinod Sagar"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/7nSzaAYx3CyqU7TtA2X91AGXTvB.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/xpImgnsxuqb3VOp0QRtXTS5uBRi.jpg",
-      "vote": 5.0,
-      "ai": {
-        "synopsis_ko": "《라나발리》는 19세기 영국령 인도를 배경으로 한 역사 액션 드라마입니다. 가뭄으로 메마른 땅에서 한 지도자가 일어나 식민 지배의 억압과 잔혹 행위에 맞서 싸우기 시작합니다. 비자이 데베라콘다와 라시미카 만단나가 출연하며, 아널드 보슬루 등이 함께합니다.",
-        "watch_points": [
-          "19세기 영국령 인도라는 시대 배경을 통해 식민 지배의 현실을 그려 냅니다.",
-          "가뭄에 시달리는 땅에서 지도자가 일어서는 과정이 이야기의 출발점이 됩니다.",
-          "비자이 데베라콘다, 라시미카 만단나 등 텔루구 영화 배우들과 아널드 보슬루가 한 작품에 모였습니다."
-        ],
-        "recommend_reason": "역사를 배경으로 한 인도 액션 영화를 좋아하시는 분께 추천합니다. 글로벌 TOP10에 2주 동안 이름을 올렸고 주간 시청수 약 260만 회를 기록할 만큼 관심을 받고 있는 작품입니다.",
-        "recommend_for": [
-          "인도 영화 팬",
-          "역사극을 좋아하는 분",
-          "액션 영화 마니아"
-        ],
-        "mood_tags": [
-          "비장한",
-          "웅장한",
-          "저항의 서사"
-        ],
-        "confidence": "low",
-        "generated_at": "2026-12-01T11:30:05+00:00",
-        "model": "claude-opus-5-5",
-        "tmdb_id": 1389379
-      }
-    },
-    "The Good Lawyer||": {
-      "id": "The Good Lawyer||",
-      "show_title": "The Good Lawyer",
-      "season_title": null,
-      "type": "movie",
-      "title_ko": "좋은 변호사",
-      "year": "2026",
-      "genres": [
-        "스릴러",
-        "드라마"
-      ],
-      "cast": [
-        "Laurent Lafitte",
-        "Anthony Bajon",
-        "멜라니 로랑",
-        "카롤 부케",
-        "Gwendal Kerdelhue"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/aoXmmkjKxsMZTNgrVq35d32w3Mg.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/fzlch1j1aVGJKI0GB6IdgbG5gpJ.jpg",
-      "vote": 6.754,
-      "ai": {
-        "synopsis_ko": "법정에서 약물 과용 사고를 일으킨 한 변호사가 재활원에 들어가게 됩니다. 무너질 위기에 놓인 그는 근성 있는 인턴의 도움을 받아 커리어를 지키는 동시에 자신의 재판까지 준비해야 하는 처지에 놓입니다. 그에게 주어진 시간은 단 일주일뿐입니다.",
-        "watch_points": [
-          "일주일이라는 짧은 기한이 만들어내는 긴장감이 스릴러 장르의 재미를 더합니다.",
-          "재활원에 갇힌 변호사와 근성 있는 인턴이 어떤 호흡을 보여줄지 지켜보는 재미가 있습니다.",
-          "로랑 라피트, 멜라니 로랑, 카롤 부케 등 프랑스 배우들의 연기를 한 작품에서 만날 수 있습니다."
-        ],
-        "recommend_reason": "법정 드라마와 시간 제한이 있는 스릴러를 좋아하시는 분께 추천합니다. 공개 후 글로벌 TOP10에 진입해 한 주 동안 약 650만 시청수를 기록하며 관심을 모은 작품입니다.",
-        "recommend_for": [
-          "법정물 팬",
-          "프랑스 영화 애호가",
-          "스릴러 마니아"
-        ],
-        "mood_tags": [
-          "긴장감 있는",
-          "인물 중심 드라마"
-        ],
-        "confidence": "high",
-        "generated_at": "2026-11-18T04:04:01+00:00",
-        "model": "claude-opus-5-5",
-        "tmdb_id": 1616419
-      }
-    },
-    "My Best Friend||": {
-      "id": "My Best Friend||",
-      "show_title": "My Best Friend",
-      "season_title": null,
-      "type": "movie",
-      "title_ko": "나의 베스트 프렌드",
-      "year": "2026",
-      "genres": [
-        "코미디"
-      ],
-      "cast": [
-        "Ingrid Guimarães",
-        "Mônica Martelli",
-        "Giulia Benite",
-        "Gabi Amaral",
-        "Ricardo Pereira"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/wGfTFVeguXDXYrwPQ8QMFsaSK2M.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/q5IF3IHgKC4cQqQCp0VjllNkJp6.jpg",
-      "vote": 7.489,
-      "ai": {
-        "synopsis_ko": "빈 둥지 증후군을 겪고 있는 오랜 절친 두 사람이 있습니다. 십 대 딸들이 포르투갈로 떠나자, 두 친구는 딸들을 따라 함께 포르투갈로 향합니다. 낯선 곳에서 새로운 사랑과 즐거움을 마주하며, 두 사람은 우정의 의미를 새롭게 돌아보게 됩니다.",
-        "watch_points": [
-          "잉그리드 기마랑이스와 모니카 마르텔리가 보여주는 두 절친의 호흡이 이야기의 중심을 이룹니다.",
-          "자녀를 떠나보내는 부모의 허전한 마음을 무겁지 않게 코미디로 풀어냅니다.",
-          "포르투갈을 배경으로 한 여행 이야기라 이국적인 분위기를 함께 즐길 수 있습니다."
-        ],
-        "recommend_reason": "오랜 친구와의 우정이나 자녀의 독립 이후 찾아오는 허전함에 공감하시는 분께 추천합니다. 공개 첫 주 글로벌 TOP10에 진입해 약 1,140만 시청수를 기록한 만큼, 가볍게 웃으며 보기 좋은 브라질 코미디입니다.",
-        "recommend_for": [
-          "친구와 함께",
-          "가벼운 코미디가 필요할 때",
-          "자녀를 둔 부모님"
+          "코미디 액션 선호"
         ],
         "mood_tags": [
           "유쾌한",
-          "따뜻한",
-          "여행 감성"
+          "가족애",
+          "활기찬"
         ],
-        "confidence": "high",
-        "generated_at": "2026-11-11T02:35:14+00:00",
+        "confidence": "low",
+        "generated_at": "2026-12-02T18:01:37+00:00",
         "model": "claude-opus-5-5",
-        "tmdb_id": 1257147
+        "tmdb_id": 1496785
       }
     },
-    "The One||": {
-      "id": "The One||",
-      "show_title": "The One",
+    "The Child||": {
+      "id": "The Child||",
+      "show_title": "The Child",
       "season_title": null,
       "type": "movie",
-      "title_ko": "더 원",
-      "year": "2001",
+      "title_ko": "그 아이",
+      "year": "2026",
       "genres": [
-        "액션",
-        "SF",
+        "드라마"
+      ],
+      "cast": [
+        "벨렌 쿠에스타",
+        "Karra Elejalde",
+        "Pep Ambròs",
+        "Raquel Ferri",
+        "Joan Solé Martí"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/eEdONSVZOE4PanWM8QeRGK0tx2A.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/kkierrbus8z4QpsexmSg8QSKqak.jpg",
+      "vote": 7.6,
+      "ai": {
+        "synopsis_ko": "1980년대 스페인 바스크 지방의 한 학교에서 가스 폭발 사고가 일어납니다. 이 비극으로 아들을 떠나보낸 어머니는 무너진 일상을 다시 추스르려 애씁니다. 반면 아이의 외할아버지는 일어난 일을 받아들이지 못하고 현실을 부정합니다. 실화를 바탕으로 한 드라마입니다.",
+        "watch_points": [
+          "1980년대 바스크 지방에서 실제로 일어난 사고를 바탕으로 한 이야기라는 점이 작품에 무게를 더합니다.",
+          "같은 상실 앞에서 삶을 추스르려는 어머니와 현실을 부정하는 외할아버지의 서로 다른 모습을 비교하며 보실 수 있습니다.",
+          "벨렌 쿠에스타와 카라 엘레할데 등 스페인 배우들이 그려내는 가족의 감정선에 주목해 보시길 권합니다."
+        ],
+        "recommend_reason": "실화를 바탕으로 상실과 애도를 다룬 차분한 가족 드라마를 찾으시는 분께 추천드립니다. 공개 후 글로벌 TOP10에 진입해 한 주 동안 약 240만 회의 시청수를 기록한 작품입니다.",
+        "recommend_for": [
+          "실화 드라마를 좋아하는 분",
+          "스페인 영화 팬",
+          "깊이 있는 가족 이야기를 찾는 분"
+        ],
+        "mood_tags": [
+          "먹먹한",
+          "진중한",
+          "사실적인"
+        ],
+        "confidence": "high",
+        "generated_at": "2026-12-02T18:01:48+00:00",
+        "model": "claude-opus-5-5",
+        "tmdb_id": 1506401
+      }
+    },
+    "418||": {
+      "id": "418||",
+      "show_title": "418",
+      "season_title": null,
+      "type": "movie",
+      "title_ko": "418",
+      "year": "2026",
+      "genres": [
+        "공포",
         "스릴러"
       ],
       "cast": [
-        "이연걸",
-        "칼라 구지노",
-        "델로이 린도",
-        "제이슨 스타뎀",
-        "James Morrison"
+        "Surya Raj Veerabathini",
+        "Charan Lakkaraju",
+        "Preethi Pagadala",
+        "Chaithra J Achar",
+        "Ramesh Indira"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/886ao9FKzfkEMFkiBH9SPJy8OKl.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/yZzPTih3HQZUBghrWirt0Rk17uE.jpg",
-      "vote": 6.135,
+      "poster": "https://image.tmdb.org/t/p/w500/oaZFZQtqQFQOdSoaZanDeNQZc25.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/7frUB3WI7VgaYvHIRnJTfhB2FzX.jpg",
+      "vote": 6.5,
       "ai": {
-        "synopsis_ko": "서로 다른 우주에 수많은 자신이 존재하고, 그중 하나를 죽일 때마다 남은 이들의 힘이 강해진다는 비밀을 알게 된 율라우는 우주 간 이동을 감시하던 요원에서 살인자로 변합니다. 압도적인 힘을 얻기 위해 그는 마지막 남은 또 다른 자신을 찾아 지구로 향합니다. 평범한 일상을 보내던 보안관 게이브는 죄수를 호송하던 중 자신과 똑같이 생긴 남자에게 공격을 받고 혼란에 빠집니다. 율라우를 뒤쫓아온 요원들에게서 진실을 들은 그는 최근 설명할 수 없이 강해진 자신의 몸도 이 일과 연결되어 있음을 알게 됩니다.",
+        "synopsis_ko": "공포가 짙게 드리운 한 마을의 의과대학을 배경으로 한 작품입니다. 영화는 미신 뒤에 숨은 과학, 그리고 과학 속에 스며든 미신을 정면으로 다룹니다. 그 사이로 과학도 미신도 설명하지 못하는 기이한 현상이 모습을 드러냅니다.",
         "watch_points": [
-          "이연걸이 같은 얼굴을 한 두 인물을 오가며 맞서는 설정 자체가 이 영화의 가장 큰 볼거리입니다.",
-          "평행우주와 '또 다른 나'라는 SF 설정을 무술 액션과 결합한 2001년 작품 특유의 감각을 느낄 수 있습니다.",
-          "제이슨 스타뎀, 칼라 구지노, 델로이 린도 등 익숙한 배우들의 모습을 함께 찾아보는 재미도 있습니다."
+          "의과대학이라는 이성적인 공간과 두려움에 휩싸인 마을이 맞닿으며 만들어지는 긴장감을 눈여겨보셔도 좋습니다.",
+          "과학과 미신을 대립시키기보다 서로를 비추는 거울처럼 다루는 시선이 흥미롭습니다.",
+          "어느 쪽으로도 설명되지 않는 현상이 공포와 스릴러의 분위기를 어떻게 끌어올리는지 지켜보는 재미가 있습니다."
         ],
-        "recommend_reason": "이연걸의 맨몸 액션과 평행우주 설정이 어우러진 오락 영화를 찾는 분께 추천드립니다. 주간 글로벌 시청수 약 300만 회를 기록하며 TOP10에 오른 만큼, 가볍게 즐길 2000년대 액션 SF로 다시 주목받고 있습니다.",
+        "recommend_reason": "설명할 수 없는 현상을 다룬 공포·스릴러를 좋아하시는 분, 과학과 믿음 사이의 경계를 생각해 보게 하는 이야기를 찾으시는 분께 권해 드립니다. 공개 후 글로벌 TOP10에 진입해 한 주 동안 약 220만 회의 시청수를 기록한 작품입니다.",
         "recommend_for": [
-          "액션 영화 팬",
-          "이연걸 팬",
-          "2000년대 SF 좋아하는 분"
+          "공포·스릴러 팬",
+          "미스터리한 이야기를 좋아하는 분",
+          "인도 영화에 관심 있는 분"
         ],
         "mood_tags": [
-          "긴박한",
-          "화끈한 액션",
-          "SF 판타지"
+          "음산한",
+          "미스터리한",
+          "긴장감 있는"
         ],
-        "confidence": "high",
-        "generated_at": "2026-11-11T02:35:22+00:00",
+        "confidence": "low",
+        "generated_at": "2026-12-02T18:01:55+00:00",
         "model": "claude-opus-5-5",
-        "tmdb_id": 10796
+        "tmdb_id": 1606527
       }
     },
     "Collision Course||": {
@@ -2212,6 +2207,47 @@
         "tmdb_id": 1571955
       }
     },
+    "The Trials of Karen Read||The Trials of Karen Read: Season 1": {
+      "id": "The Trials of Karen Read||The Trials of Karen Read: Season 1",
+      "show_title": "The Trials of Karen Read",
+      "season_title": "The Trials of Karen Read: Season 1",
+      "type": "tv",
+      "title_ko": "캐런 리드 재판",
+      "year": "2026",
+      "genres": [
+        "범죄",
+        "다큐멘터리",
+        "드라마"
+      ],
+      "cast": [
+        "Karen Read"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg",
+      "vote": 5.667,
+      "ai": {
+        "synopsis_ko": "캐런 리드가 살인 혐의로 재판에 서게 되면서 사건은 큰 주목을 받습니다. 사고였는지, 치명적인 몸싸움이었는지, 아니면 치밀한 은폐였는지를 두고 엇갈린 시각과 온갖 음모론이 쏟아집니다. 이 범죄 실화 다큐멘터리 시리즈는 그 재판 과정을 따라가며 사건을 둘러싼 쟁점을 짚어 봅니다.",
+        "watch_points": [
+          "사고, 몸싸움, 은폐라는 세 가지 가능성을 놓고 사건을 바라보는 시각이 어떻게 갈리는지 살펴볼 수 있습니다.",
+          "음모론이 생겨날 만큼 논란이 컸던 실제 재판을 다큐멘터리 형식으로 차분히 따라갑니다.",
+          "당사자인 캐런 리드가 주요 출연자로 이름을 올려, 사건을 직접 바라보는 시선도 함께 담겼습니다."
+        ],
+        "recommend_reason": "실제 사건과 법정 공방을 다룬 범죄 다큐멘터리를 즐겨 보시는 분께 추천합니다. 공개 후 넷플릭스 TOP10에 진입해 한 주 동안 전 세계에서 1,300만 회 시청을 기록할 만큼 관심을 모은 작품입니다.",
+        "recommend_for": [
+          "실화 범죄 다큐 애호가",
+          "법정물을 좋아하는 분"
+        ],
+        "mood_tags": [
+          "긴장감",
+          "진지함",
+          "논쟁적"
+        ],
+        "confidence": "high",
+        "generated_at": "2026-12-02T18:02:04+00:00",
+        "model": "claude-opus-5-5",
+        "tmdb_id": 340615
+      }
+    },
     "The Body||The Body: Season 1": {
       "id": "The Body||The Body: Season 1",
       "show_title": "The Body",
@@ -2255,6 +2291,256 @@
         "generated_at": "2026-11-18T04:04:39+00:00",
         "model": "claude-opus-5-5",
         "tmdb_id": 291507
+      }
+    },
+    "From||From: Season 1": {
+      "id": "From||From: Season 1",
+      "show_title": "From",
+      "season_title": "From: Season 1",
+      "type": "tv",
+      "title_ko": "프롬",
+      "year": "2022",
+      "genres": [
+        "미스터리",
+        "드라마",
+        "Sci-Fi & Fantasy"
+      ],
+      "cast": [
+        "해럴드 페리노",
+        "카타리나 산디노 모레노",
+        "리키 그",
+        "데이비드 알페이",
+        "클로에 반 랜드스쿠트"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/wjaz71csFQWCvXkXDuIptfqwY7R.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+      "vote": 8.491,
+      "ai": {
+        "synopsis_ko": "미국 중부 어딘가에 들어오는 사람은 누구든 빠져나갈 수 없는 기묘한 마을이 있습니다. 이곳에 갇힌 주민들은 정상적인 일상을 지키려 애쓰면서 탈출구를 찾기 위해 고군분투합니다. 하지만 마을을 둘러싼 숲에는 위협이 도사리고 있고, 특히 해가 지면 무서운 생물들이 모습을 드러냅니다.",
+        "watch_points": [
+          "들어올 수는 있어도 나갈 수 없는 마을이라는 설정이 처음부터 강한 궁금증을 불러일으킵니다.",
+          "해가 지면 찾아오는 공포가 낮과 밤의 분위기를 뚜렷하게 갈라 긴장감을 만들어 냅니다.",
+          "해럴드 페리노, 카타리나 산디노 모레노 등 배우들이 극한 상황에 놓인 주민들의 모습을 그려 냅니다."
+        ],
+        "recommend_reason": "정체를 알 수 없는 공간에 갇힌 사람들의 생존과 미스터리를 따라가는 이야기를 좋아하시는 분께 추천합니다. 글로벌 주간 시청수 220만 회를 기록하며 2주 동안 넷플릭스 TOP10에 머문 만큼, 많은 시청자의 관심을 받은 작품입니다.",
+        "recommend_for": [
+          "미스터리 마니아",
+          "공포·SF 장르 팬",
+          "몰아보기 좋아하는 분"
+        ],
+        "mood_tags": [
+          "긴장감",
+          "오싹함",
+          "미스터리"
+        ],
+        "confidence": "high",
+        "generated_at": "2026-11-05T09:00:42+00:00",
+        "model": "claude-opus-5-5",
+        "tmdb_id": 124364
+      }
+    },
+    "The Hunting Wives||The Hunting Wives: Season 2": {
+      "id": "The Hunting Wives||The Hunting Wives: Season 2",
+      "show_title": "The Hunting Wives",
+      "season_title": "The Hunting Wives: Season 2",
+      "type": "tv",
+      "title_ko": "사냥하는 아내들",
+      "year": "2025",
+      "genres": [
+        "드라마",
+        "미스터리"
+      ],
+      "cast": [
+        "브리트니 스노우",
+        "말린 애커만",
+        "제이미 레이 뉴먼",
+        "Evan Jonigkeit",
+        "George Ferrier"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/iKL02GmejLCGBJr7XHU82vvqA1C.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
+      "vote": 7.0,
+      "ai": {
+        "synopsis_ko": "텍사스로 새로 이사 온 소피는 낯선 동네에서 새로운 생활을 시작합니다. 그러던 중 지역 사교계를 주름잡는 매력적인 여성과 그 친구들의 세계에 발을 들이게 됩니다. 그리고 곧 이전에는 상상하지 못했던 일들을 겪게 됩니다.",
+        "watch_points": [
+          "낯선 곳에 온 주인공이 화려한 사교 모임에 서서히 빠져드는 과정이 긴장감 있게 그려집니다.",
+          "브리트니 스노우와 말린 애커만, 제이미 레이 뉴먼 등 배우들의 호흡을 지켜보는 재미가 있습니다.",
+          "드라마와 미스터리가 결합된 장르로, 인물들 사이의 미묘한 관계가 궁금증을 자아냅니다."
+        ],
+        "recommend_reason": "인물 간의 관계와 비밀스러운 분위기가 돋보이는 미스터리 드라마를 좋아하시는 분께 추천합니다. 시즌 2 공개 후 주간 글로벌 시청수 420만을 기록하며 TOP10에 진입해 관심을 모으고 있습니다.",
+        "recommend_for": [
+          "미스터리 드라마 팬",
+          "인물 관계극을 좋아하는 분"
+        ],
+        "mood_tags": [
+          "긴장감",
+          "미스터리",
+          "관능적"
+        ],
+        "confidence": "low",
+        "generated_at": "2026-12-02T18:02:11+00:00",
+        "model": "claude-opus-5-5",
+        "tmdb_id": 244447
+      }
+    },
+    "Nate Bargatze: Good For Nathan||": {
+      "id": "Nate Bargatze: Good For Nathan||",
+      "show_title": "Nate Bargatze: Good For Nathan",
+      "season_title": null,
+      "type": "tv",
+      "title_ko": null,
+      "year": null,
+      "genres": null,
+      "cast": null,
+      "poster": null,
+      "backdrop": null,
+      "vote": null,
+      "ai": {
+        "synopsis_ko": "「Nate Bargatze: Good For Nathan」은 넷플릭스에서 시리즈로 분류된 작품으로, 제목에 네이트 바가지(Nate Bargatze)의 이름이 앞에 걸려 있습니다. 제공된 자료에는 구체적인 줄거리나 구성에 대한 정보가 없어 자세한 내용을 소개하기는 어렵습니다. 다만 'Good For Nathan'이라는 부제처럼, 네이트라는 인물을 중심에 둔 작품으로 보입니다.",
+        "watch_points": [
+          "제목에서부터 네이트 바가지라는 한 사람에게 초점을 맞춘 작품이라는 점이 드러납니다.",
+          "공개 후 글로벌 주간 시청수 약 390만 회를 기록하며 넷플릭스 TOP10에 이름을 올렸습니다.",
+          "시리즈 형식으로 제공되어 원하는 만큼 나누어 보기에 부담이 적습니다."
+        ],
+        "recommend_reason": "네이트 바가지라는 이름이 익숙하신 분이나 요즘 넷플릭스에서 화제가 된 작품을 찾으시는 분께 권해 드립니다. 한 주 동안 전 세계에서 약 390만 회 시청되며 TOP10에 진입한 만큼 가볍게 확인해 보실 만합니다.",
+        "recommend_for": [
+          "네이트 바가지 관심층",
+          "화제작 체크파"
+        ],
+        "mood_tags": [
+          "인물 중심",
+          "가볍게 보기"
+        ],
+        "confidence": "low",
+        "generated_at": "2026-12-02T18:02:20+00:00",
+        "model": "claude-opus-5-5",
+        "tmdb_id": null
+      }
+    },
+    "Salish's 12 Games of Christmas||Salish's 12 Games of Christmas: Season 1": {
+      "id": "Salish's 12 Games of Christmas||Salish's 12 Games of Christmas: Season 1",
+      "show_title": "Salish's 12 Games of Christmas",
+      "season_title": "Salish's 12 Games of Christmas: Season 1",
+      "type": "tv",
+      "title_ko": "샐리시의 12가지 크리스마스 게임",
+      "year": "2026",
+      "genres": [
+        "Reality"
+      ],
+      "cast": [
+        "Salish Matter",
+        "Jordan Matter",
+        "Payton Myler",
+        "Elliana Walmsley"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/qDasTvECXJIDtfTG45s7caEKYGG.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/kIJyyEolrxCOvvOZSfPou9JZujA.jpg",
+      "vote": 10.0,
+      "ai": {
+        "synopsis_ko": "샐리시 매터와 친구들이 산더미처럼 쌓인 크리스마스 선물을 걸고 다양한 게임 대결을 펼치는 리얼리티 시리즈입니다. 참가자들은 선물을 차지하기 위해 서로 경쟁하는 한편, 선물을 몽땅 가로채려는 방해꾼까지 막아내야 합니다. 조던 매터, 페이턴 마일러, 엘리아나 웜슬리 등이 함께 출연해 연말 분위기 속 대결을 이어갑니다.",
+        "watch_points": [
+          "선물을 두고 벌어지는 크리스마스 테마의 게임 대결을 가볍게 즐길 수 있습니다.",
+          "경쟁과 동시에 방해꾼을 막아야 하는 설정이 대결에 긴장감을 더합니다.",
+          "샐리시 매터와 친구들이 함께 만들어 가는 유쾌한 호흡을 보는 재미가 있습니다."
+        ],
+        "recommend_reason": "연말에 부담 없이 볼 수 있는 경쾌한 게임 리얼리티를 찾는 분께 추천합니다. 공개 후 TOP10에 진입해 한 주 동안 전 세계에서 360만 시청수를 기록하며 관심을 모았습니다.",
+        "recommend_for": [
+          "가족과 함께",
+          "가벼운 예능을 찾는 분",
+          "크리스마스 시즌 콘텐츠 팬"
+        ],
+        "mood_tags": [
+          "유쾌한",
+          "연말 분위기",
+          "경쟁"
+        ],
+        "confidence": "low",
+        "generated_at": "2026-12-02T18:02:26+00:00",
+        "model": "claude-opus-5-5",
+        "tmdb_id": 341600
+      }
+    },
+    "Danny Go!||Danny Go!: Season 3": {
+      "id": "Danny Go!||Danny Go!: Season 3",
+      "show_title": "Danny Go!",
+      "season_title": "Danny Go!: Season 3",
+      "type": "tv",
+      "title_ko": "대니 고!",
+      "year": "2019",
+      "genres": [
+        "Kids"
+      ],
+      "cast": [
+        "대니얼 콜먼",
+        "매튜 패짓",
+        "마이클 핀스터",
+        "민디 콜먼",
+        "도미닉 제럴즈"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/fB0oxr8ewSr7Cb37sRZ3LHCg970.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/kdf8S6J2z4FfXKhlM5x8UUeJCjD.jpg",
+      "vote": 8.0,
+      "ai": {
+        "synopsis_ko": "'대니 고!'는 대니 고와 친구들이 함께 춤추고 노래하며 몸을 움직이는 어린이 시리즈입니다. 아이들은 화면 속 친구들과 함께 신나는 모험을 떠나며 자연스럽게 활동에 참여하게 됩니다. 시즌 3에서도 집중력을 환기하는 활동과 참여형 학습 게임이 이어집니다.",
+        "watch_points": [
+          "화면을 보는 데 그치지 않고 아이가 직접 몸을 움직이며 따라 할 수 있는 구성이 특징입니다.",
+          "노래와 춤이 어우러져 아이들이 즐겁게 에너지를 발산할 수 있습니다.",
+          "놀이와 학습 게임이 결합되어 있어 재미 속에서 자연스럽게 배울 수 있습니다."
+        ],
+        "recommend_reason": "집에서 아이와 함께 활동적인 시간을 보내고 싶은 부모님께 추천합니다. 글로벌 주간 시청수 280만 회를 기록하며 TOP10에 오른 작품으로, 춤과 노래, 참여형 게임으로 아이의 집중력과 활동량을 함께 챙길 수 있습니다.",
+        "recommend_for": [
+          "아이와 함께",
+          "유아 가족",
+          "활동적인 놀이를 찾는 분"
+        ],
+        "mood_tags": [
+          "신나는",
+          "활기찬",
+          "참여형"
+        ],
+        "confidence": "high",
+        "generated_at": "2026-12-02T18:02:32+00:00",
+        "model": "claude-opus-5-5",
+        "tmdb_id": 258124
+      }
+    },
+    "Mark Rober's CrunchLabs||Mark Rober's CrunchLabs: Season 6": {
+      "id": "Mark Rober's CrunchLabs||Mark Rober's CrunchLabs: Season 6",
+      "show_title": "Mark Rober's CrunchLabs",
+      "season_title": "Mark Rober's CrunchLabs: Season 6",
+      "type": "tv",
+      "title_ko": "마크 로버의 크런치랩스",
+      "year": "2025",
+      "genres": [
+        "가족",
+        "다큐멘터리"
+      ],
+      "cast": [],
+      "poster": "https://image.tmdb.org/t/p/w500/r1E3w8LgWKnsD2V1spQs3In2JN2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/uqcUOKfJviztoNhiKxNXq7SBdUa.jpg",
+      "vote": 9.7,
+      "ai": {
+        "synopsis_ko": "마크 로버의 크런치랩스는 엉뚱한 아이디어를 실제로 만들어 보는 공간, 크런치랩스를 무대로 한 가족 다큐멘터리 시리즈입니다. 진행자 마크 로버는 공학에 재미를 더해 기발한 상상을 현실로 옮기는 과정을 보여 줍니다. 이번 시즌 6에서도 오래 기억에 남을 만한 과학 모험이 이어집니다.",
+        "watch_points": [
+          "머릿속에만 있던 엉뚱한 아이디어가 실제 결과물로 만들어지는 과정을 지켜보는 재미가 있습니다.",
+          "공학 원리를 어렵지 않고 즐겁게 풀어내는 마크 로버의 진행 방식이 돋보입니다.",
+          "가족 장르답게 아이와 어른이 함께 보며 이야기 나누기 좋은 과학 소재를 다룹니다."
+        ],
+        "recommend_reason": "과학과 만들기에 관심 있는 아이, 또는 아이와 함께 볼 유익한 프로그램을 찾는 가족에게 추천합니다. 공개 후 글로벌 주간 시청수 240만 회를 기록하며 넷플릭스 TOP10에 이름을 올린 만큼, 부담 없이 즐기며 호기심을 키우기 좋은 작품입니다.",
+        "recommend_for": [
+          "가족과 함께",
+          "과학을 좋아하는 아이",
+          "만들기·공학에 관심 있는 분"
+        ],
+        "mood_tags": [
+          "유쾌한",
+          "호기심 자극",
+          "교육적인"
+        ],
+        "confidence": "low",
+        "generated_at": "2026-12-02T18:02:38+00:00",
+        "model": "claude-opus-5-5",
+        "tmdb_id": 306074
       }
     },
     "Black Doves||Black Doves: Season 2": {
@@ -2303,10 +2589,10 @@
         "tmdb_id": 225385
       }
     },
-    "Raw||Raw: November 16, 2026": {
-      "id": "Raw||Raw: November 16, 2026",
+    "Raw||Raw: November 23, 2026": {
+      "id": "Raw||Raw: November 23, 2026",
       "show_title": "Raw",
-      "season_title": "Raw: November 16, 2026",
+      "season_title": "Raw: November 23, 2026",
       "type": "tv",
       "title_ko": "WWE Raw",
       "year": "1993",
@@ -2318,329 +2604,25 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg",
       "vote": 6.763,
       "ai": {
-        "synopsis_ko": "WWE Raw는 1993년부터 이어져 온 WWE의 대표 프로레슬링 시리즈입니다. 링 위에 오른 슈퍼스타들이 매주 실시간으로 뛰어난 기량과 극적인 드라마를 선보입니다. 이번 회차는 2026년 11월 16일 방송분입니다.",
+        "synopsis_ko": "WWE Raw는 1993년부터 이어져 온 WWE의 대표 프로레슬링 시리즈입니다. 매주 링 위에 오르는 슈퍼스타들이 뛰어난 기량과 극적인 드라마를 실시간으로 펼쳐 보입니다. 이번 회차는 2026년 11월 23일 방송분입니다.",
         "watch_points": [
-          "링 위 슈퍼스타들이 펼치는 탁월한 경기 기량을 감상하실 수 있습니다.",
-          "경기와 함께 펼쳐지는 극적인 드라마가 매주 이어집니다.",
-          "실시간으로 진행되는 쇼 특유의 현장감을 느끼실 수 있습니다."
+          "링 위 슈퍼스타들이 선보이는 탁월한 경기 기량을 즐기실 수 있습니다.",
+          "경기와 함께 펼쳐지는 극적인 드라마가 매주 이어지는 재미를 더합니다.",
+          "실시간으로 진행되는 방송 특유의 현장감을 느끼실 수 있습니다."
         ],
-        "recommend_reason": "프로레슬링의 화려한 경기와 쇼 요소를 함께 즐기고 싶은 분께 추천드립니다. 이번 회차는 글로벌 주간 시청수 230만 회를 기록하며 넷플릭스 TOP10에 진입했습니다.",
+        "recommend_reason": "프로레슬링의 화려한 경기와 이야기가 어우러진 쇼를 좋아하시는 분께 추천합니다. 이번 회차는 글로벌 주간 시청수 220만을 기록하며 넷플릭스 TOP10에 이름을 올렸습니다.",
         "recommend_for": [
           "프로레슬링 팬",
           "스포츠 엔터테인먼트 애호가"
         ],
         "mood_tags": [
-          "박진감",
-          "라이브 현장감",
-          "극적인"
+          "박진감 넘치는",
+          "생생한 현장감"
         ],
         "confidence": "low",
-        "generated_at": "2026-12-01T11:30:10+00:00",
+        "generated_at": "2026-12-02T18:02:43+00:00",
         "model": "claude-opus-5-5",
         "tmdb_id": 4656
-      }
-    },
-    "Taken: Natalee Holloway||Taken: Natalee Holloway: Season 1": {
-      "id": "Taken: Natalee Holloway||Taken: Natalee Holloway: Season 1",
-      "show_title": "Taken: Natalee Holloway",
-      "season_title": "Taken: Natalee Holloway: Season 1",
-      "type": "tv",
-      "title_ko": "테이큰: 나탈리 할로웨이 실종 사건",
-      "year": "2026",
-      "genres": [
-        "다큐멘터리"
-      ],
-      "cast": [],
-      "poster": "https://image.tmdb.org/t/p/w500/rKyjcuSbsDDDcIisa6cx5k5yQNa.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/ryBFDxselVFSGGNCNIXrc8F6XgY.jpg",
-      "vote": 7.563,
-      "ai": {
-        "synopsis_ko": "2005년, 미국인 나탈리 할로웨이가 아루바에서 흔적도 없이 사라집니다. 갑작스러운 실종 이후 딸의 행방을 찾으려는 어머니의 기나긴 추적이 시작됩니다. 이 시리즈는 오랜 세월에 걸쳐 이어진 그 과정을 따라가는 범죄 실화 다큐멘터리입니다.",
-        "watch_points": [
-          "2005년 아루바에서 일어난 실제 실종 사건을 다큐멘터리 형식으로 차근차근 따라갑니다.",
-          "딸을 찾기 위해 오랜 세월 포기하지 않은 어머니의 시선이 이야기의 중심을 이룹니다.",
-          "한 번의 실종이 긴 시간 동안 어떤 추적으로 이어졌는지를 시리즈 분량으로 깊이 있게 살펴볼 수 있습니다."
-        ],
-        "recommend_reason": "실제 사건을 다룬 범죄 다큐멘터리를 즐겨 보시는 분께 추천합니다. 공개 후 TOP10에 진입해 주간 글로벌 시청수 약 1,290만을 기록하며 많은 관심을 받고 있습니다.",
-        "recommend_for": [
-          "범죄 실화 다큐 팬",
-          "실종 사건에 관심 있는 분"
-        ],
-        "mood_tags": [
-          "진지한",
-          "긴장감 있는",
-          "먹먹한"
-        ],
-        "confidence": "high",
-        "generated_at": "2026-11-11T02:36:06+00:00",
-        "model": "claude-opus-5-5",
-        "tmdb_id": 338684
-      }
-    },
-    "Doozie's Doghouse||Doozie's Doghouse: Season 1": {
-      "id": "Doozie's Doghouse||Doozie's Doghouse: Season 1",
-      "show_title": "Doozie's Doghouse",
-      "season_title": "Doozie's Doghouse: Season 1",
-      "type": "tv",
-      "title_ko": "두지의 멍멍하우스",
-      "year": "2026",
-      "genres": [
-        "애니메이션",
-        "Kids"
-      ],
-      "cast": [
-        "Celestina Harris",
-        "Sebastian Billingsley-Rodriguez",
-        "Aaliyah Butler",
-        "키미코 글렌",
-        "카리 월그런"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/bhFbiSXg7KrwfXkpZfiLDq4QFCt.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/s0QcyTh2EPq53MhunhnsP91uKQl.jpg",
-      "vote": 0.0,
-      "ai": {
-        "synopsis_ko": "오늘은 신나는 멍멍하우스 데이입니다. 강아지를 무척 좋아하는 두지가 창의력과 상상력을 마음껏 발휘해 강아지 친구들과 즐겁게 놀아요. 마법 같은 즐거움이 가득한 어린이 애니메이션 시리즈입니다.",
-        "watch_points": [
-          "강아지를 사랑하는 주인공 두지와 귀여운 멍이 친구들이 함께 어울리는 모습을 볼 수 있습니다.",
-          "창의력과 상상력을 펼치는 놀이 이야기가 아이들의 호기심을 자극합니다.",
-          "마법 같은 분위기가 더해진 밝고 따뜻한 애니메이션이라 부담 없이 즐길 수 있습니다."
-        ],
-        "recommend_reason": "강아지를 좋아하는 어린 자녀와 함께 볼 작품을 찾는 분께 추천합니다. 글로벌 TOP10에 2주간 이름을 올리고 주간 시청수 약 220만 회를 기록하며 여러 나라 가족 시청자의 관심을 받고 있습니다.",
-        "recommend_for": [
-          "가족과 함께",
-          "미취학 어린이",
-          "강아지를 좋아하는 아이"
-        ],
-        "mood_tags": [
-          "귀여운",
-          "밝고 따뜻한",
-          "상상력 가득"
-        ],
-        "confidence": "low",
-        "generated_at": "2026-12-01T11:30:15+00:00",
-        "model": "claude-opus-5-5",
-        "tmdb_id": 336478
-      }
-    },
-    "Black Doves||Black Doves: Season 1": {
-      "id": "Black Doves||Black Doves: Season 1",
-      "show_title": "Black Doves",
-      "season_title": "Black Doves: Season 1",
-      "type": "tv",
-      "title_ko": "블랙 도브",
-      "year": "2024",
-      "genres": [
-        "Action & Adventure",
-        "미스터리",
-        "범죄"
-      ],
-      "cast": [
-        "키이라 나이틀리",
-        "벤 위쇼",
-        "사라 랭커셔",
-        "앤드류 버칸",
-        "Ella Lily Hyland"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/oFT1UnhF3e37baGyrZks9Qm4YEf.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/uyL0MH8gtDlChQKpfpkVoUP41VY.jpg",
-      "vote": 7.039,
-      "ai": {
-        "synopsis_ko": "정치인의 아내로 위장한 채 살아가던 한 스파이가 있습니다. 그러던 중 그녀는 자신의 애인이 살해당했다는 사실을 알게 됩니다. 진실을 밝히기 위해 그녀는 옛 친구인 암살자와 손을 잡고 복수의 여정에 나섭니다.",
-        "watch_points": [
-          "정치인의 아내와 스파이라는 이중생활을 오가는 주인공을 키이라 나이틀리가 연기합니다.",
-          "옛 친구인 암살자 역의 벤 위쇼와 키이라 나이틀리가 함께 만들어 가는 호흡을 지켜보는 재미가 있습니다.",
-          "액션, 미스터리, 범죄 장르가 어우러져 애인의 죽음 뒤에 숨은 진실을 좇는 과정이 긴장감 있게 펼쳐집니다."
-        ],
-        "recommend_reason": "스파이물과 범죄 미스터리를 좋아하시는 분께 추천합니다. 글로벌 TOP10에 7주 동안 이름을 올렸을 만큼 꾸준히 사랑받은 작품이라 처음 보시는 분도 부담 없이 시작하실 수 있습니다.",
-        "recommend_for": [
-          "스파이물 애호가",
-          "미스터리·범죄 장르 팬",
-          "키이라 나이틀리·벤 위쇼 팬"
-        ],
-        "mood_tags": [
-          "긴장감",
-          "복수극",
-          "첩보 액션"
-        ],
-        "confidence": "high",
-        "generated_at": "2026-11-18T04:04:52+00:00",
-        "model": "claude-opus-5-5",
-        "tmdb_id": 225385
-      }
-    },
-    "Danny Go!||Danny Go!: Season 2": {
-      "id": "Danny Go!||Danny Go!: Season 2",
-      "show_title": "Danny Go!",
-      "season_title": "Danny Go!: Season 2",
-      "type": "tv",
-      "title_ko": "대니 고!",
-      "year": "2019",
-      "genres": [
-        "Kids"
-      ],
-      "cast": [
-        "대니얼 콜먼",
-        "매튜 패짓",
-        "마이클 핀스터",
-        "민디 콜먼",
-        "도미닉 제럴즈"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/fB0oxr8ewSr7Cb37sRZ3LHCg970.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/kdf8S6J2z4FfXKhlM5x8UUeJCjD.jpg",
-      "vote": 8.0,
-      "ai": {
-        "synopsis_ko": "《대니 고!》는 대니 고와 친구들이 함께 춤추고 노래하며 몸을 움직이는 어린이 시리즈입니다. 아이들이 화면 앞에서 직접 따라 움직이며 신나는 모험에 참여하도록 구성되어 있습니다. 집중력을 환기하는 활동과 참여형 학습 게임이 어우러져, 놀면서 배우는 시간을 만들어 줍니다.",
-        "watch_points": [
-          "아이들이 화면을 보며 함께 춤추고 노래할 수 있는 참여형 구성이 특징입니다.",
-          "잠시 쉬어 가며 집중력을 되살려 주는 짧은 활동들이 담겨 있습니다.",
-          "놀이와 학습 게임이 자연스럽게 어우러져 아이들이 부담 없이 즐길 수 있습니다."
-        ],
-        "recommend_reason": "실내에서도 아이가 몸을 움직이며 즐겁게 놀 거리를 찾는 부모님께 추천합니다. 글로벌 TOP10에 5주 동안 이름을 올리고 주간 시청수 150만 회를 기록할 만큼 많은 가정에서 함께 보고 있는 작품입니다.",
-        "recommend_for": [
-          "어린 자녀와 함께",
-          "활동적인 놀이를 찾는 가족"
-        ],
-        "mood_tags": [
-          "신나는",
-          "활기찬",
-          "참여형"
-        ],
-        "confidence": "high",
-        "generated_at": "2026-11-19T03:59:31+00:00",
-        "model": "claude-opus-5-5",
-        "tmdb_id": 258124
-      }
-    },
-    "Power||Power: Season 1": {
-      "id": "Power||Power: Season 1",
-      "show_title": "Power",
-      "season_title": "Power: Season 1",
-      "type": "tv",
-      "title_ko": "파워",
-      "year": "2014",
-      "genres": [
-        "범죄",
-        "드라마"
-      ],
-      "cast": [
-        "오마리 하드윅",
-        "Joseph Sikora",
-        "Naturi Naughton",
-        "Larenz Tate",
-        "Shane Johnson"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/ctftzvyj8b0odco7EoS9VfJhf7K.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/dffs8IiPXyo8lcd1Y1ObqiJG35T.jpg",
-      "vote": 7.697,
-      "ai": {
-        "synopsis_ko": "'고스트'라는 이름으로 불리는 남자 제임스 세인트 패트릭이 이야기의 중심에 섭니다. 그는 부자와 권력자들을 상대로 거대한 마약 시장을 운영하고 있습니다. 2014년에 공개된 이 범죄 드라마는 그가 이끄는 세계와 그를 둘러싼 인물들의 이야기를 펼쳐 보입니다.",
-        "watch_points": [
-          "오마리 하드윅이 '고스트' 제임스 세인트 패트릭을 연기합니다.",
-          "부자와 권력자들을 고객으로 둔 마약 시장이라는 설정이 이야기의 출발점입니다.",
-          "조셉 시코라, 나투리 노튼, 라렌즈 테이트, 셰인 존슨 등이 함께 출연해 극을 채웁니다."
-        ],
-        "recommend_reason": "권력과 범죄가 얽힌 세계를 다루는 범죄 드라마를 좋아하시는 분께 추천합니다. 넷플릭스 글로벌 TOP10에 진입해 한 주 동안 약 290만 회의 시청수를 기록한 만큼, 시즌 1부터 차근차근 시작해 보시기 좋습니다.",
-        "recommend_for": [
-          "범죄 드라마 애호가",
-          "몰아보기 좋아하는 분"
-        ],
-        "mood_tags": [
-          "긴장감",
-          "어두운 분위기",
-          "범죄 세계"
-        ],
-        "confidence": "high",
-        "generated_at": "2026-11-19T03:59:21+00:00",
-        "model": "claude-opus-5-5",
-        "tmdb_id": 54650
-      }
-    },
-    "Nobody Wants This||Nobody Wants This: Season 3": {
-      "id": "Nobody Wants This||Nobody Wants This: Season 3",
-      "show_title": "Nobody Wants This",
-      "season_title": "Nobody Wants This: Season 3",
-      "type": "tv",
-      "title_ko": "우린 반대야",
-      "year": "2024",
-      "genres": [
-        "코미디",
-        "드라마"
-      ],
-      "cast": [
-        "크리스틴 벨",
-        "애덤 브로디",
-        "저스틴 루프",
-        "티모시 사이먼스"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/ckCjZYkafks0j9qqRIRjivyKDcT.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/77sozyYenyY1JraK6YzLfDlTMpp.jpg",
-      "vote": 7.3,
-      "ai": {
-        "synopsis_ko": "불가지론자인 성 문제 팟캐스트 진행자와 최근 싱글이 된 랍비가 서로에게 끌리며 사랑에 빠집니다. 하지만 두 사람은 믿음도, 일상도, 살아온 방식도 극과 극으로 다릅니다. 여기에 저마다 한마디씩 거드는 가족들까지 끼어들면서 연애는 생각보다 훨씬 복잡해집니다. 이토록 다른 두 사람이 자신들의 관계를 지켜 나갈 수 있을지 지켜보는 이야기입니다.",
-        "watch_points": [
-          "팟캐스트 진행자와 랍비라는 정반대의 두 세계가 부딪히며 만들어 내는 대화의 재미가 돋보입니다.",
-          "크리스틴 벨과 애덤 브로디를 비롯해 저스틴 루프, 티모시 사이먼스가 함께하는 출연진의 호흡을 보는 즐거움이 있습니다.",
-          "연애에 자꾸 간섭하는 가족들의 모습이 코미디와 현실적인 공감을 동시에 안겨 줍니다."
-        ],
-        "recommend_reason": "가볍게 웃으면서도 관계와 차이에 대해 생각해 볼 수 있는 로맨틱 코미디를 찾는 분께 추천합니다. 이번 시즌은 글로벌 주간 시청수 720만 회를 기록하며 2주 동안 넷플릭스 TOP10에 올라, 꾸준히 사랑받는 시리즈임을 보여 주고 있습니다.",
-        "recommend_for": [
-          "로맨틱 코미디 팬",
-          "연인과 함께",
-          "가볍게 정주행하고 싶은 분"
-        ],
-        "mood_tags": [
-          "유쾌한",
-          "설레는",
-          "현실 공감"
-        ],
-        "confidence": "high",
-        "generated_at": "2026-11-05T08:59:57+00:00",
-        "model": "claude-opus-5-5",
-        "tmdb_id": 250923
-      }
-    },
-    "Danny Go!||Danny Go!: Season 1": {
-      "id": "Danny Go!||Danny Go!: Season 1",
-      "show_title": "Danny Go!",
-      "season_title": "Danny Go!: Season 1",
-      "type": "tv",
-      "title_ko": "대니 고!",
-      "year": "2019",
-      "genres": [
-        "Kids"
-      ],
-      "cast": [
-        "대니얼 콜먼",
-        "매튜 패짓",
-        "마이클 핀스터",
-        "민디 콜먼",
-        "도미닉 제럴즈"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/fB0oxr8ewSr7Cb37sRZ3LHCg970.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/kdf8S6J2z4FfXKhlM5x8UUeJCjD.jpg",
-      "vote": 8.0,
-      "ai": {
-        "synopsis_ko": "《대니 고!》는 대니 고와 친구들이 아이들과 함께 춤추고 노래하며 몸을 움직이는 어린이 시리즈입니다. 화면 속 진행자를 따라 신나는 모험을 떠나는 형식으로 구성되어 있습니다. 집중력을 환기하는 활동과 참여형 학습 게임이 함께 담겨 있어 아이들이 보기만 하지 않고 직접 참여하며 즐길 수 있습니다.",
-        "watch_points": [
-          "음악에 맞춰 춤추고 노래하며 아이들이 자연스럽게 몸을 움직이게 이끄는 구성을 눈여겨보세요.",
-          "잠시 쉬어 가며 집중력을 다시 끌어올리는 짧은 활동들이 일상 속 활력소가 되어 줍니다.",
-          "놀이처럼 즐기는 참여형 학습 게임 덕분에 아이들이 배우는 과정을 부담 없이 경험할 수 있습니다."
-        ],
-        "recommend_reason": "집에서 아이와 함께 몸을 움직이며 놀 거리를 찾는 부모님께 추천합니다. 글로벌 TOP10에 10주간 이름을 올리고 주간 시청수 140만 회를 기록할 만큼 많은 가정에서 꾸준히 찾고 있는 작품입니다.",
-        "recommend_for": [
-          "아이와 함께",
-          "활동적인 놀이를 찾는 가족",
-          "미취학·저학년 어린이"
-        ],
-        "mood_tags": [
-          "신나는",
-          "활기찬",
-          "참여형"
-        ],
-        "confidence": "high",
-        "generated_at": "2026-11-25T05:16:49+00:00",
-        "model": "claude-opus-5-5",
-        "tmdb_id": 258124
       }
     },
     "The Law of Beasts||The Law of Beasts: Season 1": {
@@ -2688,52 +2670,6 @@
         "tmdb_id": 332839
       }
     },
-    "Murder in Galicia||Murder in Galicia: Limited Series": {
-      "id": "Murder in Galicia||Murder in Galicia: Limited Series",
-      "show_title": "Murder in Galicia",
-      "season_title": "Murder in Galicia: Limited Series",
-      "type": "tv",
-      "title_ko": "머더 인 갈리시아",
-      "year": "2026",
-      "genres": [
-        "범죄",
-        "미스터리",
-        "드라마"
-      ],
-      "cast": [
-        "트리스탄 울로아",
-        "Carlos Blanco",
-        "Fer Fraga",
-        "Miguel Borines",
-        "Marta Nieto"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/pk7ewQL2vAxtit0YmDEURmAInS9.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/jM5dhDrpRiVxuzcvAEeHhcAKt50.jpg",
-      "vote": 6.4,
-      "ai": {
-        "synopsis_ko": "한밤중에 한 여성이 끔찍한 폭행을 당하는 사건이 벌어집니다. 사건을 맡은 집요한 형사는 피해자의 남편이 겉으로 보이는 것만큼 결백하지 않다는 의심을 품기 시작합니다. 실제 사건을 바탕으로 한 스페인 범죄 드라마 리미티드 시리즈입니다.",
-        "watch_points": [
-          "실제 사건을 바탕으로 한 이야기라 현실감 있는 긴장을 느낄 수 있습니다.",
-          "남편을 향한 형사의 끈질긴 의심이 어떻게 수사로 이어지는지 따라가는 재미가 있습니다.",
-          "트리스탄 울로아, 마르타 니에토 등 스페인 배우들의 연기 호흡을 지켜보는 것도 볼거리입니다."
-        ],
-        "recommend_reason": "실화 기반 범죄 수사극이나 인물 간 의심과 긴장을 중심으로 한 미스터리를 좋아하시는 분께 추천합니다. 공개 첫 주 글로벌 TOP10에 진입해 약 280만 회의 주간 시청수를 기록하며 관심을 모으고 있고, 리미티드 시리즈라 부담 없이 시작하기 좋습니다.",
-        "recommend_for": [
-          "실화 범죄극 애호가",
-          "미스터리 수사물 팬",
-          "유럽 드라마를 즐기는 분"
-        ],
-        "mood_tags": [
-          "긴장감 있는",
-          "어두운",
-          "현실적인"
-        ],
-        "confidence": "high",
-        "generated_at": "2026-11-18T04:05:42+00:00",
-        "model": "claude-opus-5-5",
-        "tmdb_id": 303182
-      }
-    },
     "The Empress||The Empress: Season 3": {
       "id": "The Empress||The Empress: Season 3",
       "show_title": "The Empress",
@@ -2778,6 +2714,94 @@
         "tmdb_id": 131488
       }
     },
+    "Always on Call||Always on Call: Season 1": {
+      "id": "Always on Call||Always on Call: Season 1",
+      "show_title": "Always on Call",
+      "season_title": "Always on Call: Season 1",
+      "type": "tv",
+      "title_ko": "24시간 온콜",
+      "year": "2026",
+      "genres": [
+        "드라마"
+      ],
+      "cast": [
+        "Sara Khorami",
+        "Thorbjørn Harr",
+        "Jan Gunnar Røise",
+        "Silje Storstein",
+        "Oddgeir Thune"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/oFoT6GRACWN9X6fFvtCys0ViDUl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/7JBjCdmH8kddW41YoipVVwQJllm.jpg",
+      "vote": 7.643,
+      "ai": {
+        "synopsis_ko": "환자가 끊임없이 밀려드는 노르웨이 오슬로의 한 응급실이 배경입니다. 의료진은 각자의 개인적인 고충과 정치적인 압박을 안고서도 환자를 위해 헌신적으로 일합니다. 그런 의료팀에 말도 많고 탈도 많은 한 의사가 새로 합류하면서 이야기가 시작됩니다.",
+        "watch_points": [
+          "쉴 새 없이 환자가 몰려드는 오슬로 응급실의 긴박한 현장 분위기를 느껴 보실 수 있습니다.",
+          "개인적인 문제와 정치적 압박 사이에서 일하는 의료진의 모습이 현실적인 무게감을 더합니다.",
+          "논란이 끊이지 않는 의사가 합류한 뒤 팀 안에서 생겨나는 변화가 이야기의 흥미를 이끕니다."
+        ],
+        "recommend_reason": "병원을 배경으로 한 직업 드라마나 북유럽 시리즈 특유의 분위기를 좋아하시는 분께 추천드립니다. 공개 후 글로벌 TOP10에 진입해 한 주 동안 약 190만 회 시청을 기록하며 관심을 모은 작품입니다.",
+        "recommend_for": [
+          "메디컬 드라마 팬",
+          "북유럽 드라마를 즐기는 분"
+        ],
+        "mood_tags": [
+          "긴박한",
+          "현실적인",
+          "직업 드라마"
+        ],
+        "confidence": "low",
+        "generated_at": "2026-12-02T18:02:49+00:00",
+        "model": "claude-opus-5-5",
+        "tmdb_id": 338930
+      }
+    },
+    "Toos: The Van der Valk Kidnapping||Toos: The Van der Valk Kidnapping: Limited Series": {
+      "id": "Toos: The Van der Valk Kidnapping||Toos: The Van der Valk Kidnapping: Limited Series",
+      "show_title": "Toos: The Van der Valk Kidnapping",
+      "season_title": "Toos: The Van der Valk Kidnapping: Limited Series",
+      "type": "tv",
+      "title_ko": "토스 판데르팔크 납치 사건",
+      "year": "2026",
+      "genres": [
+        "드라마",
+        "범죄"
+      ],
+      "cast": [
+        "리스 피스헤데이크",
+        "Frank Lammers",
+        "하이스 블롬",
+        "Victor Löw",
+        "Ronald Kalter"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/yTn41duVqEmiBimV3itSyOpUPnU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/6k5dug3eriqHf1kgJeLHXrfBROc.jpg",
+      "vote": 7.667,
+      "ai": {
+        "synopsis_ko": "1982년 네덜란드, 호텔 제국을 일군 판데르팔크 가문의 안주인 토스가 몸값을 노린 일당에게 납치됩니다. 하루아침에 가족의 중심을 잃은 가족들은 그녀를 무사히 되찾기 위해 절박한 싸움에 나섭니다. 실화에서 영감을 받은 리미티드 시리즈로, 납치 사건을 둘러싼 가족의 고투를 그립니다.",
+        "watch_points": [
+          "실제 사건에서 영감을 받은 이야기라 극적인 상황이 한층 무게감 있게 다가옵니다.",
+          "1980년대 초 네덜란드를 배경으로 한 시대 분위기를 느껴 보시는 재미가 있습니다.",
+          "납치범과 맞서는 가족들의 절박한 감정선이 범죄 드라마의 긴장감을 더합니다."
+        ],
+        "recommend_reason": "실화를 바탕으로 한 범죄 드라마나 가족의 위기를 다룬 이야기를 좋아하시는 분께 추천합니다. 공개 후 글로벌 TOP10에 진입해 한 주 동안 약 180만 시청수를 기록하며 관심을 모은 리미티드 시리즈라 부담 없이 정주행하기 좋습니다.",
+        "recommend_for": [
+          "실화 기반 드라마 팬",
+          "범죄 드라마를 즐기는 분",
+          "짧은 시리즈 정주행"
+        ],
+        "mood_tags": [
+          "긴장감",
+          "묵직함",
+          "시대극"
+        ],
+        "confidence": "high",
+        "generated_at": "2026-12-02T18:02:56+00:00",
+        "model": "claude-opus-5-5",
+        "tmdb_id": 302837
+      }
+    },
     "Alicia's Law||Alicia's Law: Season 1": {
       "id": "Alicia's Law||Alicia's Law: Season 1",
       "show_title": "Alicia's Law",
@@ -2799,25 +2823,25 @@
       "backdrop": "https://image.tmdb.org/t/p/w500/yb58l4VGT687EbQAYjc6ecPRjmg.jpg",
       "vote": 6.545,
       "ai": {
-        "synopsis_ko": "공들여 쌓아 온 삶이 한순간에 무너져 내린 알리시아는 다시 변호사로 일하기로 결심합니다. 오랜 공백을 딛고 법조계로 돌아온 그녀는 커리어를 새로 쌓는 일이 단순한 복직이 아니라는 사실을 마주하게 됩니다. 일을 되찾는 과정은 곧 자신이 누구인지 새롭게 찾아가는 여정이기도 합니다.",
+        "synopsis_ko": "공들여 쌓아 온 삶이 한순간에 무너져 내린 뒤, 알리시아는 다시 변호사로 일하기로 결심합니다. 오랜만에 법조계로 돌아온 그녀는 커리어를 다시 쌓는 일이 단순히 일자리를 되찾는 것이 아니라는 사실을 깨닫게 됩니다. 『알리시아의 법』은 일을 통해 새로운 정체성을 찾아가는 한 여성의 여정을 그린 드라마입니다.",
         "watch_points": [
-          "무너진 일상에서 다시 일어서려는 알리시아의 재출발 과정이 이야기의 중심을 이룹니다.",
-          "변호사라는 직업 세계로 돌아온 주인공이 겪는 변화를 따라가는 직업 드라마의 재미가 있습니다.",
-          "페르난다 카스티요를 비롯해 Michel Brown, Juan Manuel Bernal 등이 함께 출연하는 스페인어권 드라마입니다."
+          "삶의 기반을 잃은 주인공이 변호사로 복귀하며 다시 일어서는 과정이 이야기의 중심을 이룹니다.",
+          "커리어 재건을 자기 정체성을 새로 찾는 과정으로 풀어낸 설정이 인상적입니다.",
+          "페르난다 카스티요를 비롯해 Michel Brown, Juan Manuel Bernal 등이 출연하는 원제 'La ley de Alicia'의 스페인어권 드라마입니다."
         ],
-        "recommend_reason": "인생의 전환점에서 다시 시작하는 인물의 이야기에 공감하시는 분께 추천합니다. 글로벌 주간 시청수 360만 회를 기록하며 2주째 TOP10에 오른 작품이라 요즘 주목받는 드라마를 찾는 분께도 잘 맞습니다.",
+        "recommend_reason": "인생의 전환점에서 다시 시작하는 인물의 이야기에 공감하시는 분께 추천합니다. 글로벌 TOP10에 3주째 이름을 올리고 주간 시청수 170만 회를 기록하며 꾸준히 관심을 받고 있는 작품입니다.",
         "recommend_for": [
-          "재기 서사를 좋아하는 분",
-          "직업 드라마 팬",
-          "라틴 드라마 시청자"
+          "성장 드라마를 좋아하는 분",
+          "새로운 시작을 앞둔 분",
+          "스페인어권 드라마 팬"
         ],
         "mood_tags": [
-          "성장",
-          "드라마틱",
-          "잔잔한 공감"
+          "재기",
+          "진지한",
+          "여성 서사"
         ],
         "confidence": "low",
-        "generated_at": "2026-12-01T11:30:22+00:00",
+        "generated_at": "2026-12-02T18:03:03+00:00",
         "model": "claude-opus-5-5",
         "tmdb_id": 338562
       }
@@ -2868,93 +2892,90 @@
         "tmdb_id": 96677
       }
     },
-    "ChiaroScuro||ChiaroScuro: Season 1": {
-      "id": "ChiaroScuro||ChiaroScuro: Season 1",
-      "show_title": "ChiaroScuro",
-      "season_title": "ChiaroScuro: Season 1",
+    "Stranded with my Mother-in-Law||Stranded with my Mother-in-Law: Season 4": {
+      "id": "Stranded with my Mother-in-Law||Stranded with my Mother-in-Law: Season 4",
+      "show_title": "Stranded with my Mother-in-Law",
+      "season_title": "Stranded with my Mother-in-Law: Season 4",
       "type": "tv",
-      "title_ko": "키아로스쿠로: 빛과 어둠",
-      "year": "2026",
+      "title_ko": "불편한 파트너: 상금을 잡아라",
+      "year": "2023",
       "genres": [
-        "코미디",
-        "범죄"
+        "Reality"
       ],
       "cast": [
-        "Pierpaolo Spollon",
-        "Andrea Lattanzi",
-        "Romana Maggiora Vergano",
-        "Matilde Gioli",
-        "Aurora Giovinazzo"
+        "페르난다 소자"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/m9eZy0jzWCHSUUzbzIpysOrLgFb.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/wM62vjwgxjQTlXX76xmQS1T49O2.jpg",
-      "vote": 7.783,
+      "poster": "https://image.tmdb.org/t/p/w500/lJOI3kbfKGvhhTb7UQk3VFo5ygV.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/dVo7ITxL3jrMXVsBlqnkJsmVTP8.jpg",
+      "vote": 7.4,
       "ai": {
-        "synopsis_ko": "로마의 한 박물관에서 시신이 발견되면서 이야기가 시작됩니다. 한 미술 전문가가 예리한 직감과 전문 지식을 발휘해 경찰의 수사를 돕게 됩니다. 그런데 그가 쫓는 미스터리는 뜻밖에도 그 자신의 과거와 맞닿아 있습니다.",
+        "synopsis_ko": "인생을 바꿀 거액의 상금을 두고, 커플들이 낙원 같은 섬으로 향하는 여정에 나섭니다. 이번에는 커플 두 사람만이 아니라 배우자의 어머니까지 한 팀이 되어 함께 움직여야 합니다. 새롭게 모인 가족들은 여러 도전 과제를 함께 수행하며 서로를 다시 알아가게 됩니다. 페르난다 소자가 진행을 맡은 브라질 리얼리티 쇼의 네 번째 시즌입니다.",
         "watch_points": [
-          "로마의 박물관을 무대로 미술과 범죄 수사가 만나는 설정이 독특한 분위기를 만들어 냅니다.",
-          "경찰이 아닌 미술 전문가의 시선으로 사건을 풀어 가는 과정이 색다른 재미를 줍니다.",
-          "코미디와 범죄 장르가 섞여 있어 미스터리를 따라가면서도 가볍게 즐길 수 있습니다."
+          "커플과 배우자 어머니가 한 팀을 이루는 독특한 조합이 어떤 호흡을 보여주는지 지켜보는 재미가 있습니다.",
+          "낙원 같은 섬을 배경으로 펼쳐지는 다양한 도전 과제가 볼거리를 더합니다.",
+          "상금을 향한 경쟁 속에서 가족이 서로를 재발견해 가는 과정이 공감과 웃음을 함께 줍니다."
         ],
-        "recommend_reason": "미술이나 이탈리아 배경의 이야기를 좋아하면서 너무 무겁지 않은 수사물을 찾는 분께 추천합니다. 공개 직후 글로벌 주간 시청수 240만 회를 기록하며 TOP10에 진입한 작품이라 가볍게 첫 화를 시작해 보기 좋습니다.",
+        "recommend_reason": "고부·장서 관계처럼 누구나 한 번쯤 겪어 봤을 가족 간의 미묘한 거리감을 리얼리티로 가볍게 즐기고 싶은 분께 추천드립니다. 공개 후 글로벌 주간 시청수 150만 회를 기록하며 TOP10에 오른 만큼, 색다른 해외 서바이벌 예능을 찾는 분께 부담 없이 볼 만한 선택입니다.",
         "recommend_for": [
-          "미스터리 수사물 팬",
-          "미술·예술 애호가",
-          "유럽 드라마를 좋아하는 분"
+          "리얼리티 예능 애호가",
+          "가족·연인과 함께",
+          "해외 예능 입문"
         ],
         "mood_tags": [
-          "유쾌한 미스터리",
-          "예술적인",
-          "이탈리아 감성"
+          "유쾌한",
+          "가족 케미",
+          "경쟁"
         ],
         "confidence": "high",
-        "generated_at": "2026-11-28T04:31:53+00:00",
+        "generated_at": "2026-12-02T18:03:10+00:00",
         "model": "claude-opus-5-5",
-        "tmdb_id": 336243
+        "tmdb_id": 224330
       }
     },
-    "Anaesthesia||Anaesthesia: Season 1": {
-      "id": "Anaesthesia||Anaesthesia: Season 1",
-      "show_title": "Anaesthesia",
-      "season_title": "Anaesthesia: Season 1",
+    "Murder in Galicia||Murder in Galicia: Limited Series": {
+      "id": "Murder in Galicia||Murder in Galicia: Limited Series",
+      "show_title": "Murder in Galicia",
+      "season_title": "Murder in Galicia: Limited Series",
       "type": "tv",
-      "title_ko": "마취",
+      "title_ko": "머더 인 갈리시아",
       "year": "2026",
       "genres": [
+        "범죄",
+        "미스터리",
         "드라마"
       ],
       "cast": [
-        "Leszek Lichota",
-        "Aleksandra Popławska",
-        "Karolina Gruszka",
-        "Masza Wągrocka",
-        "Karol Biskup"
+        "트리스탄 울로아",
+        "Carlos Blanco",
+        "Fer Fraga",
+        "Miguel Borines",
+        "Marta Nieto"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/h11NvlBzbTF6P2boA65ITdFSSo4.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/7T59rrJSmQoJatZdq5ytboMsuLI.jpg",
-      "vote": 7.875,
+      "poster": "https://image.tmdb.org/t/p/w500/pk7ewQL2vAxtit0YmDEURmAInS9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/jM5dhDrpRiVxuzcvAEeHhcAKt50.jpg",
+      "vote": 6.4,
       "ai": {
-        "synopsis_ko": "뛰어난 실력을 지닌 외과 의사 다비트 와자시는 대담한 수술을 감행하지만 실패를 겪습니다. 흔들리는 삶을 다시 일으켜 세우기 위해 그는 명문 병원을 떠나 지역 병원에 부임합니다. 새로운 환경에서 의사로서, 한 사람으로서 다시 시작하려는 그의 여정이 펼쳐지는 폴란드 의학 드라마입니다.",
+        "synopsis_ko": "한밤중에 한 여성이 끔찍한 폭행을 당하는 사건이 벌어집니다. 사건을 맡은 집요한 형사는 피해자의 남편이 겉으로 보이는 것만큼 결백하지 않다는 의심을 품기 시작합니다. 실제 사건을 바탕으로 한 스페인 범죄 드라마 리미티드 시리즈입니다.",
         "watch_points": [
-          "실패를 겪은 천재 외과 의사가 지역 병원이라는 낯선 무대에서 다시 출발하는 설정이 이야기의 중심을 이룹니다.",
-          "레셰크 리호타, 알렉산드라 포프와프스카, 카롤리나 그루슈카 등 폴란드 배우들의 연기를 만나볼 수 있습니다.",
-          "명문 병원과 지역 병원이라는 서로 다른 의료 현장의 분위기 차이를 비교하며 보는 재미가 있습니다."
+          "실제 사건을 바탕으로 한 이야기라 현실감 있는 긴장을 느낄 수 있습니다.",
+          "남편을 향한 형사의 끈질긴 의심이 어떻게 수사로 이어지는지 따라가는 재미가 있습니다.",
+          "트리스탄 울로아, 마르타 니에토 등 스페인 배우들의 연기 호흡을 지켜보는 것도 볼거리입니다."
         ],
-        "recommend_reason": "좌절 이후 다시 일어서는 인물의 이야기를 담은 의학 드라마를 좋아하시는 분께 추천합니다. 글로벌 TOP10에 3주간 이름을 올리고 주간 시청수 190만 회를 기록하며 꾸준한 관심을 받고 있는 작품입니다.",
+        "recommend_reason": "실화 기반 범죄 수사극이나 인물 간 의심과 긴장을 중심으로 한 미스터리를 좋아하시는 분께 추천합니다. 공개 첫 주 글로벌 TOP10에 진입해 약 280만 회의 주간 시청수를 기록하며 관심을 모으고 있고, 리미티드 시리즈라 부담 없이 시작하기 좋습니다.",
         "recommend_for": [
-          "의학 드라마 팬",
-          "유럽 드라마 탐색",
-          "인물 중심 드라마 선호"
+          "실화 범죄극 애호가",
+          "미스터리 수사물 팬",
+          "유럽 드라마를 즐기는 분"
         ],
         "mood_tags": [
-          "진지한",
-          "재기와 성장",
+          "긴장감 있는",
+          "어두운",
           "현실적인"
         ],
-        "confidence": "low",
-        "generated_at": "2026-12-01T11:30:28+00:00",
+        "confidence": "high",
+        "generated_at": "2026-11-18T04:05:42+00:00",
         "model": "claude-opus-5-5",
-        "tmdb_id": 312006
+        "tmdb_id": 303182
       }
     }
   }
