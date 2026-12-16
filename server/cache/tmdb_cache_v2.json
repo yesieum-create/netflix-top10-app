@@ -3321,5 +3321,443 @@
     "poster": "https://image.tmdb.org/t/p/w500/vhH8lY3BTCt8r4QhsfIZSmGIct2.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w500/hNmCT52oHSmNbgKdX6gmpMGClMK.jpg",
     "vote": 7.8
+  },
+  "Hope||": {
+    "tmdb_id": 1058424,
+    "title_ko": "호프",
+    "original_title": "호프",
+    "year": "2026",
+    "genres": [
+      "SF",
+      "미스터리",
+      "액션"
+    ],
+    "overview_source": "지원해 줄 인력들은 산불을 끄러 갔고, 이젠 통신도 두절됐다. 호포 출장소의 범석과 성애는 노인들뿐인 마을을 지키기 위해 사투를 벌이고, 놈을 쫓아서  산으로 향했던 청년들과 성기는 되려 놈들의 사냥감이 되어 버린다. 무지가 빚어낸 불행의 씨앗은 입장의 차이를 거쳐 온 우주의 비극이 되고야  만다.",
+    "cast": [
+      "황정민",
+      "조인성",
+      "정호연",
+      "알리시아 비칸데르",
+      "마이클 패스벤더"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/ptqlN6mDIAqJjVA86J5eOoG82zc.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w500/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
+    "vote": 7.098
+  },
+  "Nobody||": {
+    "tmdb_id": 615457,
+    "title_ko": "노바디",
+    "original_title": "Nobody",
+    "year": "2021",
+    "genres": [
+      "액션",
+      "스릴러"
+    ],
+    "overview_source": "비범한 과거를 숨긴 채 남들과 다를 바 없는 평범한 일상을 사는 한 가정의 가장 ‘허치’ 매일 출근을 하고, 분리수거를 하고 일과 가정 모두 나름 최선을 다하지만 아들한테는 무시당하고 아내와의 관계도 소원하다. 그러던 어느 날, 집안에 강도가 들고 허치는 한 번의 반항도 하지 못하고 당한다. 더 큰 위험으로부터 가족을 지키기 위한 선택이었는데 모두 무능력하다고 ‘허치’를 비난하고, 결국 그동안 참고 억눌렀던 분노가 폭발하고 만다.",
+    "cast": [
+      "밥 오덴커크",
+      "Алексей Серебряков",
+      "코니 닐센",
+      "크리스토퍼 로이드",
+      "마이클 아이언사이드"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/oXQtH8O7pCvXaDKGB8OAjiPVDi5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w500/61MrK5U4w4MVL1vfwoG12zYPJ8B.jpg",
+    "vote": 7.843
+  },
+  "V||": {
+    "tmdb_id": 1567937,
+    "title_ko": "공창 V",
+    "original_title": "空枪",
+    "year": "2026",
+    "genres": [
+      "드라마",
+      "범죄"
+    ],
+    "overview_source": "힘을 합쳐 거액을 훔치는 데 성공한 가난한 농부와 승무원. 두 사람은 이어 홍콩에서 가장 부유한 사업가를 무너뜨릴 대담한 계획을 세운다.",
+    "cast": [
+      "朱一龙",
+      "단건차",
+      "양가휘",
+      "衛詩雅",
+      "혜영홍"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/rNqQQ3hFknhKpy8OTyGfzk7FY20.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w500/mm8VecTY7YxWevgS8F2ygqLMAiv.jpg",
+    "vote": 6.731
+  },
+  "How to Train Your Dragon||": {
+    "tmdb_id": 1087192,
+    "title_ko": "드래곤 길들이기",
+    "original_title": "How to Train Your Dragon",
+    "year": "2025",
+    "genres": [
+      "판타지",
+      "가족",
+      "액션",
+      "모험"
+    ],
+    "overview_source": "수백년간 지속되어온 바이킹과 드래곤의 전쟁. 드래곤을 없애는 것이 삶의 모든 목적인 바이킹들과 다른 신념을 가진 '히컵'은 무리 속에 속하지 못하고 족장인 아버지에게도 인정받지 못한다. 그러던 어느 날, 히컵은 베일에 싸인 전설의 드래곤 나이트 퓨어리인 '투슬리스'와 만나게 되고, 드래곤을 죽이라는 바이킹의 신념을 깨고 '투슬리스'와 친구가 된다. 하지만 드래곤을 죽여야 된다고 믿는 바이킹 족과 모든 드래곤을 위협하는 더 거대한 존재와 맞닥뜨리게 된 '히컵'과 '투슬리스'. 세상을 변화시키기 위한 특별한 여정을 시작하게 되는데... 다르다는 건, 특별하다는 것. 세상을 바꿀 우리들의 모험이 시작된다!",
+    "cast": [
+      "메이슨 테임즈",
+      "니코 파커",
+      "제라드 버틀러",
+      "닉 프로스트",
+      "가브리엘 호웰"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/frXkpt1dLKO3iDbmBsjQUKseLiS.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w500/AeDzjt00Hfh9CuW7TIUdYBJmWYM.jpg",
+    "vote": 7.914
+  },
+  "Tantara||": {
+    "tmdb_id": 256726,
+    "title_ko": "천천히 강렬하게",
+    "original_title": "천천히 강렬하게",
+    "year": "2026",
+    "genres": [
+      "드라마"
+    ],
+    "overview_source": "야만과 폭력의 시대에도 누군가는 꿈을 꾸었다. 1960~80년대 한국 연예계, 자신의 전부를 걸고 성공을 향해 달렸던 사람들. 세상을 견디고 눈물을 삼키며 찬란하게 빛났던 그들의 이야기가 펼쳐진다.",
+    "cast": [
+      "송혜교",
+      "공유",
+      "김설현",
+      "차승원",
+      "이하늬"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/uRU07zZ0UtyJLXMRej5OPH07cXe.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w500/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
+    "vote": 7.8
+  },
+  "Special Ops: Lioness||": {
+    "tmdb_id": 113962,
+    "title_ko": "라이어니스: 특수 작전팀",
+    "original_title": "Lioness",
+    "year": "2023",
+    "genres": [
+      "드라마",
+      "War & Politics"
+    ],
+    "overview_source": "테러리스트를 제거하기 위해 조직 내부에 침투해야하는 실존하는 CIA 팀, ‘라이어니스'의 이야기를 다룬다. 팀의 수장이자 두 딸의 엄마인 ‘조’. 그녀는 국가의 명령을 수행하면서도 테러 조직에 잠입한 팀원 ‘크루즈’의 생명까지 지켜야 한다. 동시에 엄마로서의 책임까지 지켜내야 하는데. 과연 그녀는 무엇을 위해 싸울 것인가.",
+    "cast": [
+      "조 샐다나",
+      "레이슬라 드 올리베이라",
+      "데이브 애너블",
+      "질 와그너",
+      "러모니카 개릿"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/vOMDrieKx9PM6iSkZX0MExP0jor.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w500/mU7l9UaEItxHbg2YBNs0sHjoFVY.jpg",
+    "vote": 8.3
+  },
+  "Bad Day||": {
+    "tmdb_id": 1515392,
+    "title_ko": "배드 데이",
+    "original_title": "Bad Day",
+    "year": "2026",
+    "genres": [
+      "코미디"
+    ],
+    "overview_source": "인생 최악의 파란만장한 하루를 보내게 된 싱글맘 조이가 딸과 한 작은 약속을 지키려고 안간힘을 쓴다. 카메론 디아즈 주연의 코미디 영화.",
+    "cast": [
+      "카메론 디아즈",
+      "렌지 펠리즈",
+      "다니엘 브룩스",
+      "Jessica Belkin",
+      "에드 오닐"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w500/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+    "vote": 6.1
+  },
+  "Gifted||": {
+    "tmdb_id": 400928,
+    "title_ko": "어메이징 메리",
+    "original_title": "Gifted",
+    "year": "2017",
+    "genres": [
+      "드라마",
+      "코미디"
+    ],
+    "overview_source": "플로리다의 작은 마을에서 삼촌 프랭크와 사는 일곱 살 메리는 또래 아이들이 상상하기 힘든 수학 문제를 가볍게 풀어내는 소녀다. 보트 수리공인 프랭크는 조카가 특별한 재능만으로 평가받기보다 친구들과 어울리는 평범한 어린 시절을 보내기를 바란다. 그러나 처음 다니게 된 초등학교에서 메리의 능력이 드러나고, 영재 교육을 권하는 학교를 통해 소식이 할머니 에블린에게 전해진다. 한때 수학을 공부했던 에블린은 손녀에게 체계적인 교육을 제공해 재능을 온전히 꽃피우게 해야 한다고 주장한다. 천재였던 여동생의 삶을 기억하는 프랭크가 이를 거부하면서, 메리의 앞날을 둘러싼 의견 차이는 양육권 다툼으로 번진다. 모두가 아이의 행복을 말하는 법정에서 정작 메리가 원하는 삶은 무엇일까?",
+    "cast": [
+      "크리스 에반스",
+      "맥케나 그레이스",
+      "린지 덩컨",
+      "제니 슬레이트",
+      "옥타비아 스펜서"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/rn0TQDEXJyvwX49Ht33t3N3zq6y.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w500/aH63TQfTFgAT8tYZs0CjDsqfMo2.jpg",
+    "vote": 7.978
+  },
+  "Shrek||": {
+    "tmdb_id": 808,
+    "title_ko": "슈렉",
+    "original_title": "Shrek",
+    "year": "2001",
+    "genres": [
+      "애니메이션",
+      "코미디",
+      "판타지",
+      "모험",
+      "가족"
+    ],
+    "overview_source": "성 밖 늪지대에 사는 엄청나게 못생기고 무지무지 큰 괴물 슈렉. 지저분한 진흙으로 샤워를 즐기고 동화책은 화장실 휴지 삼아 쓰는 그는 혼자만의 시간을 즐긴다.  그러던 어느 날, 자신만의 고요한 안식처에 백설공주, 신데렐라, 빗자루를 타고 다니는 마녀, 피리부는 아저씨, 피터팬, 피노키오 등등.. 동화속의 주인공들이 모두 쳐들어온다. 그 중에서도 가장 귀찮은 건 쉴새없이 떠들어대는 당나귀 덩키. 알고보니 얼굴이 몸의 반을 차지하는 1m도 안되는 숏다리 파콰드영주가 동화속의 주인공들을 다 쫓아낸것. 결국 슈렉은 파콰드영주와 담판을 지으러 떠난다.  하지만 일은 이상하게 꼬여 결국 파콰드영주 대신 불뿜는 용의 성에 갇힌 피오나 공주를 구하러 떠나게 되는데..",
+    "cast": [
+      "마이크 마이어스",
+      "에디 머피",
+      "카메론 디아즈",
+      "존 리스고",
+      "뱅상 카셀"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/hABnmgdAU3u6Nu61b9GUGaOseVl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w500/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg",
+    "vote": 7.781
+  },
+  "The Peanuts Movie||": {
+    "tmdb_id": 227973,
+    "title_ko": "스누피: 더 피너츠 무비",
+    "original_title": "The Peanuts Movie",
+    "year": "2015",
+    "genres": [
+      "애니메이션",
+      "코미디",
+      "가족"
+    ],
+    "overview_source": "실패투성이 소년 찰리 브라운과 최고의 친구 스누피. 찰리 브라운은 빨간 머리 소녀가 전학 오던 날, 그녀에게 첫 눈에 반하고 만다. 하지만 스누피의 노력과는 달리 찰리는 자신의 마음을 고백할 기회를 번번이 놓치고 만다. 한편 연말 댄스파티 소식이 전해지자 각자 춤 솜씨를 뽐낼 기회를 갖게 된다. 찰리 브라운도 어렵게 용기를 내어 자신을 바꾸기로 하고 유명인사가 되는 기회까지 얻게 되는데…",
+    "cast": [
+      "노아 슈냅",
+      "Alex Garfin",
+      "Hadley Belle Miller",
+      "Mariel Sheets",
+      "Marleik 'Mar Mar' Walker"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/7sLsRYxMLmTz0c7VDe98YerS0ds.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w500/1l1013J6IQIipxN7KHTWipVngT0.jpg",
+    "vote": 7.012
+  },
+  "Proxies||": {
+    "tmdb_id": 1623160,
+    "title_ko": "타인의 이름으로",
+    "original_title": "En nombre de otro",
+    "year": "2026",
+    "genres": [
+      "미스터리",
+      "스릴러",
+      "범죄"
+    ],
+    "overview_source": "크리스마스이브 아침. 한 남자가 경찰서를 찾아가 두 명 어쩌면 세 명을 살해했다고 자백한다. 하지만 남자의 자백 뒤에는 답하기 더 어려운 의문이 남는다. 왜 하필 지금 자수하기로 했을까? 자백을 통해 무엇을 얻으려는 것일까? 여기서부터 남자의 이야기는 모든 상식을 뒤엎는, 종결된 듯 보였던 또 다른 사건과 얽히기 시작한다.",
+    "cast": [
+      "Eduard Fernández",
+      "마리오 카사스",
+      "블랑카 수아레즈",
+      "Nicolás Francella",
+      "Alexandra Jiménez"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w500/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+    "vote": 7.926
+  },
+  "Permafrost||": {
+    "tmdb_id": 1625106,
+    "title_ko": "페르마프로스트",
+    "original_title": "Permafrost",
+    "year": "2026",
+    "genres": [
+      "액션",
+      "코미디"
+    ],
+    "overview_source": "치명적인 바이러스가 범죄자의 수중에 들어간다. 스톡홀름의 노벨상 시상식에서 벌어질 습격을 막기 위해 상극인 두 경찰이 마지못해 팀을 이룬다.",
+    "cast": [
+      "Björn Gustafsson",
+      "Aliette Opheim",
+      "Bahador Foladi",
+      "Marie Richardson",
+      "Vera Vitali"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/mNZaZeP0CDPDPxrtfyuoAVzLltb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w500/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+    "vote": 6.684
+  },
+  "Prahaar - The Nikam Story||": {
+    "tmdb_id": 1081010,
+    "title_ko": "프라하르 : 우즈왈 니캄의 알려지지 않은 이야기",
+    "original_title": "प्रहार: दी अनटोल्ड स्टोरी ऑफ़ उज्ज्वल निकम",
+    "year": "2026",
+    "genres": [
+      "범죄",
+      "드라마"
+    ],
+    "overview_source": "우지발 니캄 검사는 26/11 뭄바이 테러 공격 이후 아즐말 카스바 재판의 기소를 맡으며 인도 역사상 가장 주목받는 형사 사건 중 하나에 맞선다. 진실을 밝히고 정의를 구현하기 위해 싸우는 니캄은 자신의 유산을 결정할 이 사건의 막중한 개인적·직업적 부담을 마주해야 한다.",
+    "cast": [
+      "Rajkummar Rao",
+      "Wamiqa Gabbi",
+      "Jaideep Ahlawat",
+      "सिकंदर खेर",
+      "Ashish Vidhyarthi"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/wTrBTNfHHmpPwiB9rpn0tGbSW1m.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w500/tLhBTwfpQyQTGjR0UqWK6nLsp3k.jpg",
+    "vote": 9.0
+  },
+  "John Doe||": {
+    "tmdb_id": 1655020,
+    "title_ko": "ஜான் டோ",
+    "original_title": "ஜான் டோ",
+    "year": "2026",
+    "genres": [
+      "액션",
+      "미스터리",
+      "스릴러"
+    ],
+    "overview_source": "A police officer investigates a young boy's disappearance and uncovers a serial murder case involving 17 other missing children in a Tamil Nadu town.",
+    "cast": [
+      "Arjun Das",
+      "Sanchana Natarajan",
+      "Zaara Vineeth",
+      "Anupama Kumar",
+      "Archana Chandhoke"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/37COdMJIS50szRUrnU9hSGnXWl9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w500/phqVN0jRiLT8PqYc7TUqQ6HrGBx.jpg",
+    "vote": 7.5
+  },
+  "The Murder of JonBenét Ramsey||": {
+    "tmdb_id": 270596,
+    "title_ko": "존베네 램지 살인 사건",
+    "original_title": "The Murder of JonBenét Ramsey",
+    "year": "2026",
+    "genres": [
+      "드라마",
+      "범죄"
+    ],
+    "overview_source": "딸이 살해당한 후, 비탄 속에서 세간의 의심 어린 시선까지 감당해야 했던 패치와 존 램지 부부. 갈등이 깊어지고 언론의 취재 경쟁이 과열되는 가운데, 허점 많은 수사는 좀처럼 진전이 없다.",
+    "cast": [
+      "멜리사 매카시",
+      "클라이브 오웬",
+      "에밀리 미첼",
+      "개렛 헤들런드",
+      "앨리슨 필"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w500/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
+    "vote": 7.2
+  },
+  "Selling Sunset||": {
+    "tmdb_id": 87826,
+    "title_ko": "셀링 선셋",
+    "original_title": "Selling Sunset",
+    "year": "2019",
+    "genres": [
+      "Reality"
+    ],
+    "overview_source": "LA 최고의 공인 중개 회사, 오펜하임 그룹의 엘리트가 다시 모였다. 최고급 주택과 화려한 삶을 파는 중개인들. 그들의 무기는 인맥, 모든 드라마가 거기에서 시작된다.",
+    "cast": [
+      "Brett Oppenheim",
+      "Jason Oppenheim",
+      "Christine Quinn",
+      "Heather Rae El Moussa",
+      "Amanza Smith"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/qMHbRsMaiGp594un0dLuyRhBcfW.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w500/zzAPTDTHi7wrP99iD6x940wLjPy.jpg",
+    "vote": 6.565
+  },
+  "Gabby’s Dollhouse: Makers and Bakers Holiday||": {
+    "tmdb_id": 336605,
+    "title_ko": "개비의 매직 하우스: 만들고 굽는 신나는 홀리데이",
+    "original_title": "Gabby's Dollhouse: Makers and Bakers Holiday",
+    "year": "2026",
+    "genres": [
+      "Reality",
+      "Kids"
+    ],
+    "overview_source": "전 세계적으로 사랑받은 인기 애니메이션 \"개비의 매직 하우스\" 에서 영감을 받은 시리즈. 재능 넘치는 어린 친구들이 베이커와 메이커로 팀을 이루어 기발한 베이킹과 만들기 실력을 겨룬다. 매번 새로운 미션에 도전하며 ‘매직 하우스’의 창의적인 세계를 현실로 만들어가는 리얼리티 서바이벌.",
+    "cast": [],
+    "poster": "https://image.tmdb.org/t/p/w500/pWnaJGkM7HwP3hMbS35hYehVSl8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w500/2HFg90mSAR5TIFGPHqmkA5vsvHy.jpg",
+    "vote": 0.5
+  },
+  "Grifters||": {
+    "tmdb_id": 336108,
+    "title_ko": "그리프터스",
+    "original_title": "Rauls",
+    "year": "2026",
+    "genres": [
+      "드라마",
+      "범죄"
+    ],
+    "overview_source": "가난에 허덕이는 것도, 가족이 진 빚에 시달리는 것도 지긋지긋한 가브리에우. 온라인 사기로 호화로운 생활을 누리는 그리프터 친구들을 보며 자신도 그 무리에 합류하고 싶은 유혹을 느낀다.",
+    "cast": [
+      "Samuel Naor",
+      "Giovanna Cremonezi",
+      "Traplaudo",
+      "MC Chaverin",
+      "MC Drika"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w500/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
+    "vote": 5.909
+  },
+  "The December Breeze||": {
+    "tmdb_id": 340516,
+    "title_ko": "12월이면 산들바람이 불었다",
+    "original_title": "En diciembre llegaban las brisas",
+    "year": "2026",
+    "genres": [
+      "드라마"
+    ],
+    "overview_source": "이것은 우정이라는 이름의 사랑 이야기. 콜롬비아 상류층 출신의 네 여성이 사회적 규범에 맞서며, 자신의 욕망을 따르는 것이 곧 운명을 개척하는 길임을 깨닫는다.",
+    "cast": [
+      "Daniella Reyes",
+      "Francisca Estevez",
+      "Melanie Dell’Olmo",
+      "Valentina Duque",
+      "Juan Pablo Urrego"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w500/l7KG8m41ykzUsdQawemmptBRtBw.jpg",
+    "vote": 9.0
+  },
+  "The Riot||": {
+    "tmdb_id": 338215,
+    "title_ko": "분트",
+    "original_title": "Bunt",
+    "year": "2026",
+    "genres": [
+      "드라마"
+    ],
+    "overview_source": "민주화의 길에 들어선 1989년 폴란드. 구시대의 관행이 여전히 뿌리 깊은 므로키 교도소에서, 노련한 수감자와 촉망받는 정치인이 유혈 사태를 막기 위한 시간과의 싸움에 나선다.",
+    "cast": [
+      "Borys Szyc",
+      "Filip Pławiak",
+      "Anita Szepelska",
+      "Artur Kujawa",
+      "Ryszard Kakietek"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w500/xQ3lWnRtFlrizPajc6R74IAy27V.jpg",
+    "vote": 7.5
+  },
+  "O Saathi Re: The Shape of Desire||": {
+    "tmdb_id": 281722,
+    "title_ko": "오, 나의 동반자여: 욕망의 모양",
+    "original_title": "ओ साथी रे",
+    "year": "2026",
+    "genres": [
+      "드라마"
+    ],
+    "overview_source": "아내 로슈니의 외도 사실을 알게 된 카란. 자신이 무너져 가면서도 아내가 행복할 수 있도록 온 힘을 다한다.",
+    "cast": [
+      "अदिति राव हैदरी",
+      "Avinash Tiwary",
+      "अर्जुन रामपाल",
+      "Ahsaas Channa",
+      "Ansh Pandey"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w500/q78xp8RCNfotnRUWPCG4PcJ7Onl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w500/wBgaYDh5tlhursrrOt2kKuxu76s.jpg",
+    "vote": 3.7
   }
 }
